@@ -62,3 +62,7 @@ _backups/
 sessions/
 attachments/
 dsh-checkpoint-rewind/
+
+# 注意：插件自带的 dist/ 是发布产物，必须入库（入口常指向 dist/index.js）
+# 仓库里没有需要排除的构建目录，故不写全局 dist/ 规则
+
