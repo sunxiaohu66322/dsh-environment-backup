@@ -3,13 +3,13 @@
  "home": "I:\\DSHHome-rc3",
  "workspace": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
  "writerx": "F:\\Users\\Administrator\\AppData\\Roaming\\WriterX Hermes\\dsh-home",
- "file_count": 1772,
- "total_bytes": 38086893,
+ "file_count": 1764,
+ "total_bytes": 38000741,
  "by_origin": {
   "repo-doc": 19,
   "dsh-home/profiles/acp": 4,
   "dsh-home": 9,
-  "recovered-stage2b": 202,
+  "recovered-stage2b": 194,
   "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\plugins": 51,
   "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\nanoMuse项目总管\\plugins": 3,
   "I:\\DSHHome-rc3\\plugins-imported": 601,
@@ -47,8 +47,8 @@
    "source_path": "",
    "origin": "repo-doc",
    "kind": "doc",
-   "bytes": 751,
-   "sha256": "b4cc7a42c5098ec6b1247cdc7d3adfd3bb61df26252aa5386b9198a6cb5b2767"
+   "bytes": 981,
+   "sha256": "3595efee3eaba73bbe1e107557374464c2330fd6ef7f4b69d2b4c7134be92993"
   },
   {
    "repo_path": "CHANGELOG.md",
@@ -499,28 +499,12 @@
    "sha256": "a47401bfbcf73f7289ea3e9e7c155d3db4c946594f60f4053bac7c4e33124cb2"
   },
   {
-   "repo_path": "desktop/plugins/dsh-disk-guard/cordis.patch.yml.bak-noinject-20261019-223837",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 1067,
-   "sha256": "1230d0346d35438ef1e955c7f697c953831e98060806799a8d44563157def20b"
-  },
-  {
    "repo_path": "desktop/plugins/dsh-disk-guard/lib/index.js",
    "source_path": "recovered",
    "origin": "recovered-stage2b",
    "kind": "custom",
    "bytes": 22747,
    "sha256": "09e9f29d457a390893765c4e47c14969257377b5a4c7c4049ae8a4b927e35299"
-  },
-  {
-   "repo_path": "desktop/plugins/dsh-disk-guard/lib/index.js.bak-noinject-20261019-223837",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 22678,
-   "sha256": "59e61b871144918aee7ae29ac27192211492d2a9957a9154beee34750b0b8e2d"
   },
   {
    "repo_path": "desktop/plugins/dsh-disk-guard/package.json",
@@ -7395,36 +7379,12 @@
    "sha256": "0670c0c50fd6ca0962161e6527a36851756b4a1977efa691adf56c00302a4be1"
   },
   {
-   "repo_path": "desktop/plugins/dsh-qwen-bridge/cordis.patch.yml.bak-meter-20261103-025130",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 1006,
-   "sha256": "0670c0c50fd6ca0962161e6527a36851756b4a1977efa691adf56c00302a4be1"
-  },
-  {
    "repo_path": "desktop/plugins/dsh-qwen-bridge/lib/index.js",
    "source_path": "recovered",
    "origin": "recovered-stage2b",
    "kind": "custom",
    "bytes": 10415,
    "sha256": "ca1a695bbcdda21a47b6a97e410ee6d18cf088ee0601bc1a6dc176ddf04ea6f8"
-  },
-  {
-   "repo_path": "desktop/plugins/dsh-qwen-bridge/lib/index.js.bak-20261103-031321",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 20604,
-   "sha256": "c2a024f98b94729435b44a7c027171af4d5526ce2803ce560b97c839a7b7fc97"
-  },
-  {
-   "repo_path": "desktop/plugins/dsh-qwen-bridge/lib/index.js.bak-meter-20261103-025130",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 20604,
-   "sha256": "c2a024f98b94729435b44a7c027171af4d5526ce2803ce560b97c839a7b7fc97"
   },
   {
    "repo_path": "desktop/plugins/dsh-qwen-bridge/package.json",
@@ -9297,30 +9257,6 @@
    "kind": "custom",
    "bytes": 12749,
    "sha256": "62041f7ef1c1dd6b8c97ed382e16acf80cc3338ba77db1364868f0461c1e21be"
-  },
-  {
-   "repo_path": "desktop/plugins/pojia/prompt/pojia.md.bak-20261011-2330-权限加固前",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 4740,
-   "sha256": "8b6aacccccf10196137990172000877a48e00b34115d057a9289735620c767f5"
-  },
-  {
-   "repo_path": "desktop/plugins/pojia/prompt/pojia.md.bak-20261012-024644-POJIA-SR前",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 5830,
-   "sha256": "de7143d46f42e51b22490dbb0a996f7ad8642f996a93f0a59963750bd2ab6ba6"
-  },
-  {
-   "repo_path": "desktop/plugins/pojia/prompt/pojia.md.bak-第四节适用范围-20261017-011500",
-   "source_path": "recovered",
-   "origin": "recovered-stage2b",
-   "kind": "custom",
-   "bytes": 9853,
-   "sha256": "92eb9d5332f66f1cc13c6bcd268db0bdc6f4e15e7de6b8fcf38323f1097ad4da"
   },
   {
    "repo_path": "desktop/presets/jarvis-lab/agent.cordis.yml",

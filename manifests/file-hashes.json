@@ -247,19 +247,9 @@
    "bytes": 1068
   },
   {
-   "repo_path": "desktop/plugins/dsh-disk-guard/cordis.patch.yml.bak-noinject-20261019-223837",
-   "sha256": "1230d0346d35438ef1e955c7f697c953831e98060806799a8d44563157def20b",
-   "bytes": 1067
-  },
-  {
    "repo_path": "desktop/plugins/dsh-disk-guard/lib/index.js",
    "sha256": "09e9f29d457a390893765c4e47c14969257377b5a4c7c4049ae8a4b927e35299",
    "bytes": 22747
-  },
-  {
-   "repo_path": "desktop/plugins/dsh-disk-guard/lib/index.js.bak-noinject-20261019-223837",
-   "sha256": "59e61b871144918aee7ae29ac27192211492d2a9957a9154beee34750b0b8e2d",
-   "bytes": 22678
   },
   {
    "repo_path": "desktop/plugins/dsh-disk-guard/package.json",
@@ -4557,24 +4547,9 @@
    "bytes": 1006
   },
   {
-   "repo_path": "desktop/plugins/dsh-qwen-bridge/cordis.patch.yml.bak-meter-20261103-025130",
-   "sha256": "0670c0c50fd6ca0962161e6527a36851756b4a1977efa691adf56c00302a4be1",
-   "bytes": 1006
-  },
-  {
    "repo_path": "desktop/plugins/dsh-qwen-bridge/lib/index.js",
    "sha256": "ca1a695bbcdda21a47b6a97e410ee6d18cf088ee0601bc1a6dc176ddf04ea6f8",
    "bytes": 10415
-  },
-  {
-   "repo_path": "desktop/plugins/dsh-qwen-bridge/lib/index.js.bak-20261103-031321",
-   "sha256": "c2a024f98b94729435b44a7c027171af4d5526ce2803ce560b97c839a7b7fc97",
-   "bytes": 20604
-  },
-  {
-   "repo_path": "desktop/plugins/dsh-qwen-bridge/lib/index.js.bak-meter-20261103-025130",
-   "sha256": "c2a024f98b94729435b44a7c027171af4d5526ce2803ce560b97c839a7b7fc97",
-   "bytes": 20604
   },
   {
    "repo_path": "desktop/plugins/dsh-qwen-bridge/package.json",
@@ -5745,21 +5720,6 @@
    "repo_path": "desktop/plugins/pojia/prompt/pojia.md",
    "sha256": "62041f7ef1c1dd6b8c97ed382e16acf80cc3338ba77db1364868f0461c1e21be",
    "bytes": 12749
-  },
-  {
-   "repo_path": "desktop/plugins/pojia/prompt/pojia.md.bak-20261011-2330-权限加固前",
-   "sha256": "8b6aacccccf10196137990172000877a48e00b34115d057a9289735620c767f5",
-   "bytes": 4740
-  },
-  {
-   "repo_path": "desktop/plugins/pojia/prompt/pojia.md.bak-20261012-024644-POJIA-SR前",
-   "sha256": "de7143d46f42e51b22490dbb0a996f7ad8642f996a93f0a59963750bd2ab6ba6",
-   "bytes": 5830
-  },
-  {
-   "repo_path": "desktop/plugins/pojia/prompt/pojia.md.bak-第四节适用范围-20261017-011500",
-   "sha256": "92eb9d5332f66f1cc13c6bcd268db0bdc6f4e15e7de6b8fcf38323f1097ad4da",
-   "bytes": 9853
   },
   {
    "repo_path": "desktop/presets/jarvis-lab/agent.cordis.yml",
