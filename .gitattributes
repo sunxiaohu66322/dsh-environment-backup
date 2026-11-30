@@ -1,0 +1,15 @@
+# 备份仓库要求「字节级还原」：禁止任何换行符转换。
+# 否则 Windows 上 checkout 出来的文件 sha256 与 manifests/file-hashes.json 对不上。
+* -text
+
+# 明确二进制，避免任何 diff/merge 处理
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.xmind binary
+*.zip binary
+*.ico binary
+*.woff binary
+*.woff2 binary
