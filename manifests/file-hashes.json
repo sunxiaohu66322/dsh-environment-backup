@@ -7512,41 +7512,6 @@
    "bytes": 12939
   },
   {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/index.js",
-   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f",
-   "bytes": 63338
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/protocol.js",
-   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3",
-   "bytes": 21519
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/verify.mjs",
-   "sha256": "0fc2916525b50bb82e868edfd75021af7e72b519418f875d757ab15163fef8c9",
-   "bytes": 21321
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.fixed",
-   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f",
-   "bytes": 63338
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.orig",
-   "sha256": "ec905a100e4feac3d5c66049c7cfe9f5531dee6a3c53ff82b36611f524f35681",
-   "bytes": 63326
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/protocol.js",
-   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3",
-   "bytes": 21519
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-tooloutput-20261013-212056/index.js",
-   "sha256": "86362270d91712b0f5a783b0cbea6290d658be716b27537b494ce1ccd3ce332c",
-   "bytes": 65102
-  },
-  {
    "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/config.json",
    "sha256": "5793e02abdd006c2359ab1b93bc4533e132b366b7532ff316b0588a0caca1045",
    "bytes": 269

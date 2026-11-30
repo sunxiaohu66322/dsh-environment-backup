@@ -3,8 +3,8 @@
  "home": "I:\\DSHHome-rc3",
  "workspace": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
  "writerx": "F:\\Users\\Administrator\\AppData\\Roaming\\WriterX Hermes\\dsh-home",
- "file_count": 1573,
- "total_bytes": 37336502,
+ "file_count": 1566,
+ "total_bytes": 37017039,
  "by_origin": {
   "dsh-home": 9,
   "dsh-home/rules": 10,
@@ -21,7 +21,7 @@
   "dsh-home/.agent-presets": 15,
   "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace": 74,
   "npm-registry": 193,
-  "workspace/真贾维斯": 147
+  "workspace/真贾维斯": 140
  },
  "skipped_reparse_points": [
   {
@@ -12047,62 +12047,6 @@
    "kind": "custom",
    "bytes": 12939,
    "sha256": "343a0a4d7c49c079d333ced86ad008c5e7296cf0baa285d7ba16dc3fdbe47f9c"
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/index.js",
-   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-compat-20261013-130814\\index.js",
-   "origin": "workspace/真贾维斯",
-   "kind": "custom",
-   "bytes": 63338,
-   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f"
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/protocol.js",
-   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-compat-20261013-130814\\protocol.js",
-   "origin": "workspace/真贾维斯",
-   "kind": "custom",
-   "bytes": 21519,
-   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3"
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/verify.mjs",
-   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-compat-20261013-130814\\verify.mjs",
-   "origin": "workspace/真贾维斯",
-   "kind": "custom",
-   "bytes": 21321,
-   "sha256": "0fc2916525b50bb82e868edfd75021af7e72b519418f875d757ab15163fef8c9"
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.fixed",
-   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-inject-20261013-005542\\index.js.fixed",
-   "origin": "workspace/真贾维斯",
-   "kind": "custom",
-   "bytes": 63338,
-   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f"
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.orig",
-   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-inject-20261013-005542\\index.js.orig",
-   "origin": "workspace/真贾维斯",
-   "kind": "custom",
-   "bytes": 63326,
-   "sha256": "ec905a100e4feac3d5c66049c7cfe9f5531dee6a3c53ff82b36611f524f35681"
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/protocol.js",
-   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-inject-20261013-005542\\protocol.js",
-   "origin": "workspace/真贾维斯",
-   "kind": "custom",
-   "bytes": 21519,
-   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3"
-  },
-  {
-   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-tooloutput-20261013-212056/index.js",
-   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-tooloutput-20261013-212056\\index.js",
-   "origin": "workspace/真贾维斯",
-   "kind": "custom",
-   "bytes": 65102,
-   "sha256": "86362270d91712b0f5a783b0cbea6290d658be716b27537b494ce1ccd3ce332c"
   },
   {
    "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/config.json",
