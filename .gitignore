@@ -20,8 +20,6 @@ cookies*.json
 node_modules/
 .pnpm-store/
 pnpm-debug.log
-dist/
-build/
 *.tsbuildinfo
 
 # ---- 运行时数据库与二进制 ----
