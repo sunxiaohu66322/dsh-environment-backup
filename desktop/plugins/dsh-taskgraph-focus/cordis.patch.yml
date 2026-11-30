@@ -1,0 +1,9 @@
+# taskgraph-focus bundle patch.
+#
+# Mounts one host plugin row. That row registers ONE system-prompt section
+# carrying the current Task Graph focus; it does not shadow the prompt registry
+# and uses a section name of its own so it cannot collide with
+# `master:level0-rules`, `deployment:persona-prefix` or `pojia:operation-mode`.
+- insert:
+    - id: plugin-taskgraph-focus
+      name: '@local/dsh-taskgraph-focus'

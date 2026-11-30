@@ -1,0 +1,31 @@
+{
+  "name": "dsh-taskcenter-ui",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client/taskcenter-client.js",
+    "./package.json": "./package.json"
+  },
+  "description": "DSH 七阶段项目进度监督器：桌面「任务管理」标签页。读 9134 任务图谱项目层，监督主线方向与七阶段进度；host 半做同源代理，零 CORS、零 9134 改动；数据全部来自真实接口，零演示数据。",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

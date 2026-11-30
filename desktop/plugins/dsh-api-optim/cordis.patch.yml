@@ -1,0 +1,4 @@
+# ── dsh-api-optim: API 优化插件 ────────────────────────────────────────────────
+- insert:
+    - id: api-optim
+      name: 'dsh-api-optim/dsh'

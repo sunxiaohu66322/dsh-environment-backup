@@ -1,0 +1,19 @@
+{
+  "name": "@local/dsh-wechat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Send files or text to a WeChat (微信 4.x) chat — by default 文件传输助手 — as native DSH tools.",
+  "meta": {
+    "title": "微信发送",
+    "description": "把文件或文本发到微信会话（默认文件传输助手）。驱动微信自己的 Windows 界面，需要屏幕解锁。"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

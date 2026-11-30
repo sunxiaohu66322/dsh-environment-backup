@@ -1,0 +1,9 @@
+# Pojia plugin bundle patch.
+#
+# Mounts exactly one host plugin row. The row registers a system-prompt
+# section; it does not replace, shadow, or re-declare the host prompt
+# registry, and it uses a section name of its own so it cannot collide with
+# the registry's own `deployment:persona-prefix` registration.
+- insert:
+    - id: plugin-pojia
+      name: '@local/dsh-plugin-pojia'

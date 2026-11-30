@@ -1,0 +1,10 @@
+# Mount the 墨枢 (PlotPilot) control surface. One Host row registering three
+# tools — mozhu_status, mozhu_config, mozhu_fix — against the app's own
+# backend on 127.0.0.1:8005. The plugin injects only the `tools` service and
+# never starts a second backend instance.
+- insert:
+    - id: mozhu
+      name: '@local/dsh-mozhu'
+      config:
+        baseUrl: 'http://127.0.0.1:8005'
+        plotpilotExe: 'D:\SimonApp\novel_projects\PlotPilot\plotpilot.exe'

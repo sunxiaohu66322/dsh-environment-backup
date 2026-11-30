@@ -1,0 +1,12 @@
+# 插件注册 insert 行。name 有两个硬条件（缺一即静默失败）：
+# ① 是 profile node_modules 里「能被解析的模块名」—— 本插件必须有裸名软链
+#    node_modules\dsh-taskcenter-ui（profile dependencies 里 link: 依赖生成）；
+# ② 与本包 package.json 的 name 字段逐字相等 —— client-modules 服务
+#    (packages/client/modules resolveMeta→nearestPackage) 按包名精确匹配，
+#    scoped 登记名 + 裸名包名 → 静默判「永久不是 client 行」，按钮永不出现。
+# 2026-10-19 踩坑：scoped 名 + 无裸名目录 → host 半不装载（404）。
+# 2026-10-20 踩坑：scoped 名 + 裸名包名 → host 半装载但 client 永不挂载。
+# 正解：裸名登记 + 裸名软链（与 dsh-purge 完全同构，活先例）。
+- insert:
+    - id: dsh-taskcenter-ui
+      name: 'dsh-taskcenter-ui'

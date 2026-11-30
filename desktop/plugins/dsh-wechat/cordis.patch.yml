@@ -1,0 +1,10 @@
+# Mount the 微信 (WeChat 4.x) send surface. One Host row registers the
+# `wechat_send` tool, which shells out to the already-verified UI-automation
+# sender in the workspace (微信工具\wx_send.py). No second implementation, no
+# WeChat process of our own: the plugin drives the running Weixin.exe window.
+- insert:
+    - id: wechat
+      name: '@local/dsh-wechat'
+      config:
+        senderDir: 'G:\Users\Administrator\Documents\deepseek-harness\default-workspace\微信工具'
+        pythonExe: 'F:\Users\Administrator\AppData\Local\Programs\Python\Python313\python.exe'

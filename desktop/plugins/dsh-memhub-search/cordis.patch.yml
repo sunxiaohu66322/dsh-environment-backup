@@ -1,0 +1,5 @@
+# Mount the local memory-hub search bundle. One Host row registers the
+# `memhub_search` tool; the plugin injects only `tools` and `systemPrompt`.
+- insert:
+    - id: memhub-search
+      name: '@local/dsh-memhub-search'

@@ -1,0 +1,5 @@
+# Mount the local Everything search bundle. One Host row registers the
+# `everything_search` tool; the plugin injects only the `tools` service.
+- insert:
+    - id: everything-search
+      name: '@local/dsh-everything-search'

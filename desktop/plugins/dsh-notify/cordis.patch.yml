@@ -1,0 +1,4 @@
+# @local/dsh-notify bundle layer.
+- insert:
+    - id: dsh-notify
+      name: '@local/dsh-notify'

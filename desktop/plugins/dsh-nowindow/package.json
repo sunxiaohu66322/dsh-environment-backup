@@ -1,0 +1,19 @@
+{
+  "name": "@local/dsh-nowindow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Console-window (black-box flash) attribution and root-cause guard: catches every popped console window with its owner and parent chain, and scans code for spawn sites missing the no-window flag.",
+  "meta": {
+    "title": "闪窗控制台",
+    "description": "抓现行 + 根治黑框弹窗：后台采样记录每个新出现的控制台窗口（含 owner 进程与父进程链），并静态扫描缺少 no-window 标志的启动点。"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

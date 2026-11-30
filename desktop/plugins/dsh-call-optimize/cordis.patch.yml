@@ -1,0 +1,26 @@
+# call-optimize bundle patch.
+#
+# 只挂一行：本插件注册两个自己的提示词段，并在 `llm/stream` / `agent/pre-step`
+# 上各装一个监听。段名独占（`cost:call-economy` / `cost:call-economy-live`），
+# 不与 `master:level0-rules`、`deployment:persona-prefix`、`pojia:operation-mode` 冲突。
+- insert:
+    - id: plugin-call-optimize
+      name: '@local/dsh-call-optimize'
+      config:
+        enabled: true
+        # 火山 Agent Plan 档位：small / medium / large / max。
+        # 决定额度显示（medium = 月 10 万 / 周 3.5 万 / 5 小时 1 万 AFP）。
+        plan: medium
+        # 实付月费（元）—— 只影响「≈ 多少元」的换算，不影响额度。
+        # 2026-10-08 首月实付 100 元（邀请活动 2.5 折）；续费转 200 元标价时改回 200。
+        planYuan: 100
+        # 认不出请求里的模型 id 时的兜底系数来源。
+        model: deepseek-v4.1-flash
+        # 缓存命中的输入折扣。AFP 抵扣表里输入只有一个系数 → 默认 1（不打折）。
+        # 若控制台实测证明缓存命中按 4 折抵扣，改成 0.4。
+        cacheReadDiscount: 1
+        # 本轮 AFP 超过这个数，实时段追加「尽快收尾」。
+        warnAfterAfp: 400
+        showMeter: true
+        # 实时段贴到提示词队尾，避免它每步变动的字数打掉前缀缓存（这只影响延迟，不影响 AFP）。
+        liveSectionAtTail: true

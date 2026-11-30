@@ -1,0 +1,24 @@
+# dsh-qwen-bridge bundle patch：向 profile 层栈插入本地 Qwen3-8B 只读执行桥
+# 端点固定 127.0.0.1:8082，模型固定 qwen3-8b，无云端回退。
+- insert:
+    - id: dsh-qwen-bridge
+      name: 'dsh-qwen-bridge'
+      config:
+        enabled: true
+        baseURL: 'http://127.0.0.1:8082/v1'
+        model: 'qwen3-8b'
+        # 软上限：只提示，不拦截
+        softLimitTokens: 16000
+        # 硬上限：超过直接拒绝发送，不盲目重试
+        hardLimitTokens: 30000
+        # 最大 LLM 循环轮数（含最后无工具调用的收尾轮）
+        maxLlmRounds: 4
+        # 单次任务最多工具调用次数
+        maxToolCalls: 6
+        requestTimeoutMs: 120000
+        toolTimeoutMs: 20000
+        # 只读白名单目录：任何越界路径都会被拒。按需增删，必须是绝对路径。
+        allowRoots:
+          - G:\Users\Administrator\Documents\deepseek-harness\default-workspace
+          - I:\DSHHome\AGENTS.md
+        allowWrite: false

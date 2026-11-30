@@ -1,0 +1,6 @@
+# Mount the local console-window guard bundle. One Host row registers the
+# `nowindow_watch` and `nowindow_scan` tools; the plugin injects only the
+# `tools` and `systemPrompt` services.
+- insert:
+    - id: nowindow
+      name: '@local/dsh-nowindow'

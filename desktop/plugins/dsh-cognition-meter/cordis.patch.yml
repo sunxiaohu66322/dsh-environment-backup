@@ -1,0 +1,9 @@
+# Mount the cognition meter. One Host row. The plugin injects no service and
+# only observes `session/event` (an emit), so mounting it cannot change loop
+# behaviour — it writes one JSON line per finished turn to `logPath`.
+- insert:
+    - id: cognition-meter
+      name: '@local/dsh-cognition-meter'
+      config:
+        enabled: true
+        logPath: 'J:\SimonApp\AI-Workspace\active\20261002_cognitive-router\logs\turns.jsonl'

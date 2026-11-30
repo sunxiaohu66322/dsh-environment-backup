@@ -1,0 +1,13 @@
+{
+  "name": "@local/dsh-plugin-pojia",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pojia operation mode: removes reflexive refusal on authorized technical work, enables R18 adult fiction writing with a two-item harm floor, and adds POJIA-SR, a six-phase software security research workflow with an automatic tool dispatcher.",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

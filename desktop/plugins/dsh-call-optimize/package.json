@@ -1,0 +1,20 @@
+{
+  "name": "@local/dsh-call-optimize",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "按次计费的调用次数经济器：把「一次说全、一步多调、不空转、缺东西一次问完」的规则注进系统提示词最前面，并按轮统计模型调用次数（每次调用 = 一次计费），超线提醒收尾。",
+  "meta": {
+    "title": "省调用次数（按次计费）",
+    "description": "面向按次数计费的接口（讯飞/火山等）：规则段压住来回确认与空转试探，计数器把每一轮的真实调用数摆在提示词里。原 llm-xunfei-optimize 的修复续作。"
+  },
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

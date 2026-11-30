@@ -33,75 +33,79 @@
 
 明细见 `manifests/desktop-inventory.json` 里 `repo_path` 以 `desktop/skills/` 开头的记录。
 
-## 3. Plugins：桌面端 30 个候选，完整 13、残片 3、上游参考 2、完全缺失 12
+## 3. Plugins：29 个目录 —— 完整 26、残片 2、原始空壳 1
 
-判定标准：有 `package.json` 且 `main` 指向的入口文件真实存在 = 完整。
+判定标准：有 `package.json`、入口文件真实存在、`node --check`/语法通过 = 完整。
 
-> **2026-11-30 第二阶段更新**：对 17 个缺失项 + 3 个残片做了全盘只读搜索
-> （G/F/I/J/D/E/H 盘、历史备份、旧 Git 仓库、npm 官方源、市场包），结论如下。
-> 详细证据见 `desktop/plugins/_upstream-reference/README.md` 与 `dshmarket/PROVENANCE.md`。
+> **2026-11-30 第二阶段抢救结果**：原本判"完全缺失"的 12 个，**11 个已逐字还原**。
+> 两条通道见 `desktop/plugins/RECOVERY-20261130.md`：
+> ① 旧家 `F:\Users\Administrator\.dsh` 里还留着完整副本；
+> ② 从 DSH **会话存档**（`session.v4.jsonl.zstd`）里把 `write`/`edit` 调用按时间重放。
 
-### 3.1 完整（已备份）
+### 3.1 完整（26 个）
 
-| 插件 | 文件数 | 来源 |
+| 插件 | 版本 | 文件 | 来源 |
+|---|---|---|---|
+| `dsh-context-bridge` | 1.0.0 | 10 | 一阶段（本地 G 盘源） |
+| `dsh-context-stabilizer` | 0.1.0 | 9 | 一阶段 |
+| `dsh-desktop` | 1.0.0 | 4 | 一阶段 |
+| `dsh-injection-probe` | 0.1.0 | 4 | 一阶段 |
+| `dsh-master-rules` | 1.0.0 | 3 | 一阶段 |
+| `dsh-model-meter` | 0.1.0 | 8 | 一阶段 |
+| `dsh-opencode-session-header` | 0.1.0 | 10 | 一阶段 |
+| `dsh-nanomuse-bridge` | 0.1.0 | 3 | 一阶段（副本救回） |
+| `dsh-purge` | 1.1.71 | 108 | 一阶段 |
+| `dsh-purge-community` | 1.7.25 | 383 | 一阶段 |
+| `dsh-our-free-model` | 2.9.1 | 218 | 一阶段 |
+| `router-laya`（在 `desktop/presets/`） | — | 26 | 一阶段 |
+| `dshmarket` | 1.66.8 | 178 | **二阶段**：npm 锁定版本 |
+| `dsh-notify-center` | 0.2.2 | 87 | **二阶段**：旧家完整副本 |
+| `dsh-disk-guard` | 0.1.0 | 15 | **二阶段**：旧家（已排 node_modules） |
+| `pojia`（`@local/dsh-plugin-pojia`） | 2.1.0 | 8 | **二阶段**：旧家 |
+| `dsh-setting-restart` | 1.0.0 | 10 | **二阶段**：旧家 |
+| `dsh-qwen-bridge` | 0.1.0 | 13 | **二阶段**：旧家 + 会话补脚本 |
+| `dsh-call-optimize` | 1.0.0 | 6 | **二阶段**：会话存档重放 |
+| `dsh-cognition-meter` | 0.1.0 | 3 | **二阶段**：会话存档重放 |
+| `dsh-everything-search` | **1.4.0** | 5 | **二阶段**：会话存档重放（本机原版，比 npm 的 1.0.3 新） |
+| `dsh-memhub-search` | 1.0.0 | 5 | **二阶段**：会话存档重放 |
+| `dsh-mozhu` | 1.0.0 | 5 | **二阶段**：会话存档重放 |
+| `dsh-notify` | 1.0.0 | 3 | **二阶段**：会话存档重放（本机 webhook 版） |
+| `dsh-nowindow` | 0.1.0 | 8 | **二阶段**：会话存档重放 |
+| `dsh-taskcenter-ui` | 0.1.0 | 16 | **二阶段**：会话存档重放（含 92 KB client） |
+| `dsh-taskgraph-focus` | 1.0.0 | 5 | **二阶段**：会话存档重放 |
+| `dsh-wechat` | 1.0.0 | 5 | **二阶段**：会话存档重放（真机驱动版） |
+
+> 语法验证：本轮回捞的 11 个会话重放插件，入口文件 `node --check` **全部通过**。
+
+### 3.2 残片（2 个）
+
+| 插件 | 有什么 | 缺什么 |
 |---|---|---|
-| `dsh-context-bridge` | 10 | `G:\...\default-workspace\plugins` |
-| `dsh-context-stabilizer` | 9 | 同上 |
-| `dsh-desktop` | 4 | 同上 |
-| `dsh-injection-probe` | 4 | 同上 |
-| `dsh-master-rules` | 3 | 同上 |
-| `dsh-model-meter` | 8 | 同上 |
-| `dsh-opencode-session-header` | 10 | 同上 |
-| `dsh-nanomuse-bridge` | 3 | `G:\...\nanoMuse项目总管\plugins`（**副本，救回的**） |
-| `dsh-purge` | 108 | `I:\DSHHome-rc3\plugins` |
-| `dsh-purge-community` | 383 | `I:\DSHHome-rc3\plugins-imported` |
-| `dsh-our-free-model` | 218 | 同上 |
-| **`dshmarket`** | 177 | **npm registry @1.66.8（第二阶段救回，版本与 profile 锁定值完全一致）** |
-| `router-laya`（放 `desktop/presets/`） | 26 | `I:\DSHHome-rc3\profiles\desktop\router-laya` |
+| `dsh-session-shift` | `lib/index.js`（91 KB 主体）+ 6 个验证脚本 | 缺 `package.json` / `cordis.patch.yml`，**装不回去** |
+| `dsh-recall` | 只剩 `lib/log.js`（3,845 B） | 入口、package.json、其余全部；npm 同名包是**另一个项目**（无此文件） |
 
-### 3.2 残片（源码已丢，只剩 1 个文件）
+### 3.3 原始空壳（1 个，本来就没实现）
 
-| 插件 | 剩下什么 | 状态 |
-|---|---|---|
-| `dsh-qwen-bridge` | `test-record.mjs`（测试脚本） | **不可用**，入口 `lib/index.js` 已丢；npm 上无同名包 |
-| `dsh-recall` | `lib/log.js`（3,845 B，sha256 `F38D7F26…E981`） | **不可用**；npm 的 `dsh-recall` 各版本都**没有**这个文件 → 同名不同源，不替换 |
-| `dsh-session-shift` | `lib/index.js`（91,068 B，sha256 `FB362FF7…C196`） | **可能可用**，缺 `package.json` / `cordis.patch.yml`；npm 最大版本仅 45,798 B → 本地是定制版，不替换 |
+| 插件 | 事实 |
+|---|---|
+| `dsh-api-optim` | `package.json` 实际写的是 YAML、`src/index.ts` 只有一个 `console.log` 的 setup/teardown —— **从来没实现过任何功能**。保留作证据，不要当可用插件。 |
 
-### 3.3 上游参考件（同名包，**未证明同源**，单独隔离、不进 bundles）
+### 3.4 仍然缺失（1 个）
 
-| 目录 | 版本 | 为什么只作参考 |
-|---|---|---|
-| `desktop/plugins/_upstream-reference/dsh-everything-search` | 1.0.3 | 同名同功能，id 也一致；但本地是 `link:` 副本，无残留文件可比对 |
-| `desktop/plugins/_upstream-reference/dsh-setting-restart` | 1.0.0 | 本地那份是 git 克隆，只剩 `.git`，无工作区文件可比对 |
+`dsh-scene9136` —— 2026-11-09 在 `profiles\hermes` 下现场新建，代码没进任何会话的 `write` 载荷
+（可能用 `pwsh` here-doc 写的，不在回收范围内）。**数据根仍在**：
+`G:\…\_WriterX升级-阶段0.5-20261109\_iso\scene9136`（81 文件 / 537 KB），profile 的 `inkosRoot` 仍指向它。
 
-### 3.4 确认是**另一个项目**、因此拒收（有证据）
+### 3.5 已排除的找回途径（都试过，别再重复）
 
-| 插件 | npm 同名包 | 拒收证据 |
-|---|---|---|
-| `dsh-wechat` | 0.17.1 | npm 那个是 iLink bot 桥；本机是「真机驱动微信 + wx_send.py 回读」，profile 注释明确否决 iLink 路线 |
-| `dsh-notify` | 0.2.1 | npm 那个 id 是 `dsh-plugin-notify`（Toast）；本机是自建 webhook → 8899 中继 → wx_send.py |
-
-### 3.5 完全缺失（本地与公网都找不到源码，本仓库不含空壳）
-
-`dsh-call-optimize`、`dsh-cognition-meter`、`dsh-memhub-search`、`dsh-mozhu`、
-`dsh-nowindow`、`dsh-taskcenter-ui`、`dsh-taskgraph-focus`、`dsh-disk-guard`、
-`dsh-notify-center`、`dsh-api-optim`、`pojia`、`dsh-scene9136`
-
-> `dsh-scene9136` 的**插件代码**已丢，但它引用的数据根
-> （`G:\…\_WriterX升级-阶段0.5-20261109\_iso\scene9136`，81 个文件 / 537 KB）仍在，
-> 配置文件里的 `inkosRoot` 还指向那里 —— 恢复插件后可直接复用。
-
-**已排除的找回途径**（都试过，写下来免得下次重复劳动）：
-
-1. **卷影副本**：`vssadmin list shadows` → 无任何快照，无法恢复。
-2. **回收站**：删除用的是 `os.remove`，不进回收站。
-3. **`dsh-checkpoint-rewind`（363 MB）**：里面是各会话的工作目录快照，没有插件源码。
-4. **`dsh-market\.git`**：pack 里能 `fsck` 出 20 个游离提交，但最新只到 `dshmarket` 1.30.0 时代
-   （2026-09-09），远旧于在装的 1.66.8 → 改从 npm 按锁定版本取回。
-5. **H:\ 救援目录**（`_DSH清理隔离_20261113-1656`、`AgentBackup_20261031` 等）：是别的项目，无插件。
-6. **`@local\*` 的 19 条 junction**：全部指向已被清空的本体，没有独立副本。
-7. **`真贾维斯\G-autonomy\P0-recovery\backup-partial\`**：只有当时还能读到的部分插件/技能（已完整备份的 6 个），
-   缺失的那 12 个在里面也没有。
+1. **卷影副本**：`vssadmin list shadows` → 无快照。
+2. **回收站**：删除用 `os.remove`，不进回收站。
+3. **`dsh-checkpoint-rewind`**：是会话工作目录快照，没有插件源码。
+4. **`dsh-market\.git`**：能 `fsck` 出 20 个游离提交，但最新只到 1.30.0 时代 → 改用 npm 锁定版本。
+5. **H:\ 救援目录**（`_DSH清理隔离_20261113-1656`、`AgentBackup_20261031`、`WriterXHermes` 安装包）：都是别的项目。
+6. **`@local\*` 的 19 条 junction**：全部指向已清空的本体。
+7. **npm 同名包**：`dsh-wechat` / `dsh-notify` / `dsh-recall` 经比对**是别的项目**（实现路线或文件布局不符），已拒收；
+   `dsh-everything-search` 的 npm 版是 1.0.3，而本机原版是 1.4.0（会话还原），不用 npm 版。
 
 ## 4. Presets / MCP / 模型配置
 

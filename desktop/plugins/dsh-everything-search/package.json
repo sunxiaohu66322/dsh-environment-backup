@@ -1,0 +1,15 @@
+{
+  "name": "@local/dsh-everything-search",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "description": "Find local files and folders by name through the Everything (voidtools) index, as a native DSH tool.",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@local/dsh-notify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "把 DSH 的 turn/end 事件 POST 给本机通知中继（8899）。自带落盘日志，加载与投递都可验证。",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

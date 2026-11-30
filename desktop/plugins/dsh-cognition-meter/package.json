@@ -1,0 +1,15 @@
+{
+  "name": "@local/dsh-cognition-meter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-time per-turn cognition accounting for the DSH agent loop (observation only; cannot influence the loop).",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

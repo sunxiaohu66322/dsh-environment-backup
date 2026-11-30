@@ -1,0 +1,15 @@
+{
+  "name": "@local/dsh-mozhu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "墨枢 (PlotPilot) control surface: read and write the running app's model profiles, embedding settings and novel settings from DSH, plus a one-shot repair for the Responses-API crash that breaks every 推演 run.",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "dsh-qwen-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "本地 Qwen3-8B 独立轻量只读执行桥：自建最小请求，不继承主会话上下文，只发安全规则+任务+read/glob/grep。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "scripts/**"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@local/dsh-taskgraph-focus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Injects the current Task Graph focus (and pending-proposal count) into every session's system prompt, so the agent always knows what the master is working on. Read-only: it never writes to the graph or to graph.db.",
+  "meta": {
+    "title": "任务图谱焦点",
+    "description": "把 http://127.0.0.1:9134/api/context 的当前焦点与待确认数注入系统提示词。只读，不写图。"
+  },
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
