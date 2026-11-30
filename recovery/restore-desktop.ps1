@@ -77,7 +77,8 @@ foreach ($f in 'MASTER.md', 'AGENTS.md', 'prompt-inject.md') {
 }
 Copy-TreeMapped 'shared/agent-rules' (Join-Path $TargetRoot 'rules') 'rules'
 Copy-TreeMapped 'shared/common-assets/scripts' (Join-Path $TargetRoot 'scripts') 'scripts'
-foreach ($f in 'cordis.patch.yml', 'disk-guard.yaml', 'dsh-memoir.settings.json') {
+foreach ($f in 'cordis.patch.yml', 'disk-guard.yaml', 'dsh-memoir.settings.json',
+              'gpu-lease.json', 'skin-center-active.json') {
     Copy-Mapped "shared/common-assets/$f" (Join-Path $TargetRoot $f) 'home-config'
 }
 
