@@ -39,6 +39,23 @@
 ### 回滚方式
 删除远端仓库即可，本地环境不受影响（本仓库是副本，不是迁移）。
 
+### 恢复测试（2026-11-30 实跑，不是"应该可以"）
+
+```
+git clone https://github.com/sunxiaohu66322/dsh-environment-backup.git final
+→ HEAD ee24f48
+
+pwsh -File recovery/verify-restore.ps1
+  清单条目: 1233  一致: 1233  不一致: 0  缺失: 0   全部一致 ✅
+
+pwsh -File recovery/restore-full.ps1 -TargetRoot D:\DSH_Cache\restore-verify\target-final
+→ 恢复完成，随后自动验收：
+  清单条目: 1233  一致: 1233  不一致: 0  缺失: 0   全部一致 ✅
+```
+
+首次克隆时曾出现 961 项指纹不符，根因是 checkout 的 CRLF 转换（不是丢文件），
+已在提交 `f1fefe7` 用 `.gitattributes`（`* -text`）修掉并重新克隆复验通过。
+
 ---
 
 ## 模板（下次照这个写）
