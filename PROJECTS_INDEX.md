@@ -10,7 +10,7 @@
 
 | # | 仓库 | 私有 | 内容 | 文件数 | 容量 | 恢复测试 |
 |---|---|---|---|---|---|---|
-| 1 | [`dsh-environment-backup`](https://github.com/sunxiaohu66322/dsh-environment-backup) | ✅ | DSH 环境本体：指令 / 规则 / profile / 插件 / 技能 / preset / MCP / 模型配置 / 项目源码 | 1,771 | 36.3 MB | ✅ 通过 |
+| 1 | [`dsh-environment-backup`](https://github.com/sunxiaohu66322/dsh-environment-backup) | ✅ | DSH 环境本体：指令 / 规则 / profile / 插件 / 技能 / preset / MCP / 模型配置 / 项目源码 | 1,764 | 36.2 MB | ✅ 通过 |
 | 2 | [`dsh-local-service-center`](https://github.com/sunxiaohu66322/dsh-local-service-center) | ✅ | 本地服务控制中心 v1.6.0（PyQt6 桌面工具）完整源码 + 状态库 | 553 | 2.2 MB | ✅ 通过 |
 | 3 | [`dsh-project-navigation`](https://github.com/sunxiaohu66322/dsh-project-navigation) | ✅ | 项目导航 9180（Python 标准库服务 + Vite/React 原型）源码 + 设计文档 | 126 | 1.8 MB | ✅ 通过 |
 
@@ -20,7 +20,7 @@
 
 | 项目 | GitHub 仓库 | 本地源码位置 | 状态 | 最新版本 | 已备份 | 恢复测试 | 与 DSH 的关系 |
 |---|---|---|---|---|---|---|---|
-| **DSH Desktop 环境** | `dsh-environment-backup` | `I:\DSHHome-rc3`（profile `desktop`） | 生产稳定 | DSH 0.22 rc3 | ✅ 1,771 文件 | ✅ | 本体 |
+| **DSH Desktop 环境** | `dsh-environment-backup` | `I:\DSHHome-rc3`（profile `desktop`） | 生产稳定 | DSH 0.22 rc3 | ✅ 1,764 文件 | ✅ | 本体 |
 | **DSH CLI（ACP）** | 同上 `cli/` | `I:\DSHHome-rc3\profiles\acp` | 未验收，仅配置层 | — | ⚠️ 只有 4 个配置文件 | ✅（配置层） | 本体（建设中） |
 | **本地服务控制中心** | `dsh-local-service-center` | `G:\…\default-workspace\本地服务控制中心` | 生产在用 | **v1.6.0**（`app/paths.py`） | ✅ 553 文件 | ✅ | 生态入口：DSH 相关服务的启停 / 端口门牌 / 资产台账 |
 | **项目导航** | `dsh-project-navigation` | `G:\…\default-workspace\项目导航` | 生产在用（9180 + 公网） | 见 `NAV_CURRENT_STATE.md` | ✅ 126 文件 | ✅ | 生态：长期项目的状态总线 |
