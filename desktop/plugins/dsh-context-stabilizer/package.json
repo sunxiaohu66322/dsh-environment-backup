@@ -1,0 +1,23 @@
+{
+  "name": "@local/dsh-context-stabilizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Keeps the assembled prompt prefix stable and reports which layer changed when it is not: a small frozen resident layer, an on-demand index for everything else, and four hashes per turn recorded on disk.",
+  "meta": {
+    "title": "上下文稳定器",
+    "description": "把过大的规则文件拆成「常驻层 + 按需层」，让每轮发送给模型的前缀逐字稳定，并记录是哪一层变化破坏了前缀。"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "main": "src/index.ts",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

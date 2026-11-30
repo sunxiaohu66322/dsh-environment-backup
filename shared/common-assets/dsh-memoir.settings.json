@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "language": "zh",
+  "announceToAgent": true,
+  "autoDistill": false,
+  "autoDistillEvery": 1,
+  "autoDistillCooldownMin": 0,
+  "autoDistillMinTools": 1,
+  "hotMemoryTokens": 900,
+  "hotMemoryMaxTokens": 1200,
+  "readDefaultLimit": 8,
+  "readMaxLimit": 30,
+  "sessionSnapshotMax": 128,
+  "queryCacheSize": 128
+}

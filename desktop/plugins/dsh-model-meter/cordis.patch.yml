@@ -1,0 +1,27 @@
+- insert:
+  - id: dsh-model-meter
+    name: dsh-model-meter
+    config:
+      enabled: true
+      # 记账落盘目录（本地存储优先）。留空 = 用 $DSH_HOME/model-meter/
+      dataDir: ""
+      # 每笔请求落盘节流（毫秒）。记账在推理关键路径上，绝不同步写盘。
+      flushMs: 3000
+      # 明细保留条数（内存）
+      memoryLimit: 500
+      # ── 显卡采样（低频，60 秒一次；关掉填 false）──
+      # 只读 nvidia-smi，不启动任何 GPU 任务、不占显存。
+      gpuEnabled: true
+      gpuSampleMs: 60000
+      # ── 角色分类（按真实 provider/model 归类，不按名字猜）──
+      # 本地执行：固定本地端点，不允许静默云端回退
+      localExecProviders:
+        - qwen3-8b
+      # 云端执行：显式 provider=opencode-go2
+      cloudExecProviders:
+        - opencode-go2
+      # 主思考：GUI 当前选中的主模型，不写死（除下列外一律按「主思考」以外的真实 provider 归类）
+      # 说明：主思考模型由 GUI 决定，本插件只记它真实的 provider/model，不做任何覆盖。
+      # ── 电价（用于本地运行成本；未知留 null，报表显示「未知」）──
+      pricePerKwh: null
+      currency: CNY

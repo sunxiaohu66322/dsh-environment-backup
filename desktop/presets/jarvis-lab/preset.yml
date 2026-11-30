@@ -1,0 +1,3 @@
+name: JARVIS 实验室
+description: P2 技术验证专用最小预设。完整继承 value-mode 的工具面，额外挂一个只读诊断插件 jarvis_probe，用于验证 host 服务可见性、会话调度与上下文交接能力。仅测试用，不是完整总管。
+order: 99

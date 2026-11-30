@@ -1,0 +1,15 @@
+{
+  "name": "@local/dsh-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows 桌面自动化：按控件名点击（不靠坐标）、读控件树、打字、快捷键 —— 六件套 desktop_* 工具。",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

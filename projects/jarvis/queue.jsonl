@@ -1,0 +1,14 @@
+{"group":"P4","owner":"p4-ui/p4-verify","id":"V01-P4","title":"图形化任务指挥中心 V0.1","status":"DONE","note":"9137 上线，10 项验收 8过2修"}
+{"group":"A","owner":"a-brain","id":"V02-A","title":"消息防丢失与管理大脑联动（首版）","status":"DONE","note":"15条真消息/四态齐；有10张测试卡污染已清"}
+{"group":"B","owner":"b-chart","id":"V02-B","title":"动态总控页面深化（首版）","status":"DONE","note":"9项过；vendor曾丢文件已补"}
+{"group":"C","owner":"p4-dsbot","id":"C-DSBOT","title":"DS-Bot 融合评估","status":"DONE","note":"结论B选择性复用，不整包"}
+{"group":"A","owner":"a-fix","id":"A2-FIX","title":"A 组四处缺陷修复（八阶段/去重/授权分级/测试隔离）","status":"RUNNING","files":"ingest_watch.py;intent.py;inbox.py;dedup.py;ledger/"}
+{"group":"B","owner":"b-data","id":"B2-DATA","title":"B 组数据口径与契约（server.py）","status":"RUNNING","files":"server.py;B-DATA-契约.md"}
+{"group":"B","owner":"ui-datadog","id":"UI-DD","title":"Datadog 风格整页重写（index.html）","status":"RUNNING","files":"index.html"}
+{"group":"C","owner":"c-monitor","id":"C2-MON","title":"自主健康监控+有限自动恢复","status":"RUNNING","files":"health_monitor.py;monitor_loop.py"}
+{"group":"D","owner":"d-import","id":"D2-IMP","title":"外部对话正式集成（禁cookie注入/显式白名单/受控写入）","status":"RUNNING","files":"reader.mjs;bind.mjs"}
+{"group":"A","owner":"lead","id":"A1-BUSY","title":"busyEnter steer→queue","status":"WAIT_AUTH","note":"需授权+重启生产Host"}
+{"group":"D","owner":"lead","id":"D3-LIVE","title":"外部对话首次生产联调（p-b0e5dcc0）","status":"WAIT_AUTH","note":"需授权写生产库"}
+{"group":"E","owner":"TBD","id":"E1-DEPLOY","title":"迁移稳定目录+依赖哈希固定+独立验收","status":"PENDING","note":"等 A/B/C/D 修复回"}
+{"group":"E","owner":"TBD","id":"E2-ACCEPT","title":"端到端十二项真实验收","status":"PENDING","note":"等 E1"}
+{"id":"V3-ARCH","group":"V3","status":"RUNNING","owner":"v3-arch","task":"Plane 后端源码研究 + JARVIS 能力差距审计（Phase 0，只研究）","files":"p5-arch\\","note":"叠加任务；只读 plane 源码，不写生产","ts":"2026-11-29T10:53:35"}

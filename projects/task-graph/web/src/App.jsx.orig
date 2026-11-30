@@ -1,0 +1,1156 @@
+import React, { useState, useCallback, useMemo, useEffect, useRef } from 'react';
+import {
+  ReactFlow, Controls, Background, MiniMap, addEdge,
+  useNodesState, useEdgesState, Panel, MarkerType,
+  Handle, Position, BaseEdge, getBezierPath,
+} from '@xyflow/react';
+import '@xyflow/react/dist/style.css';
+import dagre from 'dagre';
+
+// ─── Config ───
+const STATUS_OPTS = [
+  { key: 'pending', icon: '⬜', label: '待开始', color: '#484f58' },
+  { key: 'in_progress', icon: '🔄', label: '进行中', color: '#d29922' },
+  { key: 'completed', icon: '✅', label: '已完成', color: '#238636' },
+  { key: 'paused', icon: '⏸️', label: '已暂停', color: '#8b949e' },
+  { key: 'blocked', icon: '🚫', label: '已阻塞', color: '#da3633' },
+  { key: 'cancelled', icon: '❌', label: '已取消', color: '#484f58' },
+];
+const STATUS_MAP = Object.fromEntries(STATUS_OPTS.map(s => [s.key, s]));
+
+const CAT_COLORS = {
+  '开发': '#1f6feb', '调试': '#d29922', '调研': '#8957e5',
+  '运维': '#3fb950', '电商': '#f778ba', '其他': '#8b949e', '未分类': '#484f58',
+};
+const PRIORITY_OPTS = ['P0', 'P1', 'P2', 'P3'];
+const ICONS = ['🐛','✨','🔧','📝','🧪','🚀','🎨','🔬','📊','🌐','🕷️','💻','⚙️','🧠','📌','🎯','🔥','💡','🏗️','📦'];
+
+const CARD_SIZES = {
+  S: { minWidth: 160, maxWidth: 200, fontSize: 11, titleSize: 12 },
+  M: { minWidth: 200, maxWidth: 260, fontSize: 12, titleSize: 13 },
+  L: { minWidth: 260, maxWidth: 340, fontSize: 13, titleSize: 15 },
+};
+
+const PRESET_COLORS = [
+  { name: '默认', value: null },
+  { name: '红', value: '#f85149' },
+  { name: '橙', value: '#d29922' },
+  { name: '黄', value: '#e3b341' },
+  { name: '绿', value: '#238636' },
+  { name: '青', value: '#39c5cf' },
+  { name: '蓝', value: '#1f6feb' },
+  { name: '紫', value: '#8957e5' },
+  { name: '粉', value: '#f778ba' },
+  { name: '灰', value: '#484f58' },
+];
+
+// hex → rgba
+function hexToRgba(hex, opacity) {
+  if (!hex) return undefined;
+  const h = hex.replace('#', '');
+  if (h.length < 6) return undefined;
+  const r = parseInt(h.substring(0, 2), 16);
+  const g = parseInt(h.substring(2, 4), 16);
+  const b = parseInt(h.substring(4, 6), 16);
+  return `rgba(${r}, ${g}, ${b}, ${(opacity ?? 30) / 100})`;
+}
+
+// 生成 UUID edge_id（避免拼接竞态）
+function genEdgeId() {
+  return `edge_${Date.now().toString(36)}_${Math.random().toString(36).substring(2, 8)}`;
+}
+
+// 日期格式化：把 "2026-05-01 12:34:56" 或时间戳 → "05-01"
+function fmtDate(s) {
+  if (!s) return '?';
+  const str = String(s);
+  const m = str.match(/(\d{4})-(\d{2})-(\d{2})/);
+  if (m) return `${m[2]}-${m[3]}`;
+  const d = new Date(str);
+  if (!isNaN(d.getTime())) return `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  return '?';
+}
+
+// ─── Task Node ───
+function TaskNode({ id, data, selected }) {
+  const st = STATUS_MAP[data.status] || STATUS_MAP.pending;
+  const cc = CAT_COLORS[data.category] || '#484f58';
+  // 样式区分：人工卡(is_manual=1) 或 锁定的 AI 卡(is_locked=1) → 100% 不透明 + 实线边框
+  // AI 卡(is_manual=0 && !is_locked) → 30% 透明 + 虚线边框
+  // 待审 draft 卡(is_draft=1) → 20% 透明 + 虚线边框 + "待审" 标签
+  const isSolid = data.is_manual || data.is_locked;
+  const isDraft = data.is_draft;
+  const defaultOpacity = isSolid ? 100 : (isDraft ? 20 : 30);
+  const bgColor = data.bgColor ? hexToRgba(data.bgColor, data.bgOpacity ?? defaultOpacity) : null;
+  const size = CARD_SIZES[data.cardSize] || CARD_SIZES.M;
+  const borderStyle = isSolid ? 'solid' : 'dashed';
+  const [copied, setCopied] = useState(false);
+  // 快速复制：把卡片信息变成 Markdown，粘到 XMind / 思维导图软件
+  const handleCopy = useCallback((e) => {
+    e.stopPropagation();
+    const tid = id || '';
+    const md = [
+      `## ${data.label || '无标题'}`,
+      '',
+      `- 状态: ${st.label}`,
+      `- 优先级: ${data.priority || 'P2'}`,
+      `- 进度: ${data.progress || 0}%`,
+      `- 分类: ${data.category || '未分类'}`,
+      data.description ? `- 描述: ${data.description}` : null,
+      data.blocking ? `- 阻塞: ${data.blocking}` : null,
+      '',
+      `链接: http://192.168.0.103:9125/?task=${tid}`,
+    ].filter(Boolean).join('\n');
+    navigator.clipboard.writeText(md).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1200);
+    }).catch(err => console.error('[RF] copy failed:', err));
+  }, [id, data, st]);
+  // cat-/cluster- 是分组节点，不显示复制按钮
+  const showCopyBtn = !(id?.startsWith('cat-') || id?.startsWith('cluster-'));
+  return (
+    <div className="task-node-card" style={{
+      borderColor: cc,
+      borderStyle,
+      background: bgColor || undefined,
+      outline: selected ? '2px solid #58a6ff' : 'none',
+      outlineOffset: 2,
+      minWidth: size.minWidth,
+      maxWidth: size.maxWidth,
+      fontSize: size.fontSize,
+      position: 'relative',
+    }}>
+      <Handle id="left"   type="source" position={Position.Left}   isConnectableStart={true} isConnectableEnd={true} style={{ background: cc, width: 12, height: 12, zIndex: 10 }} />
+      <Handle id="top"    type="source" position={Position.Top}    isConnectableStart={true} isConnectableEnd={true} style={{ background: cc, width: 12, height: 12, zIndex: 10 }} />
+      <Handle id="right"  type="source" position={Position.Right}  isConnectableStart={true} isConnectableEnd={true} style={{ background: cc, width: 12, height: 12, zIndex: 10 }} />
+      <Handle id="bottom" type="source" position={Position.Bottom} isConnectableStart={true} isConnectableEnd={true} style={{ background: cc, width: 12, height: 12, zIndex: 10 }} />
+      {/* 锁定/人工标识 */}
+      {(data.is_manual || data.is_locked) && (
+        <span style={{ position: 'absolute', top: 4, right: 6, fontSize: 11 }} title={data.is_manual ? '人工添加（不被 AI 同步覆盖）' : 'AI 卡已锁定（主人改过，不被同步覆盖）'}>
+          {data.is_manual ? '🔒' : '🔧🔒'}
+        </span>
+      )}
+      {/* 待审标识 */}
+      {isDraft && (
+        <span style={{ position: 'absolute', top: 4, right: 6, fontSize: 10, background: '#d29922', color: '#fff', padding: '1px 6px', borderRadius: 4 }}>待审</span>
+      )}
+      {/* 快速复制按钮（右下角，点击复制 Markdown 到剪贴板，方便粘到 XMind） */}
+      {showCopyBtn && (
+        <button
+          onClick={handleCopy}
+          title="复制任务信息（Markdown 格式，可粘到 XMind）"
+          style={{
+            position: 'absolute', bottom: 3, right: 4, zIndex: 20,
+            background: copied ? '#238636' : 'rgba(88,166,255,0.15)',
+            border: `1px solid ${copied ? '#2ea043' : 'rgba(88,166,255,0.4)'}`,
+            borderRadius: 4, color: copied ? '#fff' : '#58a6ff',
+            fontSize: 11, padding: '1px 6px', cursor: 'pointer',
+            lineHeight: 1.4, fontWeight: 600,
+          }}
+        >
+          {copied ? '✓' : '📋'}
+        </button>
+      )}
+      <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4, paddingRight: (data.is_manual || data.is_locked || isDraft) ? 16 : 0 }}>
+        <span style={{ fontSize: 16 }}>{data.icon || st.icon}</span>
+        <span style={{ fontSize: 10, padding: '1px 6px', borderRadius: 4, background: st.color + '20', color: cc, fontWeight: 600 }}>{data.category}</span>
+        {data.priority && <span style={{ fontSize: 10, color: data.priority === 'P0' ? '#f85149' : data.priority === 'P1' ? '#d29922' : '#8b949e', fontWeight: 700 }}>{data.priority}</span>}
+      </div>
+      <div style={{ fontWeight: 600, fontSize: size.titleSize, marginBottom: 6 }}>{data.label}</div>
+      {data.description && <div style={{ fontSize: 11, color: 'var(--node-subtext)', marginBottom: 4, lineHeight: 1.4 }}>{data.description.substring(0, 60)}{data.description.length > 60 ? '…' : ''}</div>}
+      <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+        <div style={{ flex: 1, height: 4, background: 'var(--node-progress-bg)', borderRadius: 2, overflow: 'hidden' }}>
+          <div style={{ width: (data.progress || 0) + '%', height: '100%', background: st.color, borderRadius: 2 }} />
+        </div>
+        <span style={{ fontSize: 10, color: 'var(--node-subtext)' }}>{data.progress || 0}%</span>
+      </div>
+      {data.blocking && <div style={{ marginTop: 4, fontSize: 10, color: '#f85149', background: '#f8514911', padding: '2px 6px', borderRadius: 4 }}>🚫 {data.blocking.substring(0, 30)}</div>}
+      {Array.isArray(data.tags) && data.tags.length > 0 && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginTop: 6, paddingTop: 6, borderTop: '1px dashed rgba(127,127,127,0.25)' }}>
+          {data.tags.map((tag, i) => (
+            <span key={i} style={{
+              fontSize: 10, padding: '1px 6px', borderRadius: 4,
+              background: 'rgba(88, 166, 255, 0.15)', color: '#58a6ff',
+              border: '1px solid rgba(88, 166, 255, 0.3)',
+            }}>{tag}</span>
+          ))}
+        </div>
+      )}
+      {/* 日期标签：开始→结束(未完成显示???)，一眼看出任务拖多久 */}
+      {(data.created_at || data.updated_at) && (
+        <div style={{ marginTop: 4, paddingTop: 4, borderTop: '1px dashed rgba(127,127,127,0.2)', fontSize: 10, color: 'var(--node-subtext)', display: 'flex', alignItems: 'center', gap: 4 }}>
+          <span>📅</span>
+          <span style={{ fontWeight: 600 }}>{fmtDate(data.created_at)}</span>
+          <span>→</span>
+          <span style={{ fontWeight: 700, color: data.status === 'completed' ? 'var(--node-subtext)' : '#d29922' }}>
+            {data.status === 'completed' ? fmtDate(data.updated_at) : '???'}
+          </span>
+        </div>
+      )}
+      {/* 待审卡片采纳/拒绝按钮（D5人工校验闭环，调后端adopt/reject接口） */}
+      {isDraft && (
+        <div style={{ display: 'flex', gap: 4, marginTop: 6 }}>
+          <button
+            onClick={(e) => { e.stopPropagation(); fetch(`/api/drafts/${id.replace('draft-', '')}/adopt`, { method: 'POST' }).then(r => r.json()).then(res => { if (res.ok || res.task_id) window.dispatchEvent(new Event('draft-changed')); else alert('采纳失败: ' + (res.error || '未知')); }).catch(err => alert('网络错误: ' + err)); }}
+            style={{ flex: 1, padding: '4px 8px', background: '#238636', border: '1px solid #2ea043', borderRadius: 4, color: '#fff', fontSize: 11, fontWeight: 600, cursor: 'pointer' }}
+          >✓ 采纳</button>
+          <button
+            onClick={(e) => { e.stopPropagation(); fetch(`/api/drafts/${id.replace('draft-', '')}/reject`, { method: 'POST' }).then(r => r.json()).then(res => { if (res.ok) window.dispatchEvent(new Event('draft-changed')); else alert('拒绝失败: ' + (res.error || '未知')); }).catch(err => alert('网络错误: ' + err)); }}
+            style={{ flex: 1, padding: '4px 8px', background: '#da3633', border: '1px solid #f85149', borderRadius: 4, color: '#fff', fontSize: 11, fontWeight: 600, cursor: 'pointer' }}
+          >✗ 拒绝</button>
+        </div>
+      )}
+    </div>
+  );
+}
+const nodeTypes = { taskNode: TaskNode };
+
+// ─── Gradient Edge (正常2px实线 + 颜色深→浅显方向 + BaseEdge 可选中/改备注/删) ───
+// 关键：用 BaseEdge 包裹，React Flow 才认这是可交互 edge（选中、双击改备注、Delete 删除）
+// 粗细：正常 2px（选中加粗到 4），实线不闪烁
+// 方向感：颜色从 source 深色渐变到 target 浅色，一眼看出方向
+function GradientEdge({ id, sourceX, sourceY, targetX, targetY, sourcePosition, targetPosition, style, markerEnd, data, selected, label, labelStyle, labelBgStyle, labelBgPadding, labelBgBorderRadius }) {
+  const [edgePath, labelX, labelY] = getBezierPath({
+    sourceX, sourceY, sourcePosition,
+    targetX, targetY, targetPosition,
+  });
+  const gradientId = `grad-${id}`;
+  const baseColor = style?.stroke || '#58a6ff';
+  const selectedBoost = selected ? 2 : 0;
+  const hexToRgbaStr = (hex, alpha) => {
+    if (!hex) return `rgba(88,166,255,${alpha})`;
+    const h = hex.replace('#', '');
+    if (h.length < 6) return `rgba(88,166,255,${alpha})`;
+    const r = parseInt(h.substring(0, 2), 16);
+    const g = parseInt(h.substring(2, 4), 16);
+    const b = parseInt(h.substring(4, 6), 16);
+    return `rgba(${r},${g},${b},${alpha})`;
+  };
+  return (
+    <>
+      <defs>
+        <linearGradient id={gradientId} gradientUnits="userSpaceOnUse" x1={sourceX} y1={sourceY} x2={targetX} y2={targetY}>
+          <stop offset="0%" stopColor={hexToRgbaStr(baseColor, 1)} />
+          <stop offset="100%" stopColor={hexToRgbaStr(baseColor, 0.35)} />
+        </linearGradient>
+      </defs>
+      {/* 主交互层：BaseEdge 保证可选中、可双击编辑备注、可 Delete 删除 */}
+      <BaseEdge
+        id={id}
+        path={edgePath}
+        markerEnd={markerEnd}
+        style={{
+          stroke: `url(#${gradientId})`,
+          strokeWidth: 2 + selectedBoost,
+          opacity: style?.opacity || 0.95,
+          cursor: 'pointer',
+        }}
+        interactionWidth={20}
+      />
+      {/* 连线备注标签 */}
+      {label && (
+        <g>
+          <rect
+            x={labelX - ((labelBgPadding?.[0] || 4) + (label.length * 4.5))}
+            y={labelY - 10}
+            width={(label.length * 9) + ((labelBgPadding?.[0] || 4) * 2)}
+            height={20}
+            rx={labelBgBorderRadius || 4}
+            fill={labelBgStyle?.fill || '#161b22'}
+            stroke="none"
+          />
+          <text
+            x={labelX}
+            y={labelY + 4}
+            textAnchor="middle"
+            fill={labelStyle?.fill || '#c9d1d9'}
+            fontSize={labelStyle?.fontSize || 11}
+            fontWeight={labelStyle?.fontWeight || 600}
+          >
+            {label}
+          </text>
+        </g>
+      )}
+    </>
+  );
+}
+const edgeTypes = { gradient: GradientEdge };
+
+// ─── Dagre Layout ───
+function dagreLayout(nodes, edges, direction = 'LR') {
+  if (!nodes.length) return { nodes, edges };
+  const g = new dagre.graphlib.Graph();
+  g.setDefaultEdgeLabel(() => ({}));
+  g.setGraph({ rankdir: direction, nodesep: 60, ranksep: 180, marginx: 60, marginy: 40 });
+  nodes.forEach(n => g.setNode(n.id, { width: 220, height: 90 }));
+  edges.forEach(e => g.setEdge(e.source, e.target));
+  dagre.layout(g);
+  return { nodes: nodes.map(n => { const pos = g.node(n.id); return { ...n, position: { x: pos.x - 110, y: pos.y - 45 } }; }), edges };
+}
+
+// ─── Clustering ───
+function clusterTasks(cat, tasks) {
+  const valid = tasks.filter(t => t.task_id);
+  if (!valid.length) return [];
+  const clusterDefs = {
+    '开发': { 'HAP': ['HAP','hermes','dispach'], '抖音': ['抖音','抖店','影刀','RPA'], '任务系统': ['任务','嗅探','V3'], '店铺运营': ['店铺','运营','管理'], '墨工鲁班': ['墨工','Aider','鲁班','算力'], 'Skill': ['skill','Everything'] },
+    '调试': { 'Hermes': ['Hermes','自动关','Gateway'], 'AssetManager': ['资产','8090'], 'MCP': ['MCP','MiniMax'] },
+    '调研': { 'HAP': ['HAP'], '技术': ['React','D3','WebSocket'], '任务管理': ['任务','看板'] },
+    '运维': { '安装': ['安装'], '监控': ['监控'], '迁移': ['迁移'] },
+  };
+  const defs = clusterDefs[cat];
+  if (!defs) return [{ id: `cluster-${cat}-other`, label: '其他', tasks: valid }];
+  const clusters = {}; Object.keys(defs).forEach(k => { clusters[k] = []; }); clusters['其他'] = [];
+  valid.forEach(task => {
+    const text = (task.title || '') + ' ' + (task.description || '');
+    let matched = false;
+    for (const [name, kws] of Object.entries(defs)) {
+      if (kws.some(kw => text.includes(kw))) { clusters[name].push(task); matched = true; break; }
+    }
+    if (!matched) clusters['其他'].push(task);
+  });
+  return Object.entries(clusters).filter(([, t]) => t.length > 0).map(([label, t]) => ({ id: `cluster-${cat}-${label}`, label, tasks: t }));
+}
+
+// ─── Build flow (合并 styles + drafts + 用户自定义 edge) ───
+function buildCategoryFlow(cat, tasks, colorMode, styles, drafts) {
+  const valid = tasks.filter(t => t.task_id);
+  const color = CAT_COLORS[cat] || '#484f58';
+  const edgeColor = colorMode === 'light' ? '#1a1a1a' : '#ffffff';
+  const clusters = clusterTasks(cat, valid);
+  const nodes = []; const edges = [];
+  const catNodeId = `cat-${cat}`;
+  const nodeStyle = (id) => styles?.nodes?.[id] || {};
+  const edgeLabel = (eid) => styles?.edges?.[eid]?.label || '';
+
+  nodes.push({
+    id: catNodeId, type: 'taskNode',
+    position: nodeStyle(catNodeId).position || { x: 0, y: 0 },
+    data: {
+      label: `${cat} (${valid.length}个任务)`, category: cat, status: 'pending',
+      progress: 0, priority: null, icon: '📁', description: `包含 ${clusters.length} 个子集群`,
+      bgColor: nodeStyle(catNodeId).bgColor, cardSize: nodeStyle(catNodeId).cardSize,
+      tags: Array.isArray(nodeStyle(catNodeId).tags) ? nodeStyle(catNodeId).tags : [],
+    }
+  });
+  clusters.forEach(cluster => {
+    const cid = cluster.id;
+    const eid = `e-${catNodeId}-${cid}`;
+    nodes.push({
+      id: cid, type: 'taskNode',
+      position: nodeStyle(cid).position || { x: 0, y: 0 },
+      data: {
+        label: `${cluster.label} (${cluster.tasks.length}个任务)`, category: cat,
+        status: 'pending', progress: 0, priority: null, icon: '📂', description: '任务集群',
+        bgColor: nodeStyle(cid).bgColor, cardSize: nodeStyle(cid).cardSize,
+        tags: Array.isArray(nodeStyle(cid).tags) ? nodeStyle(cid).tags : [],
+      }
+    });
+    edges.push({
+      id: eid, source: catNodeId, target: cid,
+      animated: false,
+      label: edgeLabel(eid) || '',
+      labelStyle: { fill: colorMode === 'light' ? '#1a1a1a' : '#c9d1d9', fontSize: 11, fontWeight: 600 },
+      labelBgStyle: { fill: colorMode === 'light' ? '#ffffff' : '#161b22' },
+      labelBgPadding: [4, 2],
+      labelBgBorderRadius: 4,
+      style: { stroke: color, strokeWidth: 2, opacity: 0.95 },
+      markerEnd: { type: MarkerType.ArrowClosed, color, width: 16, height: 16 },
+    });
+    cluster.tasks.forEach((task, i) => {
+      const tid = task.task_id;
+      if (!tid) return;
+      nodes.push({
+        id: tid, type: 'taskNode',
+        position: nodeStyle(tid).position || { x: 0, y: 0 },
+        data: {
+          label: task.title || '无标题', category: cat, status: task.status || 'pending',
+          progress: task.progress_pct || 0, blocking: task.blocking_reason, priority: task.priority,
+          icon: task.icon, description: task.description, source_session: task.source_session,
+          is_manual: task.is_manual ? true : false,
+          is_locked: task.is_locked ? true : false,
+          bgColor: nodeStyle(tid).bgColor,
+          bgOpacity: nodeStyle(tid).bgOpacity,
+          cardSize: nodeStyle(tid).cardSize,
+          tags: Array.isArray(nodeStyle(tid).tags) ? nodeStyle(tid).tags : [],
+          created_at: task.created_at,
+          updated_at: task.updated_at,
+        }
+      });
+      const srcId = i === 0 ? cid : cluster.tasks[i - 1].task_id;
+      const edgeId = `e-${srcId}-${tid}`;
+      edges.push({
+        id: edgeId, source: srcId, target: tid,
+        animated: false,
+        label: edgeLabel(edgeId) || '',
+        labelStyle: { fill: colorMode === 'light' ? '#1a1a1a' : '#c9d1d9', fontSize: 11, fontWeight: 600 },
+        labelBgStyle: { fill: colorMode === 'light' ? '#ffffff' : '#161b22' },
+        labelBgPadding: [4, 2],
+        labelBgBorderRadius: 4,
+        style: { stroke: edgeColor, strokeWidth: 2, opacity: 0.95 },
+        markerEnd: { type: MarkerType.ArrowClosed, color: edgeColor, width: 14, height: 14 },
+      });
+    });
+  });
+
+  // ─── 合并 task_drafts 为待审节点（半透明 + 虚线 + "待审" 标签）───
+  // drafts 的 category 是英文（bug/improvement/infrastructure），映射到中文分类
+  const draftCatMap = { 'bug': '调试', 'improvement': '开发', 'infrastructure': '运维', 'feature': '开发', 'research': '调研', 'ops': '运维' };
+  const catDrafts = (drafts || []).filter(d => {
+    const dCat = draftCatMap[d.category] || '未分类';
+    return dCat === cat;
+  });
+  catDrafts.forEach(draft => {
+    const tid = `draft-${draft.draft_id}` || `draft-${draft.title?.substring(0, 20)}`;
+    if (nodes.find(n => n.id === tid)) return; // 已存在则不重复
+    nodes.push({
+      id: tid, type: 'taskNode',
+      position: nodeStyle(tid).position || { x: 800, y: 200 + nodes.length * 10 },
+      data: {
+        label: draft.title || '待审任务', category: cat, status: draft.status || 'pending',
+        progress: draft.progress_pct || 0, priority: draft.priority, icon: '❓',
+        description: draft.evidence || '（task_sniffer 提取，待人工确认）',
+        is_draft: true,
+        bgColor: '#8b949e',
+        bgOpacity: 20,
+      }
+    });
+  });
+
+  // ─── 合并用户自定义 edge（从 styles.edges 读，按 source/target 去重）───
+  const existingEdgeKeys = new Set(edges.map(e => `${e.source}→${e.target}`));
+  if (styles?.edges) {
+    Object.entries(styles.edges).forEach(([eid, eData]) => {
+      if (!eData.source || !eData.target) return;
+      // 跳过已存在的结构性 edge（按 source/target 去重）
+      const key = `${eData.source}→${eData.target}`;
+      if (existingEdgeKeys.has(key)) return;
+      // 跳过两端节点都不在当前视图的 edge
+      const srcExists = nodes.find(n => n.id === eData.source);
+      const tgtExists = nodes.find(n => n.id === eData.target);
+      if (!srcExists || !tgtExists) return;
+      existingEdgeKeys.add(key);
+      edges.push({
+        id: eid, source: eData.source, target: eData.target,
+        sourceHandle: eData.sourceHandle || undefined,
+        targetHandle: eData.targetHandle || undefined,
+        animated: false,
+        label: eData.label || '',
+        labelStyle: { fill: colorMode === 'light' ? '#1a1a1a' : '#c9d1d9', fontSize: 11, fontWeight: 600 },
+        labelBgStyle: { fill: colorMode === 'light' ? '#ffffff' : '#161b22' },
+        labelBgPadding: [4, 2],
+        labelBgBorderRadius: 4,
+        style: { stroke: '#58a6ff', strokeWidth: 2, opacity: 0.95 },
+        markerEnd: { type: MarkerType.ArrowClosed, color: '#58a6ff', width: 14, height: 14 },
+      });
+    });
+  }
+
+  // 如果用户已拖动过部分节点，对未拖动的跑 dagre
+  const hasUserPositions = nodes.some(n => nodeStyle(n.id).position);
+  if (hasUserPositions) {
+    const posMap = {};
+    nodes.forEach(n => {
+      const p = nodeStyle(n.id).position;
+      if (p) posMap[n.id] = p;
+    });
+    const needLayout = nodes.filter(n => !posMap[n.id]);
+    if (needLayout.length > 0) {
+      const laid = dagreLayout(needLayout, edges, 'LR');
+      laid.nodes.forEach(n => { posMap[n.id] = n.position; });
+    }
+    return { nodes: nodes.map(n => ({ ...n, position: posMap[n.id] || n.position })), edges: edges.map(e => ({ ...e, type: e.type || 'gradient' })) };
+  }
+  const laid = dagreLayout(nodes, edges, 'LR');
+  return { nodes: laid.nodes, edges: laid.edges.map(e => ({ ...e, type: e.type || 'gradient' })) };
+}
+
+function buildCatList(data) {
+  const cats = {};
+  data.forEach(t => { const c = t.category || '未分类'; if (!cats[c]) cats[c] = []; cats[c].push(t); });
+  return Object.entries(cats).sort((a, b) => b[1].length - a[1].length);
+}
+
+// ─── Flow Canvas ───
+function FlowCanvas({ cat, tasks, drafts, onNodeDoubleClick, colorMode, styles, onNodeDragStop, onEdgeCreated, onEdgeDeleted, onNodeDeleted, onCreateNode }) {
+  const { nodes: initN, edges: initE } = useMemo(
+    () => buildCategoryFlow(cat, tasks, colorMode, styles, drafts),
+    [cat, tasks, colorMode, styles, drafts]
+  );
+  const [nodes, setNodes, onNodesChange] = useNodesState(initN);
+  const [edges, setEdges, onEdgesChange] = useEdgesState(initE);
+  const edgeColor = colorMode === 'light' ? '#1a1a1a' : '#ffffff';
+  const isLight = colorMode === 'light';
+  const didInitFit = useRef(false);
+  const prevCatRef = useRef(cat);
+  const rfInstance = useRef(null);
+  // 工具栏说明折叠状态（默认收起，点击展开）
+  const [showHelp, setShowHelp] = useState(false);
+
+  // 新建卡片：在画布中央创建 is_manual=1 的空白卡片（纯色不透明，不被 AI 同步覆盖）
+  const handleCreateNode = useCallback(() => {
+    const newTaskId = `task_manual_${Date.now().toString(36)}`;
+    // 拿画布中央位置（屏幕中央转画布坐标）
+    const center = rfInstance.current?.screenToFlowPosition({
+      x: window.innerWidth / 2,
+      y: window.innerHeight / 2,
+    }) || { x: 200 + Math.random() * 200, y: 200 + Math.random() * 100 };
+    // 加偏移避免完全重叠
+    const pos = { x: center.x - 100 + (Math.random() - 0.5) * 60, y: center.y - 40 + (Math.random() - 0.5) * 60 };
+    // 乐观加入前端
+    const newNode = {
+      id: newTaskId, type: 'taskNode', position: pos,
+      data: {
+        label: '新任务（点我编辑）', category: cat, status: 'pending',
+        progress: 0, priority: 'P2', icon: '📝', description: '',
+        is_manual: true, is_locked: false,
+        bgColor: CAT_COLORS[cat] || '#1f6feb', bgOpacity: 100,
+      }
+    };
+    setNodes(nds => [...nds, newNode]);
+    // POST 后端（is_manual=1 标记为人工卡，不被 AI 同步覆盖）
+    fetch('/api/tasks', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        task_id: newTaskId, title: '新任务（点我编辑）', description: '',
+        status: 'pending', priority: 'P2', category: cat, progress_pct: 0,
+        icon: '📝', source_session: 'web', source_agent: 'user',
+        is_manual: 1,
+      }),
+    }).then(r => r.json()).then(result => {
+      if (result.ok) {
+        // 通知 App 层更新 tasks state（切 tab 再回来不会丢）
+        onCreateNode?.({
+          task_id: newTaskId, title: '新任务（点我编辑）', description: '',
+          status: 'pending', priority: 'P2', category: cat,
+          progress_pct: 0, icon: '📝', is_manual: 1, is_locked: 0,
+          source_session: 'web', source_agent: 'user',
+        });
+      } else {
+        console.error('[RF] create task failed, rollback:', result);
+        setNodes(nds => nds.filter(n => n.id !== newTaskId));
+      }
+    }).catch(err => {
+      console.error('[RF] create task network error, rollback:', err);
+      setNodes(nds => nds.filter(n => n.id !== newTaskId));
+    });
+  }, [cat, setNodes, onCreateNode]);
+
+  // 切换 tab → 完全重置；同 tab tasks/styles 变化 → 只更新 data，保留位置和 edges
+  useEffect(() => {
+    if (prevCatRef.current !== cat) {
+      setNodes(initN);
+      setEdges(initE);
+      prevCatRef.current = cat;
+      return;
+    }
+    // 同 tab：更新现有 node data + 新增 node，保留位置和用户拉的 edges
+    setNodes(prev => {
+      const initMap = new Map(initN.map(n => [n.id, n]));
+      const prevIds = new Set(prev.map(n => n.id));
+      const updated = prev.map(n => {
+        const init = initMap.get(n.id);
+        return init ? { ...n, data: { ...init.data } } : n;
+      });
+      const newNodes = initN.filter(n => !prevIds.has(n.id));
+      return newNodes.length > 0 ? [...updated, ...newNodes] : updated;
+    });
+  }, [initN, initE, cat]);
+
+  // ─── Undo/Redo 栈 ───
+  const pastRef = useRef([]);
+  const futureRef = useRef([]);
+  const nodesRef = useRef(nodes);
+  const edgesRef = useRef(edges);
+  nodesRef.current = nodes;
+  edgesRef.current = edges;
+
+  const pushHistory = useCallback(() => {
+    pastRef.current.push({
+      nodes: JSON.parse(JSON.stringify(nodesRef.current)),
+      edges: JSON.parse(JSON.stringify(edgesRef.current)),
+    });
+    if (pastRef.current.length > 50) pastRef.current.shift();
+    futureRef.current = [];
+  }, []);
+
+  const undo = useCallback(() => {
+    if (pastRef.current.length === 0) return;
+    const past = pastRef.current.pop();
+    futureRef.current.push({
+      nodes: JSON.parse(JSON.stringify(nodesRef.current)),
+      edges: JSON.parse(JSON.stringify(edgesRef.current)),
+    });
+    setNodes(past.nodes);
+    setEdges(past.edges);
+  }, [setNodes, setEdges]);
+
+  const redo = useCallback(() => {
+    if (futureRef.current.length === 0) return;
+    const fut = futureRef.current.pop();
+    pastRef.current.push({
+      nodes: JSON.parse(JSON.stringify(nodesRef.current)),
+      edges: JSON.parse(JSON.stringify(edgesRef.current)),
+    });
+    setNodes(fut.nodes);
+    setEdges(fut.edges);
+  }, [setNodes, setEdges]);
+
+  // 键盘监听 Ctrl+Z / Ctrl+Shift+Z / Ctrl+Y
+  useEffect(() => {
+    const handler = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !e.shiftKey) {
+        e.preventDefault();
+        undo();
+      } else if ((e.ctrlKey || e.metaKey) && (e.key.toLowerCase() === 'y' || (e.shiftKey && e.key.toLowerCase() === 'z'))) {
+        e.preventDefault();
+        redo();
+      }
+    };
+    window.addEventListener('keydown', handler);
+    return () => window.removeEventListener('keydown', handler);
+  }, [undo, redo]);
+
+  // onConnect: 生成 UUID edge_id，乐观加入，POST 后端，失败回滚
+  const onConnect = useCallback(p => {
+    pushHistory();
+    const eid = genEdgeId();
+    const newEdge = {
+      ...p,
+      id: eid,
+      type: 'gradient',
+      animated: false,
+      label: '',
+      labelStyle: { fill: isLight ? '#1a1a1a' : '#c9d1d9', fontSize: 11, fontWeight: 600 },
+      labelBgStyle: { fill: isLight ? '#ffffff' : '#161b22' },
+      labelBgPadding: [4, 2],
+      labelBgBorderRadius: 4,
+      style: { stroke: '#58a6ff', strokeWidth: 2, opacity: 0.95 },
+      markerEnd: { type: MarkerType.ArrowClosed, color: '#58a6ff', width: 16, height: 16 },
+    };
+    setEdges(eds => addEdge(newEdge, eds));
+    fetch('/api/edges', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        edge_id: eid,
+        source: p.source, target: p.target,
+        sourceHandle: p.sourceHandle, targetHandle: p.targetHandle,
+        label: '',
+      }),
+    }).then(r => r.json()).then(result => {
+      if (result.ok) onEdgeCreated?.(eid, p);
+      else {
+        setEdges(eds => eds.filter(e => e.id !== eid));
+        console.error('[RF] edge persist failed, rolled back:', result);
+      }
+    }).catch(err => {
+      setEdges(eds => eds.filter(e => e.id !== eid));
+      console.error('[RF] edge persist network error, rolled back:', err);
+    });
+  }, [edgeColor, isLight, onEdgeCreated, pushHistory]);
+
+  // onEdgesDelete: React Flow 内部已删，这里只同步后端（不再操作 setEdges）
+  const onEdgesDelete = useCallback((deleted) => {
+    pushHistory();
+    deleted.forEach(d => {
+      fetch(`/api/edges/${d.id}`, { method: 'DELETE' })
+        .then(r => r.json())
+        .then(result => {
+          if (result.ok) onEdgeDeleted?.(d.id);
+          else console.error('[RF] edge delete failed:', result);
+        })
+        .catch(err => console.error('[RF] edge delete network error:', err));
+    });
+  }, [onEdgeDeleted, pushHistory]);
+
+  // onNodesDelete: React Flow 内部已删，这里同步后端（task 节点调 /api/tasks/<id>，cat/cluster 跳过）
+  const onNodesDelete = useCallback((deleted) => {
+    pushHistory();
+    deleted.forEach(node => {
+      const nid = node.id;
+      // cat-/cluster- 是分组节点，不删后端数据
+      if (nid.startsWith('cat-') || nid.startsWith('cluster-') || nid.startsWith('draft-')) {
+        return;
+      }
+      // task 节点调后端软删除
+      fetch(`/api/tasks/${nid}`, { method: 'DELETE' })
+        .then(r => r.json())
+        .then(result => {
+          if (result.ok) onNodeDeleted?.(nid);
+          else console.error('[RF] task delete failed:', result);
+        })
+        .catch(err => console.error('[RF] task delete network error:', err));
+    });
+  }, [onNodeDeleted, pushHistory]);
+
+  const handleNodeDragStop = useCallback((event, node) => {
+    onNodeDragStop?.(node.id, node.position);
+  }, [onNodeDragStop]);
+
+  const onEdgeDoubleClick = useCallback((e, edge) => {
+    e.stopPropagation();
+    const current = edge.label || '';
+    const next = window.prompt('编辑连线备注（留空清除）:', current);
+    if (next === null) return;
+    const trimmed = next.trim();
+    setEdges(eds => eds.map(ed => ed.id === edge.id ? { ...ed, label: trimmed } : ed));
+    fetch(`/api/edges/${edge.id}/label`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ label: trimmed }),
+    }).catch(console.error);
+  }, [setEdges]);
+
+  return (
+    <ReactFlow
+      nodes={nodes} edges={edges}
+      onNodesChange={onNodesChange} onEdgesChange={onEdgesChange}
+      onConnect={onConnect}
+      onConnectStart={(e, params) => console.log('[RF] connect start', params.handleType, params.handleId)}
+      onConnectEnd={(e, params) => console.log('[RF] connect end', params)}
+      onNodeDoubleClick={(e, node) => onNodeDoubleClick(node)}
+      onEdgeDoubleClick={onEdgeDoubleClick}
+      onEdgesDelete={onEdgesDelete}
+      onNodesDelete={onNodesDelete}
+      onNodeDragStop={handleNodeDragStop}
+      nodeTypes={nodeTypes} colorMode={colorMode}
+      connectionMode="loose"
+      nodesConnectable={true}
+      deleteKeyCode={['Backspace', 'Delete']}
+      panOnScroll
+      snapToGrid
+      snapGrid={[16, 16]}
+      fitView={!didInitFit.current}
+      onInit={(inst) => { rfInstance.current = inst; didInitFit.current = true; }}
+      proOptions={{ hideAttribution: true }}
+      connectionLineStyle={{ stroke: '#58a6ff', strokeWidth: 2, opacity: 0.8 }}
+      defaultEdgeOptions={{
+        type: 'gradient',
+        animated: false,
+        style: { stroke: edgeColor, strokeWidth: 2, opacity: 0.95 },
+        markerEnd: { type: MarkerType.ArrowClosed, color: edgeColor, width: 16, height: 16 },
+      }}
+      edgeTypes={edgeTypes}
+    >
+      <Controls position="bottom-left" />
+      <MiniMap nodeColor={n => (STATUS_MAP[n.data?.status]?.color || (colorMode === 'light' ? '#e8e8e8' : '#21262d'))} pannable zoomable />
+      <Background variant="dots" gap={16} size={1} color={colorMode === 'light' ? '#d0d7de' : '#30363d'} />
+      <Panel position="top-right" style={{ background: colorMode === 'light' ? '#ffffff' : '#161b22', border: `1px solid ${colorMode === 'light' ? '#d0d7de' : '#30363d'}`, borderRadius: 8, padding: 12, minWidth: 220 }}>
+        <div style={{ color: colorMode === 'light' ? '#1f2328' : '#c9d1d9', fontSize: 13, fontWeight: 700, marginBottom: 8 }}>🛠️ 工具栏</div>
+        <button
+          onClick={handleCreateNode}
+          style={{
+            width: '100%', padding: '8px 12px', marginBottom: 10,
+            background: '#238636', border: '1px solid #2ea043', borderRadius: 6,
+            color: '#fff', fontSize: 13, fontWeight: 600, cursor: 'pointer',
+          }}
+        >
+          ➕ 新建卡片（人工·纯色锁定）
+        </button>
+        <button
+          onClick={() => setShowHelp(h => !h)}
+          style={{
+            width: '100%', padding: '6px 10px', marginBottom: showHelp ? 8 : 0,
+            background: showHelp ? (colorMode === 'light' ? '#f6f8fa' : '#21262d') : 'transparent',
+            border: `1px solid ${colorMode === 'light' ? '#d0d7de' : '#30363d'}`, borderRadius: 6,
+            color: colorMode === 'light' ? '#656d76' : '#8b949e', fontSize: 11, fontWeight: 600, cursor: 'pointer',
+            display: 'flex', justifyContent: 'space-between', alignItems: 'center',
+          }}
+        >
+          <span>📖 操作说明</span><span>{showHelp ? '收起 ▲' : '展开 ▼'}</span>
+        </button>
+        {showHelp && (
+          <div style={{ color: colorMode === 'light' ? '#656d76' : '#8b949e', fontSize: 10, lineHeight: 1.6, padding: '6px 4px', background: colorMode === 'light' ? '#f6f8fa' : '#0d1117', borderRadius: 6, border: `1px solid ${colorMode === 'light' ? '#d0d7de' : '#30363d'}` }}>
+            ✋ 拖拽移动<br/>🧲 磁性对齐(16px网格)<br/>🔗 4端点连线(上下左右任意拉，已持久化)<br/>✏️ 双击编辑节点<br/>📝 双击连线加备注<br/>📋 卡片右下角复制(Markdown，可粘XMind)<br/>🎨 EditPanel换底色+透明度+大小+标签<br/>🔒 人工卡=纯色实线🔒<br/>🔧 锁定AI卡=纯色实线🔧🔒<br/>❓ 待审卡=半透明虚线"待审"<br/>🗑️ 选中卡片/连线+Delete删除(同步后端)<br/>↩️ Ctrl+Z撤销 / Ctrl+Shift+Z重做(最多50步)<br/>🌈 连线2px实线+深→浅渐变(看方向)<br/>📅 卡片底部显示开始→结束日期(未完成显示???)
+          </div>
+        )}
+      </Panel>
+    </ReactFlow>
+  );
+}
+
+// ─── Edit Panel ───
+function EditPanel({ node, onSave, onCopy, onClose, colorMode, onSaveStyle }) {
+  const d = node?.data || {};
+  const [form, setForm] = useState({
+    label: d.label || '', description: d.description || '', status: d.status || 'pending',
+    category: d.category || '未分类', priority: d.priority || 'P2', progress: d.progress || 0,
+    icon: d.icon || '', blocking: d.blocking || '',
+    bgColor: d.bgColor || null, bgOpacity: d.bgOpacity ?? 30, cardSize: d.cardSize || 'M',
+    tagsStr: Array.isArray(d.tags) ? d.tags.join(', ') : '',
+    is_manual: d.is_manual || false,
+    is_locked: d.is_locked || false,
+  });
+  useEffect(() => {
+    setForm({
+      label: d.label || '', description: d.description || '', status: d.status || 'pending',
+      category: d.category || '未分类', priority: d.priority || 'P2', progress: d.progress || 0,
+      icon: d.icon || '', blocking: d.blocking || '',
+      bgColor: d.bgColor || null, bgOpacity: d.bgOpacity ?? 30, cardSize: d.cardSize || 'M',
+      tagsStr: Array.isArray(d.tags) ? d.tags.join(', ') : '',
+      is_manual: d.is_manual || false,
+      is_locked: d.is_locked || false,
+    });
+  }, [node?.id]);
+
+  if (!node) return null;
+  const set = (k, v) => setForm(f => ({ ...f, [k]: v }));
+  const isLight = colorMode === 'light';
+  const cs = {
+    overlay: { position: 'fixed', inset: 0, background: isLight ? 'rgba(0,0,0,0.3)' : 'rgba(0,0,0,0.6)', zIndex: 9999, display: 'flex', justifyContent: 'center', alignItems: 'center' },
+    panel: { background: isLight ? '#ffffff' : '#161b22', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 12, padding: 20, width: 480, maxHeight: '85vh', overflowY: 'auto', color: isLight ? '#1f2328' : '#c9d1d9' },
+    header: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16, fontSize: 16, fontWeight: 700 },
+    close: { background: 'none', border: 'none', color: isLight ? '#656d76' : '#8b949e', fontSize: 18, cursor: 'pointer' },
+    label: { display: 'block', fontSize: 12, fontWeight: 600, color: isLight ? '#656d76' : '#8b949e', margin: '10px 0 4px', textTransform: 'uppercase' },
+    input: { width: '100%', padding: '8px 10px', background: isLight ? '#f6f8fa' : '#0d1117', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 6, color: isLight ? '#1f2328' : '#c9d1d9', fontSize: 13, outline: 'none' },
+    textarea: { width: '100%', padding: '8px 10px', background: isLight ? '#f6f8fa' : '#0d1117', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 6, color: isLight ? '#1f2328' : '#c9d1d9', fontSize: 13, outline: 'none', resize: 'vertical' },
+    select: { width: '100%', padding: '8px 10px', background: isLight ? '#f6f8fa' : '#0d1117', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 6, color: isLight ? '#1f2328' : '#c9d1d9', fontSize: 13, cursor: 'pointer' },
+    range: { width: '100%', accentColor: '#58a6ff' },
+    row: { display: 'flex', gap: 12 }, col: { flex: 1 },
+    actions: { display: 'flex', gap: 10, marginTop: 16 },
+    save: { flex: 1, padding: 10, background: '#238636', border: '1px solid #2ea043', borderRadius: 6, color: '#fff', fontSize: 14, fontWeight: 600, cursor: 'pointer' },
+    copy: { padding: '10px 20px', background: isLight ? '#f6f8fa' : '#21262d', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 6, color: isLight ? '#1f2328' : '#c9d1d9', fontSize: 14, cursor: 'pointer' },
+    cancel: { padding: '10px 20px', background: isLight ? '#f6f8fa' : '#21262d', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 6, color: isLight ? '#1f2328' : '#c9d1d9', fontSize: 14, cursor: 'pointer' },
+    colorSwatch: (active, color) => ({
+      display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+      width: 28, height: 28, borderRadius: 6, cursor: 'pointer', fontSize: 11, fontWeight: 600,
+      border: `2px solid ${active ? '#58a6ff' : 'transparent'}`,
+      background: color ? color : (isLight ? '#f6f8fa' : '#21262d'),
+      color: color ? '#fff' : (isLight ? '#656d76' : '#8b949e'),
+    }),
+  };
+
+  const handleSaveClick = () => {
+    const tags = form.tagsStr.split(',').map(t => t.trim()).filter(Boolean);
+    // AI 卡被主人改过 → 自动锁定 is_locked=1（除非主人显式解锁）
+    const finalIsLocked = form.is_locked || (!form.is_manual && node?.data?.is_manual === false && node?.data?.is_locked === false) ? true : form.is_locked;
+    onSave({
+      label: form.label, description: form.description, status: form.status,
+      priority: form.priority, category: form.category, progress: form.progress,
+      blocking: form.blocking || null, icon: form.icon || null,
+      is_manual: form.is_manual,
+      is_locked: finalIsLocked,
+    });
+    onSaveStyle?.(node.id, { bgColor: form.bgColor, bgOpacity: form.bgOpacity, cardSize: form.cardSize, tags });
+  };
+
+  return (
+    <div style={cs.overlay} onClick={onClose}>
+      <div style={cs.panel} onClick={e => e.stopPropagation()}>
+        <div style={cs.header}><span>✏️ 编辑任务</span><button onClick={onClose} style={cs.close}>✕</button></div>
+        <label style={cs.label}>图标</label>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginBottom: 8 }}>
+          {ICONS.map(ic => <span key={ic} style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 32, height: 32, borderRadius: 6, cursor: 'pointer', fontSize: 16, border: `2px solid ${form.icon === ic ? '#58a6ff' : 'transparent'}`, background: form.icon === ic ? '#1f6feb33' : (isLight ? '#f6f8fa' : '#21262d') }} onClick={() => set('icon', ic)}>{ic}</span>)}
+          <span style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: 32, height: 32, borderRadius: 6, cursor: 'pointer', fontSize: 16, border: `2px solid ${!form.icon ? '#58a6ff' : 'transparent'}`, background: !form.icon ? '#1f6feb33' : (isLight ? '#f6f8fa' : '#21262d') }} onClick={() => set('icon', '')}>自动</span>
+        </div>
+        <label style={cs.label}>标题</label>
+        <input value={form.label} onChange={e => set('label', e.target.value)} style={cs.input} />
+        <label style={cs.label}>描述</label>
+        <textarea value={form.description} onChange={e => set('description', e.target.value)} style={cs.textarea} rows={3} />
+        <div style={cs.row}>
+          <div style={cs.col}><label style={cs.label}>状态</label>
+            <select value={form.status} onChange={e => set('status', e.target.value)} style={cs.select}>
+              {STATUS_OPTS.map(s => <option key={s.key} value={s.key}>{s.icon} {s.label}</option>)}
+            </select></div>
+          <div style={cs.col}><label style={cs.label}>优先级</label>
+            <select value={form.priority} onChange={e => set('priority', e.target.value)} style={cs.select}>
+              {PRIORITY_OPTS.map(p => <option key={p} value={p}>{p}</option>)}
+            </select></div>
+        </div>
+        <div style={cs.row}>
+          <div style={cs.col}><label style={cs.label}>分类</label>
+            <select value={form.category} onChange={e => set('category', e.target.value)} style={cs.select}>
+              {Object.keys(CAT_COLORS).map(c => <option key={c} value={c}>{c}</option>)}
+            </select></div>
+          <div style={cs.col}><label style={cs.label}>进度 {form.progress}%</label>
+            <input type="range" min={0} max={100} value={form.progress} onChange={e => set('progress', Number(e.target.value))} style={cs.range} /></div>
+        </div>
+        <label style={cs.label}>阻塞原因</label>
+        <input value={form.blocking} onChange={e => set('blocking', e.target.value)} style={cs.input} placeholder="无阻塞" />
+
+        <div style={{ marginTop: 16, paddingTop: 12, borderTop: `1px solid ${isLight ? '#d0d7de' : '#30363d'}` }}>
+          <div style={{ fontSize: 13, fontWeight: 700, marginBottom: 8, color: isLight ? '#1f2328' : '#c9d1d9' }}>🎨 视觉样式</div>
+          <label style={cs.label}>卡片底色</label>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginBottom: 8 }}>
+            {PRESET_COLORS.map(c => (
+              <span key={c.name} title={c.name} onClick={() => set('bgColor', c.value)} style={cs.colorSwatch(form.bgColor === c.value, c.value)}>
+                {c.value ? '' : '默'}
+              </span>
+            ))}
+          </div>
+          <label style={cs.label}>不透明度 {form.bgOpacity}% <span style={{ fontSize: 10, color: isLight ? '#656d76' : '#8b949e' }}>(人工卡/锁定卡强制100%)</span></label>
+          <input type="range" min={0} max={100} value={form.bgOpacity} onChange={e => set('bgOpacity', Number(e.target.value))} style={cs.range} disabled={!form.bgColor} />
+          <div style={cs.row}>
+            <div style={cs.col}><label style={cs.label}>卡片大小</label>
+              <select value={form.cardSize} onChange={e => set('cardSize', e.target.value)} style={cs.select}>
+                <option value="S">S (160px)</option>
+                <option value="M">M (220px) 默认</option>
+                <option value="L">L (280px)</option>
+              </select></div>
+            <div style={cs.col}><label style={cs.label}>预览</label>
+              <div style={{ padding: '4px 10px', background: form.bgColor ? hexToRgba(form.bgColor, form.bgOpacity) : (isLight ? '#f6f8fa' : '#0d1117'), border: `1px ${form.is_manual || form.is_locked ? 'solid' : 'dashed'} ${form.bgColor || (isLight ? '#d0d7de' : '#30363d')}`, borderRadius: 6, fontSize: 12, color: form.bgColor || (isLight ? '#1f2328' : '#c9d1d9'), textAlign: 'center', fontWeight: 600 }}>
+                {form.cardSize} · {form.label.substring(0, 12) || '标题'}
+              </div></div>
+          </div>
+          <label style={cs.label}>标签（逗号分隔）</label>
+          <input value={form.tagsStr} onChange={e => set('tagsStr', e.target.value)} style={cs.input} placeholder="核心, P0, 电商" />
+          {form.tagsStr && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginTop: 6 }}>
+              {form.tagsStr.split(',').map(t => t.trim()).filter(Boolean).map((tag, i) => (
+                <span key={i} style={{ fontSize: 10, padding: '1px 6px', borderRadius: 4, background: 'rgba(88, 166, 255, 0.15)', color: '#58a6ff', border: '1px solid rgba(88, 166, 255, 0.3)' }}>{tag}</span>
+              ))}
+            </div>
+          )}
+          {/* AI/人工/锁定 区分 */}
+          <div style={{ marginTop: 12, padding: 10, background: isLight ? '#f6f8fa' : '#0d1117', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 6 }}>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8, cursor: 'pointer' }}>
+              <input type="checkbox" checked={form.is_manual} onChange={e => set('is_manual', e.target.checked)} style={{ width: 16, height: 16, accentColor: '#d29922' }} />
+              <span style={{ fontSize: 12, color: isLight ? '#1f2328' : '#c9d1d9' }}>
+                🔒 人工添加
+                <span style={{ fontSize: 10, color: isLight ? '#656d76' : '#8b949e', marginLeft: 6 }}>（纯色实线🔒，不被 AI 同步覆盖）</span>
+              </span>
+            </label>
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer' }}>
+              <input type="checkbox" checked={form.is_locked} onChange={e => set('is_locked', e.target.checked)} style={{ width: 16, height: 16, accentColor: '#f85149' }} />
+              <span style={{ fontSize: 12, color: isLight ? '#1f2328' : '#c9d1d9' }}>
+                🔧 锁定（AI 卡改过自动锁定）
+                <span style={{ fontSize: 10, color: isLight ? '#656d76' : '#8b949e', marginLeft: 6 }}>（纯色实线🔧🔒，task_sniffer 同步时跳过）</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <div style={cs.actions}>
+          <button onClick={handleSaveClick} style={cs.save}>💾 保存</button>
+          <button onClick={() => onCopy(form)} style={cs.copy}>📋 复制任务</button>
+          <button onClick={onClose} style={cs.cancel}>取消</button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// ─── Main App ───
+export default function App() {
+  const [activeTab, setActiveTab] = useState(0);
+  const [editNode, setEditNode] = useState(null);
+  const [colorMode, setColorMode] = useState(() => localStorage.getItem('taskboard-color-mode') || 'dark');
+  const [tasks, setTasks] = useState([]);
+  const [drafts, setDrafts] = useState([]);
+  const [styles, setStyles] = useState({ nodes: {}, edges: {} });
+  const [saving, setSaving] = useState(false);
+  const [saveMsg, setSaveMsg] = useState('');
+  const isLight = colorMode === 'light';
+
+  const fetchTasks = useCallback(() => {
+    fetch('/api/tasks').then(r => r.json()).then(setTasks).catch(console.error);
+  }, []);
+
+  const fetchStyles = useCallback(() => {
+    fetch('/api/styles').then(r => r.json()).then(setStyles).catch(console.error);
+  }, []);
+
+  const fetchDrafts = useCallback(() => {
+    fetch('/api/drafts').then(r => r.json()).then(data => {
+      if (!data.error) setDrafts(data);
+      else console.error('drafts error:', data.error);
+    }).catch(console.error);
+  }, []);
+
+  useEffect(() => { fetchTasks(); fetchStyles(); fetchDrafts(); }, [fetchTasks, fetchStyles, fetchDrafts]);
+
+  // 监听 draft-changed 事件：前端采纳/拒绝草稿后，自动刷新 tasks 和 drafts
+  useEffect(() => {
+    const handler = () => { fetchTasks(); fetchDrafts(); };
+    window.addEventListener('draft-changed', handler);
+    return () => window.removeEventListener('draft-changed', handler);
+  }, [fetchTasks, fetchDrafts]);
+
+  const catList = useMemo(() => buildCatList(tasks), [tasks]);
+
+  const toggleColorMode = useCallback(() => {
+    setColorMode(m => {
+      const next = m === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('taskboard-color-mode', next);
+      return next;
+    });
+  }, []);
+
+  const handleNodeDragStop = useCallback((nodeId, position) => {
+    setStyles(prev => ({
+      ...prev,
+      nodes: { ...prev.nodes, [nodeId]: { ...(prev.nodes[nodeId] || {}), position } }
+    }));
+    fetch(`/api/styles/${nodeId}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ _method: 'PUT', position }),
+    }).catch(console.error);
+  }, []);
+
+  // edge 创建成功后，更新 styles state（让 buildCategoryFlow 下次能合并）
+  const handleEdgeCreated = useCallback((eid, edgeData) => {
+    setStyles(prev => ({
+      ...prev,
+      edges: { ...prev.edges, [eid]: { source: edgeData.source, target: edgeData.target, sourceHandle: edgeData.sourceHandle, targetHandle: edgeData.targetHandle, label: '' } }
+    }));
+  }, []);
+
+  // edge 删除成功后，从 styles state 移除
+  const handleEdgeDeleted = useCallback((eid) => {
+    setStyles(prev => {
+      const newEdges = { ...prev.edges };
+      delete newEdges[eid];
+      return { ...prev, edges: newEdges };
+    });
+  }, []);
+
+  // 节点删除成功后，从 tasks state 移除
+  const handleNodeDeleted = useCallback((taskId) => {
+    setTasks(prev => prev.filter(t => t.task_id !== taskId));
+  }, []);
+
+  // 新建卡片成功后，加到 tasks state（切 tab 再回来不丢）
+  const handleCreateNode = useCallback((task) => {
+    setTasks(prev => [...prev, task]);
+  }, []);
+
+  const handleSaveStyle = useCallback(async (taskId, styleUpdate) => {
+    if (!taskId) return;
+    try {
+      await fetch(`/api/styles/${taskId}`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ _method: 'PUT', ...styleUpdate }),
+      });
+      setStyles(prev => ({
+        ...prev,
+        nodes: { ...prev.nodes, [taskId]: { ...(prev.nodes[taskId] || {}), ...styleUpdate } }
+      }));
+    } catch (e) { console.error(e); }
+  }, []);
+
+  const handleSave = useCallback(async (form) => {
+    if (!editNode) return;
+    const taskId = editNode.id;
+    if (taskId.startsWith('cat-') || taskId.startsWith('cluster-')) { setEditNode(null); return; }
+    setSaving(true); setSaveMsg('');
+    try {
+      const resp = await fetch(`/api/tasks/${taskId}`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          _method: 'PUT',
+          title: form.label, description: form.description, status: form.status,
+          priority: form.priority, category: form.category, progress_pct: form.progress,
+          blocking_reason: form.blocking || null, icon: form.icon || null,
+          is_manual: form.is_manual ? 1 : 0,
+          is_locked: form.is_locked ? 1 : 0,
+        }),
+      });
+      const result = await resp.json();
+      if (result.ok) {
+        setSaveMsg('✅ 已保存');
+        setTasks(prev => prev.map(t => t.task_id === taskId ? {
+          ...t, title: form.label, description: form.description, status: form.status,
+          priority: form.priority, category: form.category, progress_pct: form.progress,
+          blocking_reason: form.blocking || null, icon: form.icon || null,
+          is_manual: form.is_manual ? 1 : 0,
+          is_locked: form.is_locked ? 1 : 0,
+        } : t));
+        setTimeout(() => { setSaveMsg(''); setEditNode(null); }, 600);
+      } else {
+        setSaveMsg('❌ 保存失败: ' + (result.error || '未知错误'));
+      }
+    } catch (err) {
+      setSaveMsg('❌ 网络错误: ' + err.message);
+    } finally { setSaving(false); }
+  }, [editNode]);
+
+  const handleCopy = useCallback(async (form) => {
+    if (!editNode) return;
+    const taskId = editNode.id;
+    if (taskId.startsWith('cat-') || taskId.startsWith('cluster-')) { setEditNode(null); return; }
+    setSaveMsg('');
+    try {
+      const resp = await fetch('/api/tasks', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title: form.label + ' (副本)', description: form.description,
+          status: 'pending', priority: form.priority, category: form.category,
+          progress_pct: 0, icon: form.icon, parent_task_id: taskId,
+        }),
+      });
+      const result = await resp.json();
+      if (result.ok) {
+        setSaveMsg('✅ 已复制');
+        fetchTasks();
+        setTimeout(() => { setSaveMsg(''); setEditNode(null); }, 600);
+      } else {
+        setSaveMsg('❌ 复制失败');
+      }
+    } catch (err) {
+      setSaveMsg('❌ 网络错误: ' + err.message);
+    }
+  }, [editNode, fetchTasks]);
+
+  // activeTab 越界保护（删卡片后 catList 可能变短）
+  const safeActiveTab = Math.min(activeTab, Math.max(0, catList.length - 1));
+  const [cat, catTasks] = catList[safeActiveTab] || catList[0] || ['未分类', []];
+
+  return (
+    <div style={{ width: '100vw', height: '100vh', display: 'flex', flexDirection: 'column', background: isLight ? '#f6f8fa' : '#0d1117' }}>
+      <style>{`
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        .react-flow.light { --node-bg: #ffffff; --node-text: #1f2328; --node-subtext: #656d76; --node-progress-bg: #e8e8e8; --node-border: #d0d7de; }
+        .react-flow.dark { --node-bg: #161b22; --node-text: #c9d1d9; --node-subtext: #8b949e; --node-progress-bg: #21262d; --node-border: #30363d; }
+        .task-node-card { position: relative; background: var(--node-bg, #161b22); border: 2px solid var(--node-border, #30363d); border-radius: 10px; padding: 10px 14px; min-width: 200px; max-width: 260px; font-size: 12px; color: var(--node-text, #c9d1d9); box-shadow: 0 2px 12px rgba(0,0,0,0.15); cursor: pointer; transition: box-shadow 0.15s; }
+        .task-node-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.25); }
+        .react-flow.light .task-node-card { box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+        .react-flow.light .task-node-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.12); }
+        .react-flow__edge.selected .react-flow__edge-path { stroke: #58a6ff !important; stroke-width: 3 !important; }
+      `}</style>
+
+      <div style={{ display: 'flex', background: isLight ? '#ffffff' : '#161b22', borderBottom: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, overflowX: 'auto', scrollbarWidth: 'thin', minHeight: 42 }}>
+        <div style={{ display: 'flex', flex: 1 }}>
+          {catList.map(([c, cTasks], i) => {
+            const color = CAT_COLORS[c] || '#484f58';
+            const completed = cTasks.filter(t => t.status === 'completed').length;
+            const isActive = i === activeTab;
+            return (
+              <div key={c} style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '8px 16px', cursor: 'pointer', borderBottom: `2px solid ${isActive ? '#58a6ff' : 'transparent'}`, fontSize: 13, color: isActive ? (isLight ? '#1f2328' : '#c9d1d9') : (isLight ? '#656d76' : '#8b949e'), whiteSpace: 'nowrap', background: isActive ? (isLight ? '#f6f8fa' : '#0d1117') : 'transparent' }} onClick={() => setActiveTab(i)}>
+                <span style={{ width: 8, height: 8, borderRadius: '50%', background: color }}></span>
+                <span>{c}</span>
+                <span style={{ background: isActive ? '#58a6ff33' : (isLight ? '#e8e8e8' : '#30363d'), color: isActive ? '#58a6ff' : (isLight ? '#656d76' : '#8b949e'), borderRadius: 10, padding: '1px 7px', fontSize: 11 }}>{completed}/{cTasks.length}</span>
+              </div>
+            );
+          })}
+        </div>
+        <button onClick={toggleColorMode}
+          style={{ marginRight: 12, alignSelf: 'center', background: isLight ? '#f6f8fa' : '#21262d', border: `1px solid ${isLight ? '#d0d7de' : '#30363d'}`, borderRadius: 6, color: isLight ? '#1f2328' : '#c9d1d9', padding: '6px 14px', cursor: 'pointer', fontSize: 13, whiteSpace: 'nowrap' }}>
+          {isLight ? '🌙 暗色' : '☀️ 亮色'}
+        </button>
+      </div>
+
+      <div style={{ flex: 1, position: 'relative' }}>
+        <FlowCanvas
+          key={cat}
+          cat={cat}
+          tasks={catTasks}
+          drafts={drafts}
+          onNodeDoubleClick={setEditNode}
+          colorMode={colorMode}
+          styles={styles}
+          onNodeDragStop={handleNodeDragStop}
+          onEdgeCreated={handleEdgeCreated}
+          onEdgeDeleted={handleEdgeDeleted}
+          onNodeDeleted={handleNodeDeleted}
+          onCreateNode={handleCreateNode}
+        />
+      </div>
+
+      {saveMsg && (
+        <div style={{ position: 'fixed', bottom: 20, left: '50%', transform: 'translateX(-50%)', background: saveMsg.startsWith('✅') ? '#238636' : '#da3633', color: '#fff', padding: '10px 24px', borderRadius: 8, fontSize: 14, fontWeight: 600, zIndex: 10000, boxShadow: '0 4px 12px rgba(0,0,0,0.3)' }}>
+          {saveMsg}
+        </div>
+      )}
+      <EditPanel node={editNode} onSave={handleSave} onCopy={handleCopy} onClose={() => setEditNode(null)} colorMode={colorMode} onSaveStyle={handleSaveStyle} />
+    </div>
+  );
+}

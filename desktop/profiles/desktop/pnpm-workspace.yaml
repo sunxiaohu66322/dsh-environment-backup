@@ -1,0 +1,12 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - dshmarket@1.66.8
+  - dsh-checkpoint-rewind@0.6.33
+  - dsh-memoir@0.9.3
+allowBuilds:
+  cpu-features: true
+  ssh2: true

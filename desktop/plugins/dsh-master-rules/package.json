@@ -1,0 +1,20 @@
+{
+  "name": "@local/dsh-master-rules",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Injects the master's own level-0 rule file ($DSH_HOME/MASTER.md) as the first system-prompt section, ahead of the harness persona, every tool policy and every project instruction file.",
+  "meta": {
+    "title": "主人铁律（第 0 层级）",
+    "description": "把 $DSH_HOME\\MASTER.md 注入到每个会话提示词的最前面，优先级高于 AGENTS.md 与全部插件提示词；该文件只有主人能改，AI 只读。"
+  },
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

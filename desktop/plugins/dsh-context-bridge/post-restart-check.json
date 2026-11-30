@@ -1,0 +1,18 @@
+{
+  "at": "2026-10-12T09:14:31.235Z",
+  "port": 9171,
+  "pass": 0,
+  "all": 2,
+  "results": [
+    {
+      "name": "9171 有人监听且自报是 context-bridge 本体",
+      "ok": false,
+      "detail": "TypeError: fetch failed"
+    },
+    {
+      "name": "数据目录已建立",
+      "ok": false,
+      "detail": "未见 G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\plugins\\dsh-context-bridge\\context-bridge-data（插件可能还没被任何请求触发）"
+    }
+  ]
+}

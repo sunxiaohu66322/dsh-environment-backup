@@ -1,0 +1,27 @@
+{
+ "generated_at": "2026-11-30T14:45:00",
+ "status": "not_accepted",
+ "summary": "CLI 端尚未验收；本机未找到 dsh-task 适配层/ACP 客户端源码树，只有 ACP profile 的配置层。",
+ "backed_up": {
+  "configs/acp/cordis.patch.yml": {"bytes": 217, "note": "空数组，无自定义改造"},
+  "configs/acp/cordis.yml": {"bytes": 223},
+  "configs/acp/package.json": {"bytes": 256, "bundles": ["@deepseek-ai/dsh-base", "@deepseek-ai/dsh-acp-app", "@local/dsh-master-rules"]},
+  "configs/acp/pnpm-workspace.yaml": {"bytes": 0}
+ },
+ "not_found": [
+  "dsh-task 适配层源码",
+  "ACP 客户端",
+  "CLI 启动/执行脚本",
+  "Run 账本",
+  "任务回传机制",
+  "自动化测试与测试报告",
+  "CLI 与 Desktop 能力差异记录"
+ ],
+ "searched_locations": [
+  "I:\\DSHHome-rc3\\profiles\\acp",
+  "I:\\DSHHome-rc3 (top level)",
+  "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace (top level)",
+  "J:\\dsh-022rc3 (官方本体，非适配层)"
+ ],
+ "next": "CLI 正式验收后增量补入 cli/source、cli/tests、cli/reports，并打标签 cli-baseline / cli-verified。"
+}

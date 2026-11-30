@@ -1,0 +1,9 @@
+# Master-rules bundle patch.
+#
+# Mounts exactly one host plugin row. That row registers ONE system-prompt
+# section holding the master's own rule file; it does not replace, shadow or
+# re-declare the host prompt registry, and it uses a section name of its own so
+# it cannot collide with `deployment:persona-prefix` or `pojia:operation-mode`.
+- insert:
+    - id: plugin-master-rules
+      name: '@local/dsh-master-rules'

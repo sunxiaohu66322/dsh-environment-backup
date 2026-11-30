@@ -1,0 +1,64 @@
+# ---- 凭据：任何情况下不入库 ----
+.credentials.yaml
+.credentials*.yaml
+.credentials*.yml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*secret*.json
+*secrets*.json
+simon-own-keys.json
+token*.json
+cookies*.json
+
+# ---- 依赖与构建产物 ----
+node_modules/
+.pnpm-store/
+pnpm-debug.log
+dist/
+build/
+*.tsbuildinfo
+
+# ---- 运行时数据库与二进制 ----
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.safetensors
+*.gguf
+*.onnx
+*.part
+*.bin
+*.pack
+*.idx
+
+# ---- 日志与缓存 ----
+*.log
+logs/
+cache/
+tmp/
+*.tmp
+*.pyc
+__pycache__/
+
+# ---- 改前副本 / 临时快照 ----
+*.bak
+*.bak-*
+*.bak2*
+*.frozen-*
+*.ORIGINAL
+*.patched
+_backup-*/
+_backups/
+~$*
+
+# ---- 会话与附件 ----
+sessions/
+attachments/
+dsh-checkpoint-rewind/

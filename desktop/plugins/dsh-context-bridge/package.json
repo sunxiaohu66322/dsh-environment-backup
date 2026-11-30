@@ -1,0 +1,15 @@
+{
+  "name": "@local/dsh-context-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Context Bridge — pack a DSH session's situation into a supervisor message, collect the supervising AI's reply into a human-confirmed queue, and inject it back as the human's own decision.",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
