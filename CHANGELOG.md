@@ -9,7 +9,8 @@
    - 收 2 个**上游参考件**（dsh-everything-search@1.0.3、dsh-setting-restart@1.0.0），
      放 desktop/plugins/_upstream-reference/，**未证明同源、不进 bundles**，README 写明
    - 确认 2 个 npm 同名包**是另一个项目**（dsh-notify / dsh-wechat），拒收并留证据
-   - 3 个残片（qwen-bridge / ecall / session-shift）经哈希与体积比对，判定为本机定制版，
+   - 3 个残片（qwen-bridge / 
+ecall / session-shift）经哈希与体积比对，判定为本机定制版，
      **不替换上游**
 2. **纳入独立软件**：
    - 新建私有仓库 [dsh-local-service-center](https://github.com/sunxiaohu66322/dsh-local-service-center)：553 文件 / 2.2 MB
@@ -28,12 +29,21 @@
 项目导航\配置.json 的 sync_token 入库时为 <REDACTED>，隧道凭据未入库。
 
 ### 验证结果
-- 本仓库：1,573 文件 / 35.61 MB，逐文件 sha256
+- 本仓库：1,566 文件 / 35.30 MB，逐文件 sha256
 - 密钥扫描：本仓库 0 命中；控制中心 552 文件 0 命中；项目导航 124 文件 0 命中
-- 三个仓库均执行：全新克隆 → sha256 全量比对 → 隔离恢复 → 恢复后再次比对（见下条提交）
+- 三个仓库均执行：全新克隆 → sha256 全量比对 → 隔离恢复 → 恢复后再次比对，全部通过：
+
+  ```
+  dsh-environment-backup  @7fd0a61  清单 1566 / 一致 1566 / 不一致 0 / 缺失 0
+    → restore-full.ps1 → 恢复后 1566 / 1566 ✅
+  dsh-local-service-center @a4dd2bd  清单 553 / 一致 553 / 0 / 0
+    → restore.ps1 → 恢复后 553 / 553 ✅
+  dsh-project-navigation   @aef7606  清单 126 / 一致 126 / 0 / 0
+    → restore.ps1 → 恢复后 126 / 126 ✅
+  ```
 
 ### 回滚方式
-本仓库 git revert 到 538456（第一阶段终态）；两个新仓库直接删除即可。
+本仓库 git revert 到 `a538456`（第一阶段终态）；两个新仓库直接删除即可。
 
 ---
 
