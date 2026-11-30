@@ -4,12 +4,12 @@
  "workspace": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
  "writerx": "F:\\Users\\Administrator\\AppData\\Roaming\\WriterX Hermes\\dsh-home",
  "file_count": 1764,
- "total_bytes": 38000741,
+ "total_bytes": 38000878,
  "by_origin": {
-  "repo-doc": 19,
+  "repo-doc": 16,
   "dsh-home/profiles/acp": 4,
   "dsh-home": 9,
-  "recovered-stage2b": 194,
+  "recovered-stage2b": 197,
   "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\plugins": 51,
   "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\nanoMuse项目总管\\plugins": 3,
   "I:\\DSHHome-rc3\\plugins-imported": 601,
@@ -63,16 +63,16 @@
    "source_path": "",
    "origin": "repo-doc",
    "kind": "doc",
-   "bytes": 3427,
-   "sha256": "c2471f2384a56abfea4489891b3a38769a3a9385b9283c8c8ad346d6b4c53a33"
+   "bytes": 3502,
+   "sha256": "8f64634f9de404098ff0f5a055682036f53d5e6290cbdfec988521c66f006681"
   },
   {
    "repo_path": "PROJECTS_INDEX.md",
    "source_path": "",
    "origin": "repo-doc",
    "kind": "doc",
-   "bytes": 5278,
-   "sha256": "c63dbb92cb7ab580b96eaef31b7687121ef8f0b3cd35a4f514e2e9a9dd83d385"
+   "bytes": 5340,
+   "sha256": "d6cd09aa448cea273785f9352c45e8e5b3798cd636ba89693f6f6f6484acd661"
   },
   {
    "repo_path": "README.md",
@@ -181,24 +181,24 @@
   {
    "repo_path": "desktop/plugins/dsh-api-optim/cordis.patch.yml",
    "source_path": "",
-   "origin": "repo-doc",
-   "kind": "doc",
+   "origin": "recovered-stage2b",
+   "kind": "custom",
    "bytes": 248,
    "sha256": "29150c41006004ed841d1fbbac5af61b9d4d2eca5e4244b2828df30180ee7627"
   },
   {
    "repo_path": "desktop/plugins/dsh-api-optim/package.json",
    "source_path": "",
-   "origin": "repo-doc",
-   "kind": "doc",
+   "origin": "recovered-stage2b",
+   "kind": "custom",
    "bytes": 121,
    "sha256": "435c89158caeff90917228b9326ab49dd0e6f0fca9edc20f972062d30dd728fa"
   },
   {
    "repo_path": "desktop/plugins/dsh-api-optim/src/index.ts",
    "source_path": "",
-   "origin": "repo-doc",
-   "kind": "doc",
+   "origin": "recovered-stage2b",
+   "kind": "custom",
    "bytes": 472,
    "sha256": "5905379da0aeba90e839224208398a895dbfdce3d6dd2fbcf22a9a7ccc576381"
   },

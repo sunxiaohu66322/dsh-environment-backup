@@ -2,11 +2,6 @@
  "generated_at": "2026-11-30T17:29:36",
  "files": [
   {
-   "repo_path": "cli/README.md",
-   "sha256": "29e7919df16da02ea370a088b56689c56e0d6634baa279f42f51d3e951141b0c",
-   "bytes": 1354
-  },
-  {
    "repo_path": "cli/configs/acp/cordis.patch.yml",
    "sha256": "ef189a8c27db6d63930aa3046a3040482e952eafcb7487c644d508e8d461f027",
    "bytes": 217
@@ -27,24 +22,19 @@
    "bytes": 61
   },
   {
-   "repo_path": "cli/source/README.md",
-   "sha256": "8136561aa89b85fe50a6907393e2b536b25de2dbc2e99d02f493ad806f079ba2",
-   "bytes": 1071
-  },
-  {
-   "repo_path": "desktop/mcp/README.md",
-   "sha256": "a17ddc0c8ad114b66fddc34f8b58e63825ec6b570c9ea190df081a244daf3ab2",
-   "bytes": 1687
-  },
-  {
-   "repo_path": "desktop/models/README.md",
-   "sha256": "f3d304569430fef4e09145fd7d72bd4ab9a881e574a4f3120b272701e1d68664",
-   "bytes": 1908
-  },
-  {
    "repo_path": "desktop/models/settings-legacy.yaml",
    "sha256": "17bb4f42d9188a9d466a1faf69566e2d959aa5d24e6a5dccbc7f051242f84144",
    "bytes": 33905
+  },
+  {
+   "repo_path": "desktop/plugins/README.md",
+   "sha256": "316063e8c3459ae16650fc2d3935e9c5eca0eec4945a5e89a7ff704902363db1",
+   "bytes": 3117
+  },
+  {
+   "repo_path": "desktop/plugins/RECOVERY-20261130.md",
+   "sha256": "b62f13ea9c8a74a4a26a27bb194051a26f71e8d38d43cb7055d2b0ce068670d2",
+   "bytes": 5902
   },
   {
    "repo_path": "desktop/plugins/dsh-api-optim/cordis.patch.yml",
