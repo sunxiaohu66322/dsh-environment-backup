@@ -12,6 +12,8 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)][string]$TargetRoot,
+    # 映射表文件名；restore-full 传 restore-map.json 以便合并进同一份验收表
+    [string]$MapFile = 'restore-map-cli.json',
     [switch]$Force
 )
 
@@ -44,7 +46,12 @@ foreach ($sub in 'source', 'patches', 'tests', 'reports') {
     }
 }
 
-$map | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath (Join-Path $TargetRoot 'restore-map-cli.json') -Encoding UTF8
+$mapPath = Join-Path $TargetRoot $MapFile
+$existing = @()
+if ((Test-Path $mapPath) -and $MapFile -eq 'restore-map.json') {
+    $existing = @(Get-Content -LiteralPath $mapPath -Raw -Encoding UTF8 | ConvertFrom-Json)
+}
+(@($existing) + $map) | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath $mapPath -Encoding UTF8
 
 Write-Host "CLI 配置已恢复到: $TargetRoot" -ForegroundColor Green
 Write-Host "注意：CLI 适配层源码尚未纳入（见 cli/README.md）。"
