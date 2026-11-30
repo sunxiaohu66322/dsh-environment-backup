@@ -33,9 +33,13 @@
 
 明细见 `manifests/desktop-inventory.json` 里 `repo_path` 以 `desktop/skills/` 开头的记录。
 
-## 3. Plugins：桌面端 19 个自定义/本地插件，完整 11、残片 3、完全缺失 5 ⚠️
+## 3. Plugins：桌面端 30 个候选，完整 13、残片 3、上游参考 2、完全缺失 12
 
 判定标准：有 `package.json` 且 `main` 指向的入口文件真实存在 = 完整。
+
+> **2026-11-30 第二阶段更新**：对 17 个缺失项 + 3 个残片做了全盘只读搜索
+> （G/F/I/J/D/E/H 盘、历史备份、旧 Git 仓库、npm 官方源、市场包），结论如下。
+> 详细证据见 `desktop/plugins/_upstream-reference/README.md` 与 `dshmarket/PROVENANCE.md`。
 
 ### 3.1 完整（已备份）
 
@@ -52,32 +56,52 @@
 | `dsh-purge` | 108 | `I:\DSHHome-rc3\plugins` |
 | `dsh-purge-community` | 383 | `I:\DSHHome-rc3\plugins-imported` |
 | `dsh-our-free-model` | 218 | 同上 |
+| **`dshmarket`** | 177 | **npm registry @1.66.8（第二阶段救回，版本与 profile 锁定值完全一致）** |
 | `router-laya`（放 `desktop/presets/`） | 26 | `I:\DSHHome-rc3\profiles\desktop\router-laya` |
 
-### 3.2 残片（只有 1 个文件，源码已丢）
+### 3.2 残片（源码已丢，只剩 1 个文件）
 
 | 插件 | 剩下什么 | 状态 |
 |---|---|---|
-| `dsh-qwen-bridge` | `test-record.mjs`（测试脚本） | **不可用**，入口 `lib/index.js` 已丢 |
-| `dsh-recall` | `lib/log.js` | **不可用**，入口已丢 |
-| `dsh-session-shift` | `lib/index.js`（91 KB，主体在） | **可能可用**，缺 `package.json` / `cordis.patch.yml` |
+| `dsh-qwen-bridge` | `test-record.mjs`（测试脚本） | **不可用**，入口 `lib/index.js` 已丢；npm 上无同名包 |
+| `dsh-recall` | `lib/log.js`（3,845 B，sha256 `F38D7F26…E981`） | **不可用**；npm 的 `dsh-recall` 各版本都**没有**这个文件 → 同名不同源，不替换 |
+| `dsh-session-shift` | `lib/index.js`（91,068 B，sha256 `FB362FF7…C196`） | **可能可用**，缺 `package.json` / `cordis.patch.yml`；npm 最大版本仅 45,798 B → 本地是定制版，不替换 |
 
-### 3.3 完全缺失（本地已无源码，本仓库不含空壳）
+### 3.3 上游参考件（同名包，**未证明同源**，单独隔离、不进 bundles）
 
-`dsh-call-optimize`、`dsh-cognition-meter`、`dsh-everything-search`、`dsh-memhub-search`、
-`dsh-mozhu`、`dsh-notify`、`dsh-nowindow`、`dsh-taskcenter-ui`、`dsh-taskgraph-focus`、
-`dsh-wechat`、`dsh-disk-guard`、`dsh-notify-center`、`dsh-api-optim`、`pojia`、
-`dsh-scene9136`、`dsh-market`（只剩 `.git`，工作区文件 0 个）
+| 目录 | 版本 | 为什么只作参考 |
+|---|---|---|
+| `desktop/plugins/_upstream-reference/dsh-everything-search` | 1.0.3 | 同名同功能，id 也一致；但本地是 `link:` 副本，无残留文件可比对 |
+| `desktop/plugins/_upstream-reference/dsh-setting-restart` | 1.0.0 | 本地那份是 git 克隆，只剩 `.git`，无工作区文件可比对 |
 
-> 说明：`dsh-market` 的 `.git` 里有 pack 文件，理论上能从 git 历史里检出，
-> 但那属于"从别人的仓库恢复"，不属于本地源码备份，**未纳入**。
+### 3.4 确认是**另一个项目**、因此拒收（有证据）
 
-**找回它们的唯一途径**（按优先级）：
+| 插件 | npm 同名包 | 拒收证据 |
+|---|---|---|
+| `dsh-wechat` | 0.17.1 | npm 那个是 iLink bot 桥；本机是「真机驱动微信 + wx_send.py 回读」，profile 注释明确否决 iLink 路线 |
+| `dsh-notify` | 0.2.1 | npm 那个 id 是 `dsh-plugin-notify`（Toast）；本机是自建 webhook → 8899 中继 → wx_send.py |
 
-1. 这些插件多数是主人自己写的 → 查 `G:\...\default-workspace\_backup-*` 之外的历史备份盘；
-2. `dshmarket` 市场安装的（`dsh-disk-guard`、`dsh-notify-center`、`dsh-taskcenter-ui` 等）
-   → `pnpm install` 时若 lock 里还有版本号，可重新拉取（见 `profiles/desktop/pnpm-lock.yaml`）；
-3. 从正在运行的 DSH 进程内存里 dump —— **不可靠，不建议**。
+### 3.5 完全缺失（本地与公网都找不到源码，本仓库不含空壳）
+
+`dsh-call-optimize`、`dsh-cognition-meter`、`dsh-memhub-search`、`dsh-mozhu`、
+`dsh-nowindow`、`dsh-taskcenter-ui`、`dsh-taskgraph-focus`、`dsh-disk-guard`、
+`dsh-notify-center`、`dsh-api-optim`、`pojia`、`dsh-scene9136`
+
+> `dsh-scene9136` 的**插件代码**已丢，但它引用的数据根
+> （`G:\…\_WriterX升级-阶段0.5-20261109\_iso\scene9136`，81 个文件 / 537 KB）仍在，
+> 配置文件里的 `inkosRoot` 还指向那里 —— 恢复插件后可直接复用。
+
+**已排除的找回途径**（都试过，写下来免得下次重复劳动）：
+
+1. **卷影副本**：`vssadmin list shadows` → 无任何快照，无法恢复。
+2. **回收站**：删除用的是 `os.remove`，不进回收站。
+3. **`dsh-checkpoint-rewind`（363 MB）**：里面是各会话的工作目录快照，没有插件源码。
+4. **`dsh-market\.git`**：pack 里能 `fsck` 出 20 个游离提交，但最新只到 `dshmarket` 1.30.0 时代
+   （2026-09-09），远旧于在装的 1.66.8 → 改从 npm 按锁定版本取回。
+5. **H:\ 救援目录**（`_DSH清理隔离_20261113-1656`、`AgentBackup_20261031` 等）：是别的项目，无插件。
+6. **`@local\*` 的 19 条 junction**：全部指向已被清空的本体，没有独立副本。
+7. **`真贾维斯\G-autonomy\P0-recovery\backup-partial\`**：只有当时还能读到的部分插件/技能（已完整备份的 6 个），
+   缺失的那 12 个在里面也没有。
 
 ## 4. Presets / MCP / 模型配置
 

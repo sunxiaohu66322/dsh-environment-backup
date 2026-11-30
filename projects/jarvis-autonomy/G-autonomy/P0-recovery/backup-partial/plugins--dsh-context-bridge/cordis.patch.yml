@@ -1,0 +1,6 @@
+# Mount the local Context Bridge bundle. One Host row registers the
+# `bridge_export` / `bridge_pending` tools, the supervisor routing prompt and
+# the loopback bridge window; the plugin injects only `tools` and `systemPrompt`.
+- insert:
+    - id: context-bridge
+      name: '@local/dsh-context-bridge'

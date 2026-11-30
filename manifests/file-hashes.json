@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:47:54",
+ "generated_at": "2026-11-30T16:40:44",
  "files": [
   {
    "repo_path": "shared/instructions/MASTER.md",
@@ -6165,6 +6165,1706 @@
    "repo_path": "projects/task-graph/web/public/icons.svg",
    "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
    "bytes": 5031
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/cordis.patch.yml",
+   "sha256": "8e2367e0370ca5c122f8b5c865159fedf0422f834cf10a6fa3d3be165a60640b",
+   "bytes": 125
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/LICENSE",
+   "sha256": "5c4b7168fe83192a2c6a1cbd674fbc6e8489eeb22222b96ace1f5cc5b1f654fa",
+   "bytes": 1091
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/package.json",
+   "sha256": "3a156a8bc16ad8234e6d26f053db8cbf58796f4f543d36fc6730362a984df0f0",
+   "bytes": 3786
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/README.md",
+   "sha256": "9bd52037ac51eb20736195e62f925c1bebc467f7a73da2cfd3eba703d0f4d942",
+   "bytes": 19168
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/README.zh.md",
+   "sha256": "6e139286d954df9637f835fd287f0f61c403c293bcb832fba85550496cece66f",
+   "bytes": 17465
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/UPDATE-API-V1.md",
+   "sha256": "b01f1f61cd3b0a6ff35cca56de1a1f38b11f4b3423d3b558fc1dd8ef872f9ab3",
+   "bytes": 7232
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/client/client.js",
+   "sha256": "57e14191461464754cb7b3546ca2f4a8e7258c6dbc411a815f4776308e1409f0",
+   "bytes": 739655
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/accelerate.js",
+   "sha256": "b5fbef1af17c65ac909efd08330d742d8f89f6f6ae5c5d35169acdc32812f4b5",
+   "bytes": 9787
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/agents.js",
+   "sha256": "c2a510f3b128459f555480c92c6643824d8e688f8aa40cf8dd7169913d62d51b",
+   "bytes": 1310
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/backup.js",
+   "sha256": "4aa9a41ff2bb1d1bed92be7f7a89761aca31fcbb1d9b6b7b754186aff093951f",
+   "bytes": 27334
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/catalog-local-match.js",
+   "sha256": "17372346e66d0755c7d756c44d7b0800ba65209688878f5af9de9226496e3845",
+   "bytes": 7623
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/catalog-npm.js",
+   "sha256": "8cdfe7a6d76ade6ab12a0a46ff8fcc8c0e4b859b3c7c3f7fd0eccf70becafdad",
+   "bytes": 5453
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/changelog.js",
+   "sha256": "e49d46b0ab7ef61a467a783d889bb9945b972c8fba75bc07641be0b60bea5343",
+   "bytes": 14447
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/channels.js",
+   "sha256": "62135d949e44feba225fc21ccf71c8e61883f20992b85c8ad074df26ebc0e65e",
+   "bytes": 2794
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/check.js",
+   "sha256": "d3ed1008d3164537ec2df6c5cf3eaa28e89d15b28d57c5cc32c848f6aa673c48",
+   "bytes": 63759
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/compatibility.js",
+   "sha256": "70e5dea24734d6dd61f52337db9cc56b338f8bbe9810389acf6b354110812cdf",
+   "bytes": 10329
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/diagnostics.js",
+   "sha256": "de7cb9deb0e91c45dc21a5d398c83b5fbc80ddcaa05f1b3f67d7bc04daa70bf5",
+   "bytes": 2103
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/discovery-compatibility.js",
+   "sha256": "b3596f813e84a984a3093846b38fa881f4b111751d118a733e0f2e4dc582316c",
+   "bytes": 16622
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/dsh-cli.js",
+   "sha256": "86b1067c521b4469ab595d0bfc610c7f929c50726aa3611f64bd257079f50a2f",
+   "bytes": 66422
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/dsh-install.js",
+   "sha256": "d4270001784d790a3dbe82071b7dcaf49e21fdf22fe94c9ba1652437fa47c9c0",
+   "bytes": 9062
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/entry-identity.js",
+   "sha256": "b80950f1f44d2c19de05aca827aeb3a9993933655142c9bc3b40eb70cbd314ad",
+   "bytes": 3697
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/gist.js",
+   "sha256": "fb70ed0f6de0a87576cb9bde9284c94752f12e0e519f038ca5c0972da93683bf",
+   "bytes": 15410
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/groups.js",
+   "sha256": "2deb6d3d87f1dc96d01354750bc1fa32d929f44e2c8fcaa315dc8ecfe2f49ada",
+   "bytes": 4206
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/home-paths.js",
+   "sha256": "1527f4b6097dbb0c705687b8fec3a0c699f829b35d547bed968aa084fbe71cc4",
+   "bytes": 1017
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/hot.js",
+   "sha256": "6fdaab8f7218739b84d6b0e48ec13bf0c4b66e42bd7156d33775504dd533ae22",
+   "bytes": 32674
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/http.js",
+   "sha256": "a10a721160a96d64be4d6fdf2fd8a6c14222139a90d82942e0bc3e749a998d8b",
+   "bytes": 8559
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/index.js",
+   "sha256": "ea9c221ee0e95b9a0d04310449db5afdb1859008174a602cb5ea7af64b8e7fc4",
+   "bytes": 15403
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/install.js",
+   "sha256": "276395b51dfb986de6646b377e8e8fe13547b39de08584ec28f9b8d0ee021741",
+   "bytes": 37795
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/lifecycle.js",
+   "sha256": "a267a1d2112be7bb62e6d0c4a9da4c231b01d3fcd170a0b2e1508425e573ea7e",
+   "bytes": 1174
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/log.js",
+   "sha256": "a26da3dee5fc69d1d8a6e82f1b7dd46de504cf0c9199ea9e43b43cef13f7e5bf",
+   "bytes": 8819
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/ndjson.js",
+   "sha256": "3f32ea01419ec50bfa5724ec7ce0b599eb76053d240fe709348859a07f73bdfb",
+   "bytes": 6066
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/net.js",
+   "sha256": "a46f32eef11e05f17825a7702071b47baa8c078f52dc19bbb34298502dfa0e94",
+   "bytes": 5465
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/official-desktop.js",
+   "sha256": "546e1dab98aa2d650b0343573426c93216c1df3ba9dadff0c4ce5677d2288194",
+   "bytes": 8310
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/order.js",
+   "sha256": "074a5f8df3699527996dd604a5d2defada775b8c5282b14a210be7dfd959a1df",
+   "bytes": 12035
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/patch.js",
+   "sha256": "da2b29cf879241a438464bef8362d6d7adf68f844e0a5b0ed2cb758f83e473ac",
+   "bytes": 24980
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/pnpm-compat.js",
+   "sha256": "2240b18853c2e9fad8e2141eb8f6405f41446b52548bacfb759f16d5077ab1b9",
+   "bytes": 50638
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/presets.js",
+   "sha256": "243af666ba44ff2b74675b45bd233e2c6207bd7f28a56a0768c4ce70c3927618",
+   "bytes": 14136
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/profile.js",
+   "sha256": "900307de76490d289e62173059294ddc77a48ad9f78ad7a949018df1efb69d7c",
+   "bytes": 61373
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/recovery.js",
+   "sha256": "710ac9988aafef7dbce38497589f2386b1122bf9a201e14977ea58b912721221",
+   "bytes": 48002
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/region-probe.js",
+   "sha256": "8517df03c5c38c49ebe8bd6e8aebef2148a8b4fe81c0c26bb0a4e18e5ade3ba9",
+   "bytes": 4248
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/regions.js",
+   "sha256": "66bc3ff31bb29094547b9082fc98b7bf8b9ce88555269a73ab70f7d1e2c29e12",
+   "bytes": 11023
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/registry.js",
+   "sha256": "1fd9c8dc30eae56669f3f3aab8ffcd8b740682cdd49ef3788f23b7e7d65fbe19",
+   "bytes": 17936
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/restart.js",
+   "sha256": "d64a363501dfe99c4232aaefb91be9144187662c7e974060e70483d9ab3bd615",
+   "bytes": 27803
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/routes.js",
+   "sha256": "c678dd9f8e856afe7c64e4cfc91299f10094c3023448de0578d675911af81cea",
+   "bytes": 379769
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/settings.js",
+   "sha256": "60929d9a45189dbd9d81c9c6668e07277f9a9c7662b11d9a514be54374e82ee4",
+   "bytes": 8402
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/snapshot.js",
+   "sha256": "dda4a20557374e527fd88c95aa19e13b878857000690592ebc849ccc7fe8c2b1",
+   "bytes": 21774
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/source-migration.js",
+   "sha256": "68e9fa84d9be377265c453ed8eb7a5ad5a03aad905ea223ececcf6c5f0b13bbd",
+   "bytes": 2329
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/sources.js",
+   "sha256": "ffcb4bacb5d48bb5cadc214f35e473a048997bb98f0a91f87f350f97ee5ea362",
+   "bytes": 41908
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/store.js",
+   "sha256": "bafedefbd55ebeeba93ebe309c2347bfa8edb8ffa54806de08033a27edbb29b2",
+   "bytes": 3485
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/themes.js",
+   "sha256": "e930692c446632e8572bbe3b03f6782bcd45f1ffb9e36c0fb2e0bd4b2cfad916",
+   "bytes": 11916
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/trial.js",
+   "sha256": "fe484f7feba3fda18ccfcf11deac2cb501329514f33e87534f287447585ef24a",
+   "bytes": 6290
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/update-api-v1.js",
+   "sha256": "fdd9d8b7568c44997f427660c5244c27bbae7f0511e0912c94b242e1076e3ae1",
+   "bytes": 8266
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/updates.js",
+   "sha256": "3338b6d42f008de840fbec72d435007d82f1592b97ed3545a69e336a695e245b",
+   "bytes": 20974
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/verify.js",
+   "sha256": "021a435670658e24d9d486a670192e09af58ed9e8b78e20c8b4e77b405dcfc11",
+   "bytes": 28605
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/accelerate.d.ts",
+   "sha256": "d750d4feb78cf4abb66e1f58870f4fb1da9e713873d0a25ec3ca79695a1c37ad",
+   "bytes": 4822
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/agents.d.ts",
+   "sha256": "0b628d296b36ea66ee4a2d6221f57f9071ca3736eaf552fe20668dbe4abe387c",
+   "bytes": 959
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/backup.d.ts",
+   "sha256": "49a6a4fcdb9eb631f9ef1a9a488e32c023bf098ef5519d5380a06d2436b3b695",
+   "bytes": 6305
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/catalog-local-match.d.ts",
+   "sha256": "00e232a4e94d4ceded4b89906cc1ce3568f4ea9ff94c7b7cacec00bba5007a9d",
+   "bytes": 1704
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/catalog-npm.d.ts",
+   "sha256": "21e15c305c68d20a18af8a0a7bd2560af7ed494d3cb8e5ba17ae567655894e6c",
+   "bytes": 2257
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/changelog.d.ts",
+   "sha256": "cd6e1e1a240a5553f64b95211f999ac6f70ffba87bc7f817c1fc90b292c0f969",
+   "bytes": 4190
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/channels.d.ts",
+   "sha256": "9dcf44b6169f2219275e6c9ae203a455423cd9dd5b9ef4329591715cfc7a48bf",
+   "bytes": 2733
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/check.d.ts",
+   "sha256": "0e9e7ac3bbd5c2e21230b89d51a824fa2ba28c45609a52dfea443b12cce35419",
+   "bytes": 14402
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/compatibility.d.ts",
+   "sha256": "1c7a14d85742c3e4f734f0343869b366f5dd75484b3126647092c055c5d02573",
+   "bytes": 4805
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/diagnostics.d.ts",
+   "sha256": "3626804bc9a59063fd42964f35f87cc993cfffe6d37512cc85a508d3c7af93ce",
+   "bytes": 1228
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/discovery-compatibility.d.ts",
+   "sha256": "1812cede6b0da8067aafdbe3e28761b3c900450745b975f51f257fc7e76aa21a",
+   "bytes": 6121
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/dsh-cli.d.ts",
+   "sha256": "6d500605e6395422f04a60774617ff7f7a63d6086f8b9699b298a54dd5d7925b",
+   "bytes": 20344
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/dsh-install.d.ts",
+   "sha256": "d723640238828a972766445f8f12ee3f077413ed94823a33f0fecd165202aa47",
+   "bytes": 4254
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/entry-identity.d.ts",
+   "sha256": "0e0c2bcf13b387d58080df06808375d6ea7fe26e3d31cc8a8be9957ea6782b0d",
+   "bytes": 3142
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/gist.d.ts",
+   "sha256": "119b2ec97c73336fa7cfe69024b25e8d2267e8492e2ea01aee786a6f7e61d1cd",
+   "bytes": 2891
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/groups.d.ts",
+   "sha256": "994e7411739490d341ec12fbc3850c2403dc87b21ce6e67033aaa425fc4d0d93",
+   "bytes": 1889
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/home-paths.d.ts",
+   "sha256": "71f5798fb9374e65c6b1663678cc8991e7f05f22036bdb8ccd05341f09404082",
+   "bytes": 599
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/hot.d.ts",
+   "sha256": "ce31ed4700d40a75d98e53aa5821b725cfb335db633f6d99a1dcefd0cd0216a9",
+   "bytes": 17450
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/http.d.ts",
+   "sha256": "90f2ffd432b0650ef1e95765651a9a7ec871bbe81b17b5c67c5f1e597ad54835",
+   "bytes": 3892
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/index.d.ts",
+   "sha256": "e20bc217ebf40755bad0e5303e3f3bcd4d0dccb1bc564b35a367aac42e2a9a7b",
+   "bytes": 1327
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/install.d.ts",
+   "sha256": "d9b21619fb749678bf0d8cafce00a1815a63705f22d211b2fcb3a0ab5e2b0518",
+   "bytes": 16264
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/lifecycle.d.ts",
+   "sha256": "74f8b2997fdcacaed4bbb106a06a3841135d6fb61e5d95d6270f44db5d05d1f1",
+   "bytes": 341
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/log.d.ts",
+   "sha256": "42f399918849cc9fbe747a28266dee8572ce87d980952c9921cc21307b0e60b1",
+   "bytes": 2150
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/ndjson.d.ts",
+   "sha256": "d7efd7b06e60245deafc88d8f544422157a937cd997f812fccedc87da8578af8",
+   "bytes": 2377
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/net.d.ts",
+   "sha256": "9fffb0c3b696616bc4eb2ae3ce8e25ee9f9d238de701ba1b7a4ce61e2c7c40db",
+   "bytes": 3589
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/official-desktop.d.ts",
+   "sha256": "5e3129c21da51208f3430ec40fd229f8651cb77f879a6553784b8fe5c336baca",
+   "bytes": 1537
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/order.d.ts",
+   "sha256": "172cbfeb9871aab200619e9a0d16f4ada5b4acda6e1bbbdc6005f8c34d69282e",
+   "bytes": 4365
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/patch.d.ts",
+   "sha256": "e9f9ad0da6aa10fb6a7ec5b68f2642f88a8a7ea330d615b5a4496fcb08c6a335",
+   "bytes": 7712
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/pnpm-compat.d.ts",
+   "sha256": "625b9a893996ac9a6cd9ab66622a8f1c03b33944fd90eac26d4b5963b00702da",
+   "bytes": 5372
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/presets.d.ts",
+   "sha256": "4b5e38aedf83e2137c9853e01194251bf2025b71831f16fb5108c2af6553b22d",
+   "bytes": 4175
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/profile.d.ts",
+   "sha256": "44ea2bae90565c6d4d7b85bbb5b6a24241948deb1f913301d91bf64943281560",
+   "bytes": 21617
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/recovery.d.ts",
+   "sha256": "4ef4d2df263a60151e074e9febfe08a332c246aca7416a66a6a105e537c28480",
+   "bytes": 16342
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/region-probe.d.ts",
+   "sha256": "508c9259576af1c71fa90dac7c6a6e5cc1257c2e0493987aefd178a77fe3c98e",
+   "bytes": 2536
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/regions.d.ts",
+   "sha256": "3ca7fd32088f3adb81cfec9ea4f25bfec9403efbc4898a44746356c6f69b294d",
+   "bytes": 5683
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/registry.d.ts",
+   "sha256": "2aefcdcf532cc64ebe943a3817903daea0945c682a0230f2af269fc2e3bd171f",
+   "bytes": 5276
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/restart.d.ts",
+   "sha256": "2d19d3b4f3f76023faa6844f4e4e524f02b3bb73326cf2b3928b3e38d307bc17",
+   "bytes": 12248
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/routes.d.ts",
+   "sha256": "2b1daef76ad72f4f7cf93dbae41d42f089c071c7e2888717578469159a4e90ed",
+   "bytes": 4623
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/settings.d.ts",
+   "sha256": "7e541eceba7b69956f7567a9c0705c0f135faf0a22cf9103f174ecf307125b6e",
+   "bytes": 6143
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/snapshot.d.ts",
+   "sha256": "9d6d07e9bf4b7680edf29e80442023062059bb161c12036fa166949917462eed",
+   "bytes": 4518
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/source-migration.d.ts",
+   "sha256": "655802591158894db4b491daaad1d7694cebccf297ab4436cbdbacbd60dfed1d",
+   "bytes": 400
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/sources.d.ts",
+   "sha256": "6f95f12aaef22d6de575c4711c13fc858cbfbf3931307a28caca3e195e89a153",
+   "bytes": 16607
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/store.d.ts",
+   "sha256": "b2201eae18c3f72402c30a89ab78c1a2dfad88b8ec10c5d4439b0bff102df7e6",
+   "bytes": 1628
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/themes.d.ts",
+   "sha256": "69f572a72615668b2935665dd5b8fe679853bbed65b00b84fe36ba05ca899464",
+   "bytes": 1590
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/trial.d.ts",
+   "sha256": "b0759e8f5717c5407c96064ede4aaf90defeb74c0064e9570857f6b67627d6aa",
+   "bytes": 2705
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/update-api-v1.d.ts",
+   "sha256": "cf97f90ea918f7bcec24cbbc7aedf8877ba160646f2570aa9975daf8fbb899d6",
+   "bytes": 2539
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/updates.d.ts",
+   "sha256": "5b4e7e10a6c9e76505d82cd37cf28f43b70a457b868e346658352707f922f6ec",
+   "bytes": 7344
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/verify.d.ts",
+   "sha256": "5f54137998971b54072ee48025578f8b731207260e0fd3b8dcf8494a5fdfa033",
+   "bytes": 10691
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/locale/en.json",
+   "sha256": "53b4411680fd544bed77843c3356a8e115801fbc0e4f10f28226c821835b5f1d",
+   "bytes": 17
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/locale/zh.json",
+   "sha256": "cd7094792a2cdd29a4de950eeb3864e3a9ee88efcbf6c09f26933b8c480f7b49",
+   "bytes": 104
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/accelerate.ts",
+   "sha256": "d141886c40ac21913533192f8bdd67c9e93b7369c4d55072b79c95d68129ae1c",
+   "bytes": 9927
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/agents.ts",
+   "sha256": "72c0b347bf7e2bf81945f0b2a97140c862beab9959d3117a278a54aba6bbb3a3",
+   "bytes": 1490
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/backup.ts",
+   "sha256": "1d4a221178573fec198538416556b2da208a881004d856c8a9bb319726ed97c8",
+   "bytes": 28189
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/catalog-local-match.ts",
+   "sha256": "5ed46f1b83d087d456d88c80aa2cf8c3920a3f4fcd918a6cf2a0ba1498ccc27f",
+   "bytes": 8075
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/catalog-npm.ts",
+   "sha256": "05e8cef882d145efbeba98a2c1a08e9d2e520649bad27bda907d8635533b6ed1",
+   "bytes": 5530
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/changelog.ts",
+   "sha256": "7091824d17a168241af30022e5cd6e35b0d1e587bb16257df4a8fe4cb4ba08bd",
+   "bytes": 15298
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/channels.ts",
+   "sha256": "07f598dc90f6912c17657dd6372c4d64bd9903a4856a88e1f3d02b18c7f1131c",
+   "bytes": 2970
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/check.ts",
+   "sha256": "60b6886cfe332f89004aa32da1258635d5fa8d1ce36fa8408f940f663c7c2878",
+   "bytes": 68613
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/compatibility.ts",
+   "sha256": "8cf2fdfba42746b15d9a9f3d606cfdd5effca493af0340bf745e9858da1b5260",
+   "bytes": 11616
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/diagnostics.ts",
+   "sha256": "5172317cb75eadd88d2dc2fdabf15e82f8a7625f0a5382d435e7cd57179f38cb",
+   "bytes": 2724
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/discovery-compatibility.ts",
+   "sha256": "6acef32509a199d38363fa10faf5cabca32d7f84a47f5d60305e0cb0de7d67f0",
+   "bytes": 17784
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/dsh-cli.ts",
+   "sha256": "75fb2a648a615f0fb397eff2d2309c390edd44ef5dbf3c9d4228da0cc16f2ca7",
+   "bytes": 72546
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/dsh-install.ts",
+   "sha256": "eb2b6d21594f83d263286b45fca379f1b2c393029b016a54e5f0aacd5586bbf5",
+   "bytes": 9134
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/entry-identity.ts",
+   "sha256": "1dda62ed3034872c71dabe834d68b222d9ac3f19f7a2882f0ed270478bf8ea54",
+   "bytes": 3720
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/gist.ts",
+   "sha256": "6322cc21b9f07c80452fcbd964a53fbe81246475ce68470b7ccf7e45d4e07ed5",
+   "bytes": 15732
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/groups.ts",
+   "sha256": "b0ea41992b2deef1de598f1de8a99c94fd184f303d7a94a75fb4962ff6a0fb24",
+   "bytes": 4573
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/home-paths.ts",
+   "sha256": "a95c4bbaec7947ea0f137fea93f986fb63da07b82258bc48ea739782e6975d5a",
+   "bytes": 1058
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/hot.ts",
+   "sha256": "155595cb93fb6c645777999cdbabbe1f3233a2e0f411228f93b3bbb7155dba13",
+   "bytes": 38939
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/http.ts",
+   "sha256": "94f20754a46bfa855aa794595a087ca5598ba53799eabefb12944fe143d17ee0",
+   "bytes": 8651
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/index.ts",
+   "sha256": "ea856841a379b23b3a74e6056a40d9ddcba9ae338f8fd721c6b02600c1ec3b8a",
+   "bytes": 16666
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/install.ts",
+   "sha256": "7d4fa2276dc420ad4bb8f357ef9463c49c118e1a8d4819d86c099cbaa6acf695",
+   "bytes": 37366
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/lifecycle.ts",
+   "sha256": "196d7c65dd9089509746ce0e0c9f51fb552dc1370c3d6e90bc6c0f427a00e691",
+   "bytes": 1215
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/log.ts",
+   "sha256": "ad851ac0d21f74329fdcdd8f1b876f911251b890c990d54219429542a8dd8013",
+   "bytes": 8725
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/ndjson.ts",
+   "sha256": "75276ec8dae33cccae51529d842866288330ade538fa33c8b11a2cebff9bb432",
+   "bytes": 6571
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/net.ts",
+   "sha256": "761d958095f8bef996fb0d50ee162bb34a5cd4729249974a59d7cca09cedd42e",
+   "bytes": 5657
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/official-desktop.ts",
+   "sha256": "841ef0bc9904ce8c9317b896b5d8ef972c2200bb99e4641fa6eda4fc6e337b14",
+   "bytes": 8225
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/order.ts",
+   "sha256": "44d7e366d160766475e889526c7cd8f037be4f1ac1b9cfb8349625107e06d4bc",
+   "bytes": 12519
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/patch.ts",
+   "sha256": "8613e1b5d39f9a3aa8e1c84ab3e742cb51a2b02f75263518b511712bae3fd4ba",
+   "bytes": 24761
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/pnpm-compat.ts",
+   "sha256": "bfddad6ea742b88068acb22cbdd4e2c20286a163dd0a3d513c38340cfa170e68",
+   "bytes": 50794
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/presets.ts",
+   "sha256": "0f3a471ba5b1ec67d4b2364a8df8a286f0e8c92acccc0ad3c4577e79b9b2316b",
+   "bytes": 15703
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/profile.ts",
+   "sha256": "88756d09948736f0c78af657d9bfa3f44eab0bac2f3fc72259b40ff66995567c",
+   "bytes": 61894
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/recovery.ts",
+   "sha256": "cdcdafc2d9735cf81df92f5e1fea703facd5b2fa2b002cf2447f838e72e129e4",
+   "bytes": 51169
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/region-probe.ts",
+   "sha256": "b8fd6b619a9ac0b32721730edfaaa51913ed7d21167f9a932b0f8620452a1950",
+   "bytes": 4285
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/regions.ts",
+   "sha256": "bbecb62100b995bdf7a9cf6d447b0de94f76072879f7cf5688963b5c4d8a368b",
+   "bytes": 12715
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/registry.ts",
+   "sha256": "1870d0fedf7ac28087f9fa8c31e825e77e3c4c56e9ba6bf7b3882c756c8bd9e8",
+   "bytes": 20021
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/restart.ts",
+   "sha256": "3865ee4841fe8f944b5d84dbc66e03d8dca0f61740f48ba5962dcc1ebfcddc88",
+   "bytes": 28450
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/routes.ts",
+   "sha256": "70669ad86a14ed2207260bf0924a706c5f01c0a93803c90e2148a7bdfa193461",
+   "bytes": 331407
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/settings.ts",
+   "sha256": "e6ef765d9c0a24a6aa043943eb4a15c082fc5bb01079f6ab60293a1b80f1fd67",
+   "bytes": 10131
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/snapshot.ts",
+   "sha256": "b45d317fb610af4ae76a7eb7728e4d78b84a9e3c3e92acf90028695dde2802a1",
+   "bytes": 22264
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/source-migration.ts",
+   "sha256": "9963a922210cc32d14008e9610a4ca8185e9736fc1f961283bdbeba99b0b854f",
+   "bytes": 2483
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/sources.ts",
+   "sha256": "f271c28dc6f71e72edf9e132f9ed05f84c81ce630db15fa1b627244d24ab75c0",
+   "bytes": 41872
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/store.ts",
+   "sha256": "ac7b6f134dc8eb3bd0f7aad233b926e6d4a6716010d84b395def08ec43884ecb",
+   "bytes": 3479
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/themes.ts",
+   "sha256": "656e80d9d9e34a051bc608529baea076ef160be2006b4f6eb1af1dc5f180c382",
+   "bytes": 12006
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/trial.ts",
+   "sha256": "d65794925002b8397ad1c810ebe36a3d67d35a9aafe64025cbe65106f66f4d1d",
+   "bytes": 7228
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/update-api-v1.ts",
+   "sha256": "a797ab979622be55b5f34188221fc863dddd72356f7cd842bc423553bc77ed23",
+   "bytes": 9315
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/updates.ts",
+   "sha256": "d34e67daf1244268302bfd303090e71a2cae404394129054daa04d2947bd2ab1",
+   "bytes": 22003
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/verify.ts",
+   "sha256": "1adbbf6195378692717e98871e95429ceec874167883236b26b77093f694681e",
+   "bytes": 30594
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/comments.ts",
+   "sha256": "f49658711939273aeb553d347e6dd62df8110f625a8df703d28eeab70ee9c00a",
+   "bytes": 2400
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/CommentsModal.tsx",
+   "sha256": "c5b09b30431a63085c2c6bcd9fcb6a6f9bd0ae444f50ce5700ae59f6dff6ae34",
+   "bytes": 4298
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/Diagnostics.tsx",
+   "sha256": "c02bf0a72e8414144e4fd3884d8cc37fa70baf95b3f3510e8207eff3806f4eaf",
+   "bytes": 40941
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/download-stats.ts",
+   "sha256": "76a5ae5e674b322c21e0c07079c005afd8f2f32ac8ac2e1e8d74d2d4d61be48b",
+   "bytes": 1622
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/ErrorBoundary.tsx",
+   "sha256": "93b09be9601519d2f8c460bd8a120caeb78cdd2f1a0755a6476fafc856043733",
+   "bytes": 4547
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/globals.d.ts",
+   "sha256": "a698d1a9f1653f87865dd6f830d934e62ebc73ded2a0f431ead4363f6933e58b",
+   "bytes": 314
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/icons.ts",
+   "sha256": "500b8bcbcd6e086edd9b15047a063cb349c482520bab4ad9923882a58d1a5667",
+   "bytes": 6616
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/index.ts",
+   "sha256": "745d9e8afcfdd7a2409e06cd670b1a941a7e50bc9479072f60de84023e29daae",
+   "bytes": 13459
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/InstallToast.tsx",
+   "sha256": "8a3def5b5074e2a442b056e53bc100562ecc6db6d577b548bdacc7fd47cd1553",
+   "bytes": 1112
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/locales.ts",
+   "sha256": "30313b80e94dcef47b7a28edef5d1975a9b13158fd5718ee283aa1f75c69801d",
+   "bytes": 80951
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/market-data.ts",
+   "sha256": "f3a8f34e6a3fe6e9a1e144d725c85ae673db1e430b9166312361ff9c0d4bf363",
+   "bytes": 63834
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/market-element.ts",
+   "sha256": "7a4cb7a885eb8df758208e06053d6b162986931f3aa8976f12414768cd2ffe16",
+   "bytes": 2453
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/market-mark.ts",
+   "sha256": "b9d8dd6b4c33734e5ffb372f064226e707ab1a745045dabc528ff3c712f7b32f",
+   "bytes": 1873
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/Market.module.css",
+   "sha256": "5ddf843fe9af91f4a086b7d5a973ec7bd1f12bf859435e770ebb0df31e40b3e3",
+   "bytes": 91399
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/MarketSection.tsx",
+   "sha256": "bbf06ced39d173179bdbbedf206247646a801513c5bb36834cb3b1ff96d25544",
+   "bytes": 374311
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/operations.ts",
+   "sha256": "f0168cdeec961663fe18c1e528affceb21e4f97b7d80b0198966bb34074f2e97",
+   "bytes": 8920
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/OperationsPanel.tsx",
+   "sha256": "a5d376cf3a5bb938b5c8f82a35fb8631b2b03440623225f1d1ca0e915bd6c772",
+   "bytes": 18575
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/optional-primitives.ts",
+   "sha256": "403a476a5ea8a94cdb7ac5dc18e9609f86ee3befde6a547d987549d61bb37a4d",
+   "bytes": 3891
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/preset-panel.tsx",
+   "sha256": "042bb393ca049f611b541a851d72d39dd9117a82e2759c7665065eb5c92897b5",
+   "bytes": 11313
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/primitives.d.ts",
+   "sha256": "5690aac47239c028348e18b3318d4c4adc8af1602b2fedf5c1bd0345949abc24",
+   "bytes": 7334
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/RecoveryPanel.tsx",
+   "sha256": "3f0b3768fcc958a54be3973d8468d1cf2cc8e281da31de2e73136fce49f3e33f",
+   "bytes": 10757
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/SearchInput.tsx",
+   "sha256": "68d5c35c7c0360714bdde006517b901520b5e9745460f6f63146ed73f93fdca5",
+   "bytes": 4446
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/section-gate.ts",
+   "sha256": "bcb5e3b637dc1842ec217ba247009eb7ca5d0b3e4f164abb99193fb80e80a868",
+   "bytes": 2684
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/self-check.ts",
+   "sha256": "96a042cf65fce98c33e6bff614b2b2c0aa643b1c21c6139c0f89dd31c0b63436",
+   "bytes": 7049
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/settings-nav-icon.ts",
+   "sha256": "779ce0663d854b0e87dea5ed0f7a8cb8ebf380a78e6c23f6981f790b503a8509",
+   "bytes": 6745
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/SettingsCard.tsx",
+   "sha256": "46daf824167186caf59e7f9ad36a9daee1d54278ed35450c0fc57b730e58e277",
+   "bytes": 31432
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/snapshot-panel.tsx",
+   "sha256": "4c8b6f78924881d9cda8081095270d9f2ec483ad3d5a2e22cfadd39046177868",
+   "bytes": 9722
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/cordis.patch.yml",
+   "sha256": "af1079526ff529424f5f4ae0bd98f1d4d3f417b501fd4ae8d51c92d4cb6452c7",
+   "bytes": 323
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/LICENSE",
+   "sha256": "7ae90fa1535e1811b794cd43249f0fd960d6d3facc139237d5b0ef9a8a9058f3",
+   "bytes": 1091
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/package.json",
+   "sha256": "be2749e7f6be7784c63716b5fd4491d7a587be0401d950273a479ee47d8c11b3",
+   "bytes": 881
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/README.md",
+   "sha256": "8c7182230527f68163cd656f48bab6b0fcfd5f0099890056430265833bf863cf",
+   "bytes": 5098
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/lib/client.js",
+   "sha256": "39f1b5ddb5bc92c93d66749d458f068a6d8996538df74fbe2148e1ad4df3f5b1",
+   "bytes": 26074
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/lib/es.exe",
+   "sha256": "5101b3a6d9542de378e077f4b8c66c4e608d3bff088092427749b65fbb18b342",
+   "bytes": 138832
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/lib/index.js",
+   "sha256": "7418042307952c60bd023b569121f2a905377b8e6f72f4045b5276fd783eb6c7",
+   "bytes": 10896
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/client.js",
+   "sha256": "b39c636d7846be9988cd62a737a6f6a637abf16bbd43e9795296d9eaa0e58705",
+   "bytes": 7401
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/cordis.patch.yml",
+   "sha256": "9b6ba87410f66483031fa19fe8808638c89b4ab456cbe5fbc1c96d888598a7fe",
+   "bytes": 269
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/index.js",
+   "sha256": "cf8b3d3a2be584bffabb85f2331800358029dcfcf396627e016e72930af311e1",
+   "bytes": 4142
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/LICENSE",
+   "sha256": "9b7682c1ab737bb70b3494bad5b7f54d33872c8f95a7d6aef0fdcfec7e0fd792",
+   "bytes": 1089
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/package.json",
+   "sha256": "a31f84fbbb09c20912e7de86f0286024a2ce6c9d6a078df19e70d91e03e1721f",
+   "bytes": 1663
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/README.md",
+   "sha256": "b35c5ec839642618b2884c96a2feec74bfd185f416c2b1e610fb4eef956a3202",
+   "bytes": 3732
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/README.zh.md",
+   "sha256": "f2e60c654ce0f39dc063c1a0b0b53a643031a7437843957cec7e50ed0403ae45",
+   "bytes": 3668
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/relaunch.js",
+   "sha256": "f288f4093b582569b1e8394e744753b8a9e2aac4a778df89d19fbb0605a4091c",
+   "bytes": 2453
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/typert.host.js",
+   "sha256": "22feece92ee3a83c5be7f04c8175e00e83241c44400049274bc6dfac9d0fc29b",
+   "bytes": 2528
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/OMB接入18190账本-验收.md",
+   "sha256": "52a8ed4dcf07d25d30739f1208914905361ab623f5ae290f1c94bfba3a9d2847",
+   "bytes": 4785
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/OMB接管-ACP打通.md",
+   "sha256": "1c80281c83eaddb7e222c9b32391daf08ffbb3a3590467f9f46140f8650a24c9",
+   "bytes": 4389
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/OMB接管-本轮交付.md",
+   "sha256": "73effbe6791de690fb3e1d1e8c6077a33e00c38a3337b1e29560df5a0e0645e0",
+   "bytes": 4620
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/P0-四项安全修复-验收.md",
+   "sha256": "a99e95ba5d27e31fe7b50160a62440705c312f0df1754c2fb2f1211d7c38488f",
+   "bytes": 5245
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/第三阶段-授权派工闭环-交付.md",
+   "sha256": "daea9defd6af55ddfa4a3b3bc1b38cdf755c232798cb60647abccb16494dd767",
+   "bytes": 5237
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/第二阶段-自动接力-交付.md",
+   "sha256": "96e6f7746208f208a1edc12c0293c2cf21ccbb5a13a34c545a0c0a865368ce5a",
+   "bytes": 5791
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-18999.png",
+   "sha256": "bd4b388a61f370a1c1ac01d52c131629d26b66058f116e6fc180e9793d0c6165",
+   "bytes": 40737
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-acp-task-sent.png",
+   "sha256": "bc73e2665a9fca4f5691be1f69e0215640d1accd00f915fb18cdf893b7984b27",
+   "bytes": 24492
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-acp-task2.png",
+   "sha256": "e0997fd15b8f227557335f1423cbeea472ae69fe03a88f4a157e4440d71a5b22",
+   "bytes": 25545
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-ledger-sent.png",
+   "sha256": "f9271c18052afd23d3a909a5d7cfcf0923f0f581fbe694c80765a8786578fddc",
+   "bytes": 27270
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-pair-done.png",
+   "sha256": "65fcd8ae25d4e5015c4c68403f77165718665440d41ec6bbcdd201471efbdd41",
+   "bytes": 24143
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-paired.png",
+   "sha256": "b5a2cf58c10250f43b6887672c196e271ce4ddcacddae2d79eb9f9e7cbaeeec2",
+   "bytes": 30776
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-task-sent.png",
+   "sha256": "5559f89c97210e2e360aa38208b2a6c11752a32ecd1e9757f6b3941ffc9cf2e3",
+   "bytes": 24098
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-01.mjs",
+   "sha256": "9137ccd9882f30ccfd42acb03fcfb6af7d0fadb9f51562d562ff22d6ef01c5ff",
+   "bytes": 1119
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-02.mjs",
+   "sha256": "ab3c9f33639d843b8b67ce4bb4a8249b638dd111afc01a18f646e4d291b4b563",
+   "bytes": 746
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-03.mjs",
+   "sha256": "1f8cd3e08fa93c301a22f57657c99f6b373666a760b83392bb9196549a4febdc",
+   "bytes": 798
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-04.mjs",
+   "sha256": "fc5b0829a8397c9660879381f07cdf292750653f055c842782ad5c32d0a2f079",
+   "bytes": 2354
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-05.mjs",
+   "sha256": "73ca79a4f46841fa87f46367654af879e1b9a59b029efcb9881f89cdcbcf3863",
+   "bytes": 3342
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-06.mjs",
+   "sha256": "13e70e6a61b9f5d76279a66f43eca5fe851d51785d5a26999cf9617136543b1e",
+   "bytes": 3001
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-07.mjs",
+   "sha256": "34f3c14add7b341ca66876e4d1647485c36db7d266033a6da27f5957dd184d0a",
+   "bytes": 2490
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-08.mjs",
+   "sha256": "f494cfe579278dd2109a6cd93cd346a699bdcfbc820067f848430fbcc326274e",
+   "bytes": 1995
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-09.mjs",
+   "sha256": "4fd8c496fd1ed5f2d1a051068c17586ccd345d7362a3ac42562f0dd47e2a3ea1",
+   "bytes": 1739
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G-阶段成果报告.md",
+   "sha256": "3340cbcbf0dd56c951684b7bed373cddb97d0d2cec80d455f83a1df279f64cdc",
+   "bytes": 8305
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-事故最终报告.md",
+   "sha256": "f839e1075077ed1c462b6ace8986cf307f86464dde0a929a46939da92d4d3069",
+   "bytes": 9530
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-插件技能包体被清空.md",
+   "sha256": "113154421d0edd8729ac2b9e3c80e1d1222e8129adf5d70c5a20950234baafa2",
+   "bytes": 4427
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/STATUS-基础设施阻断.md",
+   "sha256": "96dfbade24867d25f3267b86586a9171fcb4cf035e9ebb313ead95f5589f30cf",
+   "bytes": 5331
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/_g-verify.mjs",
+   "sha256": "8aac646313df52b138b74db8904902e8accf2348a341a3376dcc6a3432584b7f",
+   "bytes": 7807
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/_verify-result.json",
+   "sha256": "ba8fc41a699761ff4b15afb25f705716a13219c857c98c4bd83e272d4958d867",
+   "bytes": 7080
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/_verify-result.md",
+   "sha256": "23f5d92b1585b9c6d0d5760e3e2eb04b3bebab67e177236e1c4d9cf3b4d92208",
+   "bytes": 2372
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/A-cli-fix/work/acp-proof.txt",
+   "sha256": "15842e1e8f294bd41ac245b3c75df55432f9223ddadb5c9abcfe258955ac3873",
+   "bytes": 13
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/Desktop-CLI-能力矩阵.md",
+   "sha256": "4976fe7b49b94deab26dea7007882d6920b0288d1d596ca8c25118661af87e4e",
+   "bytes": 27669
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/实测证据.json",
+   "sha256": "c79d8ed03ab00f9dc282fa9054992364f11a913a3f69216ffd537c927dd82928",
+   "bytes": 46897
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/presets/bm-probe/agent.cordis.yml",
+   "sha256": "6c81e88f30ba065258a5376b4a7bee453cf5731021844a4e018588e4f223d7e0",
+   "bytes": 6172
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/presets/bm-probe/preset.yml",
+   "sha256": "00f72e8d543d3a6e6dac97e6e739e248c0add3987f114bdcc176b34d81dbb3df",
+   "bytes": 143
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/acp-dump-config.txt",
+   "sha256": "838a6d05b23e3c77e2ae9752851632a7aec5e8002a6affec98358a19d685652d",
+   "bytes": 14065
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/acp-dump-schema.txt",
+   "sha256": "2e88570386e34f46a81f2dd128dff5037ec1968a11de8e85c2b2aa6cafb9dab7",
+   "bytes": 687904
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/collect.mjs",
+   "sha256": "9f3a8935ee3dca3c911886a833143605a29d52791a91f88331dfc5a9565ec9ea",
+   "bytes": 7005
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run1-assistant.txt",
+   "sha256": "f9d15ceb3d7396de92ec9aec017a9f13ef7f59a0afd01f470352cde4d0e4e1b7",
+   "bytes": 7651
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run1-launch.txt",
+   "sha256": "0499b776245d44266eb495f1f4816dd233fccf51bbfb414120e8950b6892b8f6",
+   "bytes": 899
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run2-assistant.txt",
+   "sha256": "ed99b6253714a1c01335568c2483108d61f07790480e0128aa101fe3a65e1470",
+   "bytes": 1482
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run2-launch.txt",
+   "sha256": "02b03296e10f269579246377835bd7fa62efebe2b99935eb208465836bb4f156",
+   "bytes": 902
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run3-assistant.txt",
+   "sha256": "77ed9bb0144b97a7387eeeb2b417a10f1420debf1634f1d0319e5583d42cd1fa",
+   "bytes": 2838
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run3-launch.txt",
+   "sha256": "3deaa0153e23eeb05f4944d02c84e31f22a32a9386e766ad35354e52982495f1",
+   "bytes": 988
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run4-assistant.txt",
+   "sha256": "f37d17f0714144cc96542c655b4427c14827b56ebaa06cfb1ba61583fbf69341",
+   "bytes": 2846
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run4-launch.txt",
+   "sha256": "72daee58e682b3c49076688f67e29498f3725c5e4dc22064530f742af74a8c2b",
+   "bytes": 1004
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run5-assistant.txt",
+   "sha256": "abda928eff613d708265ce4d5fbfcdeb1b303486a5b6e86289a1b27a4c90289b",
+   "bytes": 616
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run5-launch.txt",
+   "sha256": "c577eeb50aee0bea5b56b759cf8bef62ef89bd43295dd5e55fb37a0bd3b57567",
+   "bytes": 2558
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run6-assistant.txt",
+   "sha256": "e8b2a79f0330d551fd321f8d284d435d99c54404b239ed7c94e5759e54bbc23e",
+   "bytes": 20
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run6-launch.txt",
+   "sha256": "09c9a853147d042c831020ad0f4517a989cf305ea65f29ff2cb722db37c8607d",
+   "bytes": 900
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run6-result.json",
+   "sha256": "95d29660c1583e4a83349c5cace6eb0f082d35a648f7cc777dad526382b3b8fa",
+   "bytes": 2223
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run7-assistant.txt",
+   "sha256": "ae2565a9753f857e98a99000340c39686f74bad94e43080b454a92fa10a9aa3f",
+   "bytes": 584
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run7-launch.txt",
+   "sha256": "67b1cc6dc72093ec7702b03eda71b2ff7b03db350e8a3ba704f58304977ac734",
+   "bytes": 903
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run8-launch.txt",
+   "sha256": "9bc258601ad9e026b62e366c2b87b765762fff48820a0b43748e5286dc879286",
+   "bytes": 901
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run9-launch.txt",
+   "sha256": "f6fff75ff4f1ec40b694d9775d0f5c62744440aeefd711538060ea21b67d1e5e",
+   "bytes": 903
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/bm-fs-probe.txt",
+   "sha256": "b7452a0c72242f7da33a55953c8fe1e7940d337d2b239fc952602c27bffd6eed",
+   "bytes": 54
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/desktop-side-probe.txt",
+   "sha256": "41108769e4ea062dacf0087b4a380d67d2ff44385aa0bf9060e77a03adb5f200",
+   "bytes": 41
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/ego-probe.mjs",
+   "sha256": "ae623ae1cd285f766f6de9aa70a068331c2b4fb0e4c7f91d1e63ef0b4f4a58ea",
+   "bytes": 479
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/endpoints-bm.json",
+   "sha256": "152c731319b2bd33ddab2fefcb1785aba2b59dd3819515f24fef4f40e110429f",
+   "bytes": 2024
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/C-e2e/c-e2e-result.json",
+   "sha256": "d8b394435e9c7ec29310a296865e6b211cd3b75c1f4da7632fce057f244e1b05",
+   "bytes": 11672
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/C-e2e/c-e2e.mjs",
+   "sha256": "78c903e26ee0791a50330279abcf744dcbbcb4c0eb5a4ee93331454bee287323",
+   "bytes": 8703
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/C-e2e/work/w1-c-proof.txt",
+   "sha256": "cd886fc0a0041f798df6eccc400f96f6fe232cc850c3294db997e4315ed2b1a0",
+   "bytes": 14
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G0-inventory/g0-live.json",
+   "sha256": "c5bfa1f41301507f6aa48cf13a87bcf1bd6526e1c13e23f5884759111e783cae",
+   "bytes": 480
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G1-dsh-goal/DSH-GOAL-SOURCE-AUDIT.md",
+   "sha256": "2f50620addad82cb4c6b10614978fe15301af240f07dc4e7e7fa061814771324",
+   "bytes": 13631
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G2-oss/AUTONOMOUS-ORCHESTRATION-OSS-RESEARCH.md",
+   "sha256": "393f7c381f695e99135fc80e93bdf47cd4c3e73b575d3664f232c80e7c766386",
+   "bytes": 30396
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/scene-snapshot.json",
+   "sha256": "b42404fcc60eede0b63faef588f6a4a2f187f7bb56050d3893a3f9b94fc801d1",
+   "bytes": 19213
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/t0-recovery-evidence.json",
+   "sha256": "e7a33090b2f23d92e817bfe3f58263c5b03c288b461cf28e6c554864e4a4edf6",
+   "bytes": 991
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/cordis.patch.yml",
+   "sha256": "ef9249d7cb59fb35682f2aefca41bb469b0ca6789a36a91b68e7fe5545b379e7",
+   "bytes": 303
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/index.js",
+   "sha256": "f4cb8602db38731d8fa64dc1502693112e051e9de6d158fd2b8b8024fec03d77",
+   "bytes": 65999
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/package.json",
+   "sha256": "e8fbcf2ac65ed6defd1e1d5682d54a495d3f1aea54fbb35093ff594086b6647f",
+   "bytes": 429
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/post-restart-check.json",
+   "sha256": "e4b37ff2e101b7496a111cb5499b6c6874d52a227e625021c72fb16748608e24",
+   "bytes": 505
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/post-restart-check.mjs",
+   "sha256": "97432f8ce015025afa68adebbedd14436d5a5aa61783ac8e8dae7664af5223f4",
+   "bytes": 4799
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/protocol.js",
+   "sha256": "a8fafb921646235d2210b84a8e4784ee2092d89b971d1060b38dcf3dd5632585",
+   "bytes": 27510
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/README.md",
+   "sha256": "91a3c26de762da7d33b0ec9fa302d59b2efe1c38afb5a719df8be7a87e752658",
+   "bytes": 2972
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/verify.mjs",
+   "sha256": "0fc2916525b50bb82e868edfd75021af7e72b519418f875d757ab15163fef8c9",
+   "bytes": 21321
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_compat_test.mjs",
+   "sha256": "8f3e6747411ffd1f2a59e0b0c3e1f31e350a61bf520fb3d20e1111e79c818f38",
+   "bytes": 6155
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e.mjs",
+   "sha256": "343a0a4d7c49c079d333ced86ad008c5e7296cf0baa285d7ba16dc3fdbe47f9c",
+   "bytes": 12939
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/index.js",
+   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f",
+   "bytes": 63338
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/protocol.js",
+   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3",
+   "bytes": 21519
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/verify.mjs",
+   "sha256": "0fc2916525b50bb82e868edfd75021af7e72b519418f875d757ab15163fef8c9",
+   "bytes": 21321
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.fixed",
+   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f",
+   "bytes": 63338
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.orig",
+   "sha256": "ec905a100e4feac3d5c66049c7cfe9f5531dee6a3c53ff82b36611f524f35681",
+   "bytes": 63326
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/protocol.js",
+   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3",
+   "bytes": 21519
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-tooloutput-20261013-212056/index.js",
+   "sha256": "86362270d91712b0f5a783b0cbea6290d658be716b27537b494ce1ccd3ce332c",
+   "bytes": 65102
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/config.json",
+   "sha256": "5793e02abdd006c2359ab1b93bc4533e132b366b7532ff316b0588a0caca1045",
+   "bytes": 269
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/history.jsonl",
+   "sha256": "921876918db520569715bf00f17c87b3d3745f7aa37ace0265ac1fa885199ccc",
+   "bytes": 55287
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/project-memory.json",
+   "sha256": "c6d2055a63ff26ab536dee32d9ef2f32706c48702128e1b9b5fba60cf23c2184",
+   "bytes": 12790
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/prompts.json",
+   "sha256": "bf88d3ea73fc7ca773d359ffe3372306923730ff7b6d5d70fe1bb96e2e493185",
+   "bytes": 3209
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/cordis.patch.yml",
+   "sha256": "29f12bde3e508e1edf2038cc165cdfa20dbb3d2e4918938fa1837fc6094833c1",
+   "bytes": 704
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/package.json",
+   "sha256": "fa8678f9c0174f677f3e4a5939c33a4e56d36b5e127298df63c3c7524786a97d",
+   "bytes": 755
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/context-indexer.ts",
+   "sha256": "090bade2f5171f7397c804fea512a08c4c8b0f342ab80dea9fa5078b4772ea5b",
+   "bytes": 20440
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/context-layer.ts",
+   "sha256": "ce9954bd73dda15ea9b5a15579a7005c9de330ed321cad600186d721734e4b74",
+   "bytes": 24736
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/index.ts",
+   "sha256": "4f9f47f5bad31f62621a377646f12c2d18b081d03d8b3ce723c8e054eced8cb5",
+   "bytes": 12155
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/prefix-budget-guard.ts",
+   "sha256": "5a760d83be3b3d48182c7236c734eb683d562c8d58cb0c90045f5bd6500a4d31",
+   "bytes": 12538
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/prefix-lock.ts",
+   "sha256": "278946404ea31e1375a8586ebbef1f683122da1c52336dba8068a3c805f28830",
+   "bytes": 10989
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/storage.ts",
+   "sha256": "6503b25c88ca0e5844ed62d97ed4bd3f1d58e709145c7e557c5183530d13edac",
+   "bytes": 5852
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/test/context-stabilizer.test.ts",
+   "sha256": "5a3031eb2859f9202456cf3db91ebf1f78db9ab389a109a989c7812e5544d910",
+   "bytes": 35837
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/cordis.patch.yml",
+   "sha256": "5ba983c89823e19108ded4c5321110b40d8b43797c2dcdeb347f1ed85108a5b6",
+   "bytes": 211
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/index.js",
+   "sha256": "bf3142655977fa85e2058d8019158071e18e5796f99cafd7158272a33b7034de",
+   "bytes": 11303
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/package.json",
+   "sha256": "dea55e0b66bf7e5b18f4330ac8d545d853b235a6fe41238a4f3d25f70fe7692d",
+   "bytes": 368
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/verify.mjs",
+   "sha256": "1389340ff364e22ddc2750cfd2dc5f1a5edaca048881aad9c196c2b28df99fa6",
+   "bytes": 4276
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/index.mjs",
+   "sha256": "58d944818f9b552a2ff5cdd49796a95862af3441133fa3cc3d40b902ffb8cee0",
+   "bytes": 778
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/package.json",
+   "sha256": "2da96c883e96d0f010291215e1bd83b6fa4a276c9f3c70d591923662f55774ee",
+   "bytes": 841
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/selfcheck.mjs",
+   "sha256": "4d9e1cd547b1046e897f6eb03987985161790bc26bcefa805456e6cec8683e01",
+   "bytes": 3095
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/lib/measure.mjs",
+   "sha256": "73473706ec42b3cbde3e8933a34097681b389f65fbe3cdccfb1b3069758ef818",
+   "bytes": 4326
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-34-40-530Z.json",
+   "sha256": "f2592feea282370143fa52e476d49e56d4e2c20c3cf5bef34a43699c319f1636",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-34-40-666Z.json",
+   "sha256": "06a65665bfff791c431e2c47a073e2b1b2ff2105c4727b1f18855eb8ff8aac01",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-34-40-796Z.json",
+   "sha256": "223f36c003e650465506cf2b6d19a84eb40bd4ee75b5e1314142fd696c72dc69",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-46-59-276Z.json",
+   "sha256": "085b4d3971852a577e1b66570dfb481af2eecd671712ff152d482ba71327275c",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-46-59-401Z.json",
+   "sha256": "ca08bf6d4b99da3e41b1ad63894810413e860ccaf5fdac37ca4ed6bcb415210f",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-46-59-527Z.json",
+   "sha256": "044ed8a6578a6f3df2402d44d218e569affc19a88c3b15b0ec75bf34d9c3da78",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-13T05-06-21-768Z.json",
+   "sha256": "e38fbea7980be9bb50a550368d3bce386cb0a4687b845df0a9713d5e34674245",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-13T05-06-22-344Z.json",
+   "sha256": "b0adafc412417e00056e7f0f56e028c6ce3e1fe526f651fb701af005f3fb9058",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-13T05-06-22-931Z.json",
+   "sha256": "ee049cd09cb090f3d2ae07abd7197e778e80a6e0167cee80405fe46fb0a075e7",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-26T15-21-54-687Z.json",
+   "sha256": "7b9877e3d314d4e12502197075d754e838bbc775f53256ceec696fac0c3b119e",
+   "bytes": 2465
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/cordis.patch.yml",
+   "sha256": "97494f2d0a942afd1acde3adcffaff1a537df6abe1c61b8cdbbf64b9b5ea01b3",
+   "bytes": 1286
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/package.json",
+   "sha256": "3178c766b6237f04da3fa9f933c4884fc2281da4d61c8c102bdb8377ead6c653",
+   "bytes": 301
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/报表.bat",
+   "sha256": "f0e263050c5f5b7b39bce60046404bc4dc38dd9a1b5ba5db9c40fc2835631472",
+   "bytes": 1017
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/lib/index.js",
+   "sha256": "261c7e2a7dcf73371e929fe9ee1b96a69bd840a4c665c4540964dd871f9e4cb5",
+   "bytes": 9920
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/reports/custom.md",
+   "sha256": "883deb1ed004a7e798cc32f8da8e8aff8bc637394130f73915a71659b4cfb2f0",
+   "bytes": 2678
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/reports/model-meter-report.md",
+   "sha256": "4815da30f64ab13ffba0141745c9730013b4775816f8c10cc9b3e15ea1f4879a",
+   "bytes": 2664
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/scripts/stats.mjs",
+   "sha256": "1c01fc1641a98e113d4267df337ef5607e68d021ea1550645e53e8844d954f46",
+   "bytes": 10060
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/scripts/test-meter.mjs",
+   "sha256": "5f884d2673f44f1725cecb4f8e800b1032e5ba20bed586c1175ac40f1f4a6066",
+   "bytes": 6286
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/.gitignore",
+   "sha256": "63edb613f4ad0e8fb35ecf08a37c63012efbaafa08012d85b1aa608964606016",
+   "bytes": 30
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/CHANGELOG.md",
+   "sha256": "87caa40c663370c1da62a8b31ebee55b47d552572078f32e564a478bd63f0c12",
+   "bytes": 543
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/cordis.patch.yml",
+   "sha256": "39776029dfed01bd465d06442953ebd937fb7431f941a101d6fee451b669de27",
+   "bytes": 235
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/LICENSE",
+   "sha256": "9722af6c1352a98e21855db77f3e2338fe44f3dad7e8f20772c34b784bcbd510",
+   "bytes": 1063
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/package.json",
+   "sha256": "738444d09407edb1f8daa03a45e68870b3ae81140de1eaab8c65e67bb95206fc",
+   "bytes": 1346
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/README.md",
+   "sha256": "09fdc7067c2bac748afbd9f949473b80a2bd8aaed11fc69ac8eb90d3cf8c8375",
+   "bytes": 5039
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/README.zh-CN.md",
+   "sha256": "82fec1fd13c7a1c718dac99227f1f9e051dd5af2f9361763d0886b3bf9328cec",
+   "bytes": 4909
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/lib/index.js",
+   "sha256": "3512f4e7b0187a67b75894f93b1022855d1aede0ed0e7cddd52194625d968b5e",
+   "bytes": 10424
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/lib/types/index.d.ts",
+   "sha256": "5f3d504521a0ce6bc61825bfd1113a86755fdd742f1b506ab66156b2bf943749",
+   "bytes": 1633
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/tests/smoke.mjs",
+   "sha256": "3525d8ea1ef42dd8cef006f3db03b883a5a7f4e9fe8fa0511224384c38a7db79",
+   "bytes": 6882
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-qwen-bridge/test-record.mjs",
+   "sha256": "4e5b6e4bf83602fd9a299fefdab19287f57d2c026b52a9cf8378e53a658870b5",
+   "bytes": 2368
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-recall/lib/log.js",
+   "sha256": "f38d7f2607d889791f989dbedce7ff2c8a701a0d0c29a2c5faf86eb049c9e981",
+   "bytes": 3845
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-session-shift/lib/index.js",
+   "sha256": "fb362ff76d83d6fd8a5c86bf00546434b237a75d689d728d18d93f9c0c3cc196",
+   "bytes": 91068
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/SKILL.md",
+   "sha256": "9113991d29eedf320d52d7db32cc2c7a4cb65ccf633e52ebd926b12def99aaea",
+   "bytes": 8745
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/scripts/ask.cmd",
+   "sha256": "17e057f5acbabff2e96f31435f760ed19ff903acd5c20b53a38dfda89e179702",
+   "bytes": 886
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/scripts/ask.mjs",
+   "sha256": "4612ee8abac09859c9ef0efc375609612d92e7f225c22acd412f77b1f7b56154",
+   "bytes": 11255
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/scripts/ask.vbs",
+   "sha256": "31c17580cb23bf89251633c9fdebd79174fe79111ea906824803604f746ac56d",
+   "bytes": 918
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--writerx-book-flow/scene_link.py",
+   "sha256": "6a9b5f182d43c6a6e95a2858d036492438acfde8153ad0e43e94485579ec47d3",
+   "bytes": 20431
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--writerx-book-flow/verify_all.py",
+   "sha256": "6d172478527def665c06b7459c497981ceafb35f82868c3bc5437f8cc3478d7a",
+   "bytes": 4813
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--writerx-flesh-engine/backend/sched.py",
+   "sha256": "0513a236cb9e79e083de846cf2ad47b37186287bc32465d44677fd7cb67c3bf1",
+   "bytes": 5477
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/T16-calibration/calibrate.mjs",
+   "sha256": "cfa2d16dde2c56d71064676f9e50073b4679d3c9cd798432238dae86cb34d918",
+   "bytes": 12267
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/T16-calibration/goal-baseline.json",
+   "sha256": "37df2df0dc7b90907f313dc6ada342177c7077b9d689dfca82d8ddc1ead99fd8",
+   "bytes": 4734
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/relay/omb-relay.mjs",
+   "sha256": "a15897c1a0bfaf22d219f94c74020b688c1543902e25c43b6076d481b53c69d6",
+   "bytes": 15265
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/relay/relay-start.ps1",
+   "sha256": "acccc0af06d61084e86805c51f66459c29f0dc7d96494aef70c39a314f300b62",
+   "bytes": 1671
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/relay/relay-stop.ps1",
+   "sha256": "cb25f747a761b9b07a8e07537f60ddebe9b21f54f72823368b15ebaefbea005b",
+   "bytes": 1027
   }
  ]
 }

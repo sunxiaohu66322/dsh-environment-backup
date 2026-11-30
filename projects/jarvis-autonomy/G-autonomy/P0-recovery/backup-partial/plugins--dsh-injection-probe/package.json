@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-injection-probe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Injection probe — phase 1 minimal: source bytes/hash measurement + delivered capture capability assessment + selfcheck. Output confined to plugins/dsh-injection-probe/out/.",
+  "main": "index.mjs",
+  "scripts": {
+    "snapshot": "node index.mjs",
+    "selfcheck": "node selfcheck.mjs"
+  },
+  "dsh": {
+    "phase": "phase-1-minimal",
+    "frozenScope": [
+      "$DSH_HOME/AGENTS.md",
+      "$DSH_HOME/MASTER.md",
+      "plugins/dsh-master-rules/lib/index.js",
+      "rules directory structure"
+    ],
+    "exemptScope": [
+      "plugins/dsh-injection-probe/**"
+    ],
+    "valueDiscipline": "C2 — probe measures the real source itself (bytes/hash) and never trusts system-reminder or any external size figure."
+  }
+}

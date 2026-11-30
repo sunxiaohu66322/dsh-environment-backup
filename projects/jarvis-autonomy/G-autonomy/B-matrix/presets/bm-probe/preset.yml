@@ -1,0 +1,4 @@
+name: BM 自定义校验预设
+description: B 组用来验证 CLI 能否加载自定义 preset（隔离目录，不进生产）。
+order: 99
+

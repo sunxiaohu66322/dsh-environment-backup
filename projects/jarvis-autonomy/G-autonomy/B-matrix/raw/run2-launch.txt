@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "accepted": true,
+  "runId": "run-mx2tz8vl-720da2230a25",
+  "correlationId": "cor-mx2tz8vm-b29c5c3cb4e4",
+  "taskId": "BM-FS-SHELL",
+  "pid": 56744,
+  "cwd": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\B-matrix\\work",
+  "preset": null,
+  "model": "deepseek-v4.1-flash",
+  "provider": "opencode-go",
+  "patchFiles": [
+    "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/patches/generated/model.patch.yml"
+  ],
+  "statusFile": "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/runs/run-mx2tz8vl-720da2230a25/status.json",
+  "eventsFile": "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/runs/run-mx2tz8vl-720da2230a25/events.ndjson",
+  "resultFile": "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/runs/run-mx2tz8vl-720da2230a25/result.json",
+  "hint": "dsh-task status --run-id run-mx2tz8vl-720da2230a25  /  result --run-id run-mx2tz8vl-720da2230a25"
+}

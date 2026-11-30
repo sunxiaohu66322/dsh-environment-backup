@@ -1,0 +1,5 @@
+# Mount the local Windows desktop-automation bundle. One Host row registers the
+# six `desktop_*` tools; the plugin injects only the `tools` service.
+- insert:
+    - id: desktop
+      name: '@local/dsh-desktop'

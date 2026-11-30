@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "accepted": true,
+  "runId": "run-mx2u6ajh-56e219c7baf6",
+  "correlationId": "cor-mx2u6aji-fedcdd4f1888",
+  "taskId": "BM-PRESET-BROWSER",
+  "pid": 16944,
+  "cwd": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\B-matrix\\work",
+  "preset": "bm-probe",
+  "model": "deepseek-v4.1-flash",
+  "provider": "opencode-go",
+  "patchFiles": [
+    "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/patches/generated/model.patch.yml",
+    "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/patches/generated/preset.patch.yml"
+  ],
+  "statusFile": "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/runs/run-mx2u6ajh-56e219c7baf6/status.json",
+  "eventsFile": "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/runs/run-mx2u6ajh-56e219c7baf6/events.ndjson",
+  "resultFile": "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/runs/run-mx2u6ajh-56e219c7baf6/result.json",
+  "hint": "dsh-task status --run-id run-mx2u6ajh-56e219c7baf6  /  result --run-id run-mx2u6ajh-56e219c7baf6"
+}

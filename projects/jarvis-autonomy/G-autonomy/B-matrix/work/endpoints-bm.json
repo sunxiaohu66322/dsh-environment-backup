@@ -1,0 +1,49 @@
+{
+  "_说明": "此文件是唯一的 API 接口真源。换接口只改本文件，不重启任何服务（代理每次请求重读）。active 指向当前启用的 provider 键名。",
+  "_字段": {
+    "active": "当前启用的 provider 键",
+    "baseURL": "OpenAI 兼容端点根，代理会自动拼 /chat/completions 与 /models",
+    "model": "模型 id",
+    "apiKey": "密钥（只在本文件，不进日志）",
+    "extraHeaders": "该端点要求的额外请求头，键值原样发送",
+    "timeoutSec": "单次请求上限",
+    "notes": "备注，给人看"
+  },
+  "active": "bm-mirror",
+  "providers": {
+    "opencode-go": {
+      "baseURL": "https://opencode.ai/zen/go/v1",
+      "model": "deepseek-v4.1-flash",
+      "apiKey": "oc_sk_0a6d694961c5_gIc9JI09Dnbvynn5mN_yettmZ-_G65mm",
+      "extraHeaders": {
+        "x-opencode-session": "dsh-w1-stable-session"
+      },
+      "timeoutSec": 300,
+      "notes": "2026-11-29 实测可用：200 / 2.8s / 上下文 1M / 输出 384K。必须带 x-opencode-session，否则 400 MissingSessionID。"
+    },
+    "deepseek-official": {
+      "baseURL": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKey": "REPLACE_ME",
+      "extraHeaders": {},
+      "timeoutSec": 300,
+      "notes": "官方通道。当前 key 尾号 E2qs 已失效（401），需要时在此换新 key 并改 active。"
+    },
+    "local-relay-18799": {
+      "baseURL": "http://127.0.0.1:18799/v1",
+      "model": "raccoon/sn-deepseek-v4-1-flash-1017",
+      "apiKey": "local",
+      "extraHeaders": {},
+      "timeoutSec": 600,
+      "notes": "本机 18799 中转。免外网、走本机额度。"
+    },
+    "bm-mirror": {
+      "baseURL": "http://127.0.0.1:18099/v1",
+      "model": "deepseek-v4.1-flash",
+      "apiKey": "bm-local-proxy",
+      "extraHeaders": {},
+      "timeoutSec": 300,
+      "notes": "B 组外部配置切换测试：指向本机 18099 代理，仅换 active 键名与 baseURL"
+    }
+  }
+}

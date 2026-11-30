@@ -1,0 +1,14 @@
+# dsh-context-stabilizer bundle patch.
+#
+# Mounts exactly one host plugin row. That row registers ONE system-prompt
+# section (name `ctx:stabilizer-resident`) plus one read tool; it does not
+# replace, shadow or re-declare the host prompt registry.
+#
+# The section name carries the `ctx:` prefix so it cannot collide with
+# `deployment:persona-prefix`, `pojia:operation-mode`, `master:level0-rules` or
+# `context:file-reference`, and the row is inserted at an explicit numeric order
+# (100) rather than through `getSectionOrder()` — SECTION_ORDERS is a closed
+# enumeration with no slot for a third-party layer.
+- insert:
+    - id: plugin-context-stabilizer
+      name: '@local/dsh-context-stabilizer'

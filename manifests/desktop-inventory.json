@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-30T14:47:54",
+ "generated_at": "2026-11-30T16:40:44",
  "home": "I:\\DSHHome-rc3",
  "workspace": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
  "writerx": "F:\\Users\\Administrator\\AppData\\Roaming\\WriterX Hermes\\dsh-home",
- "file_count": 1233,
- "total_bytes": 30717178,
+ "file_count": 1573,
+ "total_bytes": 37336502,
  "by_origin": {
   "dsh-home": 9,
   "dsh-home/rules": 10,
@@ -19,7 +19,9 @@
   "F:\\Users\\Administrator\\AppData\\Roaming\\WriterX Hermes\\dsh-home\\skills": 317,
   "dsh-home/skills": 4,
   "dsh-home/.agent-presets": 15,
-  "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace": 74
+  "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace": 74,
+  "npm-registry": 193,
+  "workspace/真贾维斯": 147
  },
  "skipped_reparse_points": [
   {
@@ -9893,6 +9895,2755 @@
    "kind": "custom",
    "bytes": 5031,
    "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/cordis.patch.yml",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 125,
+   "sha256": "8e2367e0370ca5c122f8b5c865159fedf0422f834cf10a6fa3d3be165a60640b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/LICENSE",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1091,
+   "sha256": "5c4b7168fe83192a2c6a1cbd674fbc6e8489eeb22222b96ace1f5cc5b1f654fa"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/package.json",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3786,
+   "sha256": "3a156a8bc16ad8234e6d26f053db8cbf58796f4f543d36fc6730362a984df0f0"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/README.md",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 19168,
+   "sha256": "9bd52037ac51eb20736195e62f925c1bebc467f7a73da2cfd3eba703d0f4d942"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/README.zh.md",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 17465,
+   "sha256": "6e139286d954df9637f835fd287f0f61c403c293bcb832fba85550496cece66f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/UPDATE-API-V1.md",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7232,
+   "sha256": "b01f1f61cd3b0a6ff35cca56de1a1f38b11f4b3423d3b558fc1dd8ef872f9ab3"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/client/client.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 739655,
+   "sha256": "57e14191461464754cb7b3546ca2f4a8e7258c6dbc411a815f4776308e1409f0"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/accelerate.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 9787,
+   "sha256": "b5fbef1af17c65ac909efd08330d742d8f89f6f6ae5c5d35169acdc32812f4b5"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/agents.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1310,
+   "sha256": "c2a510f3b128459f555480c92c6643824d8e688f8aa40cf8dd7169913d62d51b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/backup.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 27334,
+   "sha256": "4aa9a41ff2bb1d1bed92be7f7a89761aca31fcbb1d9b6b7b754186aff093951f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/catalog-local-match.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7623,
+   "sha256": "17372346e66d0755c7d756c44d7b0800ba65209688878f5af9de9226496e3845"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/catalog-npm.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5453,
+   "sha256": "8cdfe7a6d76ade6ab12a0a46ff8fcc8c0e4b859b3c7c3f7fd0eccf70becafdad"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/changelog.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 14447,
+   "sha256": "e49d46b0ab7ef61a467a783d889bb9945b972c8fba75bc07641be0b60bea5343"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/channels.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2794,
+   "sha256": "62135d949e44feba225fc21ccf71c8e61883f20992b85c8ad074df26ebc0e65e"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/check.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 63759,
+   "sha256": "d3ed1008d3164537ec2df6c5cf3eaa28e89d15b28d57c5cc32c848f6aa673c48"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/compatibility.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 10329,
+   "sha256": "70e5dea24734d6dd61f52337db9cc56b338f8bbe9810389acf6b354110812cdf"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/diagnostics.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2103,
+   "sha256": "de7cb9deb0e91c45dc21a5d398c83b5fbc80ddcaa05f1b3f67d7bc04daa70bf5"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/discovery-compatibility.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 16622,
+   "sha256": "b3596f813e84a984a3093846b38fa881f4b111751d118a733e0f2e4dc582316c"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/dsh-cli.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 66422,
+   "sha256": "86b1067c521b4469ab595d0bfc610c7f929c50726aa3611f64bd257079f50a2f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/dsh-install.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 9062,
+   "sha256": "d4270001784d790a3dbe82071b7dcaf49e21fdf22fe94c9ba1652437fa47c9c0"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/entry-identity.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3697,
+   "sha256": "b80950f1f44d2c19de05aca827aeb3a9993933655142c9bc3b40eb70cbd314ad"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/gist.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 15410,
+   "sha256": "fb70ed0f6de0a87576cb9bde9284c94752f12e0e519f038ca5c0972da93683bf"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/groups.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4206,
+   "sha256": "2deb6d3d87f1dc96d01354750bc1fa32d929f44e2c8fcaa315dc8ecfe2f49ada"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/home-paths.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1017,
+   "sha256": "1527f4b6097dbb0c705687b8fec3a0c699f829b35d547bed968aa084fbe71cc4"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/hot.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 32674,
+   "sha256": "6fdaab8f7218739b84d6b0e48ec13bf0c4b66e42bd7156d33775504dd533ae22"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/http.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8559,
+   "sha256": "a10a721160a96d64be4d6fdf2fd8a6c14222139a90d82942e0bc3e749a998d8b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/index.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 15403,
+   "sha256": "ea9c221ee0e95b9a0d04310449db5afdb1859008174a602cb5ea7af64b8e7fc4"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/install.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 37795,
+   "sha256": "276395b51dfb986de6646b377e8e8fe13547b39de08584ec28f9b8d0ee021741"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/lifecycle.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1174,
+   "sha256": "a267a1d2112be7bb62e6d0c4a9da4c231b01d3fcd170a0b2e1508425e573ea7e"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/log.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8819,
+   "sha256": "a26da3dee5fc69d1d8a6e82f1b7dd46de504cf0c9199ea9e43b43cef13f7e5bf"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/ndjson.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6066,
+   "sha256": "3f32ea01419ec50bfa5724ec7ce0b599eb76053d240fe709348859a07f73bdfb"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/net.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5465,
+   "sha256": "a46f32eef11e05f17825a7702071b47baa8c078f52dc19bbb34298502dfa0e94"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/official-desktop.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8310,
+   "sha256": "546e1dab98aa2d650b0343573426c93216c1df3ba9dadff0c4ce5677d2288194"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/order.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 12035,
+   "sha256": "074a5f8df3699527996dd604a5d2defada775b8c5282b14a210be7dfd959a1df"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/patch.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 24980,
+   "sha256": "da2b29cf879241a438464bef8362d6d7adf68f844e0a5b0ed2cb758f83e473ac"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/pnpm-compat.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 50638,
+   "sha256": "2240b18853c2e9fad8e2141eb8f6405f41446b52548bacfb759f16d5077ab1b9"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/presets.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 14136,
+   "sha256": "243af666ba44ff2b74675b45bd233e2c6207bd7f28a56a0768c4ce70c3927618"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/profile.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 61373,
+   "sha256": "900307de76490d289e62173059294ddc77a48ad9f78ad7a949018df1efb69d7c"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/recovery.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 48002,
+   "sha256": "710ac9988aafef7dbce38497589f2386b1122bf9a201e14977ea58b912721221"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/region-probe.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4248,
+   "sha256": "8517df03c5c38c49ebe8bd6e8aebef2148a8b4fe81c0c26bb0a4e18e5ade3ba9"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/regions.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 11023,
+   "sha256": "66bc3ff31bb29094547b9082fc98b7bf8b9ce88555269a73ab70f7d1e2c29e12"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/registry.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 17936,
+   "sha256": "1fd9c8dc30eae56669f3f3aab8ffcd8b740682cdd49ef3788f23b7e7d65fbe19"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/restart.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 27803,
+   "sha256": "d64a363501dfe99c4232aaefb91be9144187662c7e974060e70483d9ab3bd615"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/routes.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 379769,
+   "sha256": "c678dd9f8e856afe7c64e4cfc91299f10094c3023448de0578d675911af81cea"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/settings.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8402,
+   "sha256": "60929d9a45189dbd9d81c9c6668e07277f9a9c7662b11d9a514be54374e82ee4"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/snapshot.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 21774,
+   "sha256": "dda4a20557374e527fd88c95aa19e13b878857000690592ebc849ccc7fe8c2b1"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/source-migration.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2329,
+   "sha256": "68e9fa84d9be377265c453ed8eb7a5ad5a03aad905ea223ececcf6c5f0b13bbd"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/sources.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 41908,
+   "sha256": "ffcb4bacb5d48bb5cadc214f35e473a048997bb98f0a91f87f350f97ee5ea362"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/store.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3485,
+   "sha256": "bafedefbd55ebeeba93ebe309c2347bfa8edb8ffa54806de08033a27edbb29b2"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/themes.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 11916,
+   "sha256": "e930692c446632e8572bbe3b03f6782bcd45f1ffb9e36c0fb2e0bd4b2cfad916"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/trial.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6290,
+   "sha256": "fe484f7feba3fda18ccfcf11deac2cb501329514f33e87534f287447585ef24a"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/update-api-v1.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8266,
+   "sha256": "fdd9d8b7568c44997f427660c5244c27bbae7f0511e0912c94b242e1076e3ae1"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/updates.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 20974,
+   "sha256": "3338b6d42f008de840fbec72d435007d82f1592b97ed3545a69e336a695e245b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/verify.js",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 28605,
+   "sha256": "021a435670658e24d9d486a670192e09af58ed9e8b78e20c8b4e77b405dcfc11"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/accelerate.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4822,
+   "sha256": "d750d4feb78cf4abb66e1f58870f4fb1da9e713873d0a25ec3ca79695a1c37ad"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/agents.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 959,
+   "sha256": "0b628d296b36ea66ee4a2d6221f57f9071ca3736eaf552fe20668dbe4abe387c"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/backup.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6305,
+   "sha256": "49a6a4fcdb9eb631f9ef1a9a488e32c023bf098ef5519d5380a06d2436b3b695"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/catalog-local-match.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1704,
+   "sha256": "00e232a4e94d4ceded4b89906cc1ce3568f4ea9ff94c7b7cacec00bba5007a9d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/catalog-npm.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2257,
+   "sha256": "21e15c305c68d20a18af8a0a7bd2560af7ed494d3cb8e5ba17ae567655894e6c"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/changelog.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4190,
+   "sha256": "cd6e1e1a240a5553f64b95211f999ac6f70ffba87bc7f817c1fc90b292c0f969"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/channels.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2733,
+   "sha256": "9dcf44b6169f2219275e6c9ae203a455423cd9dd5b9ef4329591715cfc7a48bf"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/check.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 14402,
+   "sha256": "0e9e7ac3bbd5c2e21230b89d51a824fa2ba28c45609a52dfea443b12cce35419"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/compatibility.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4805,
+   "sha256": "1c7a14d85742c3e4f734f0343869b366f5dd75484b3126647092c055c5d02573"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/diagnostics.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1228,
+   "sha256": "3626804bc9a59063fd42964f35f87cc993cfffe6d37512cc85a508d3c7af93ce"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/discovery-compatibility.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6121,
+   "sha256": "1812cede6b0da8067aafdbe3e28761b3c900450745b975f51f257fc7e76aa21a"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/dsh-cli.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 20344,
+   "sha256": "6d500605e6395422f04a60774617ff7f7a63d6086f8b9699b298a54dd5d7925b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/dsh-install.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4254,
+   "sha256": "d723640238828a972766445f8f12ee3f077413ed94823a33f0fecd165202aa47"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/entry-identity.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3142,
+   "sha256": "0e0c2bcf13b387d58080df06808375d6ea7fe26e3d31cc8a8be9957ea6782b0d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/gist.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2891,
+   "sha256": "119b2ec97c73336fa7cfe69024b25e8d2267e8492e2ea01aee786a6f7e61d1cd"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/groups.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1889,
+   "sha256": "994e7411739490d341ec12fbc3850c2403dc87b21ce6e67033aaa425fc4d0d93"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/home-paths.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 599,
+   "sha256": "71f5798fb9374e65c6b1663678cc8991e7f05f22036bdb8ccd05341f09404082"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/hot.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 17450,
+   "sha256": "ce31ed4700d40a75d98e53aa5821b725cfb335db633f6d99a1dcefd0cd0216a9"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/http.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3892,
+   "sha256": "90f2ffd432b0650ef1e95765651a9a7ec871bbe81b17b5c67c5f1e597ad54835"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/index.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1327,
+   "sha256": "e20bc217ebf40755bad0e5303e3f3bcd4d0dccb1bc564b35a367aac42e2a9a7b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/install.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 16264,
+   "sha256": "d9b21619fb749678bf0d8cafce00a1815a63705f22d211b2fcb3a0ab5e2b0518"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/lifecycle.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 341,
+   "sha256": "74f8b2997fdcacaed4bbb106a06a3841135d6fb61e5d95d6270f44db5d05d1f1"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/log.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2150,
+   "sha256": "42f399918849cc9fbe747a28266dee8572ce87d980952c9921cc21307b0e60b1"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/ndjson.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2377,
+   "sha256": "d7efd7b06e60245deafc88d8f544422157a937cd997f812fccedc87da8578af8"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/net.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3589,
+   "sha256": "9fffb0c3b696616bc4eb2ae3ce8e25ee9f9d238de701ba1b7a4ce61e2c7c40db"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/official-desktop.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1537,
+   "sha256": "5e3129c21da51208f3430ec40fd229f8651cb77f879a6553784b8fe5c336baca"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/order.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4365,
+   "sha256": "172cbfeb9871aab200619e9a0d16f4ada5b4acda6e1bbbdc6005f8c34d69282e"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/patch.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7712,
+   "sha256": "e9f9ad0da6aa10fb6a7ec5b68f2642f88a8a7ea330d615b5a4496fcb08c6a335"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/pnpm-compat.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5372,
+   "sha256": "625b9a893996ac9a6cd9ab66622a8f1c03b33944fd90eac26d4b5963b00702da"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/presets.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4175,
+   "sha256": "4b5e38aedf83e2137c9853e01194251bf2025b71831f16fb5108c2af6553b22d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/profile.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 21617,
+   "sha256": "44ea2bae90565c6d4d7b85bbb5b6a24241948deb1f913301d91bf64943281560"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/recovery.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 16342,
+   "sha256": "4ef4d2df263a60151e074e9febfe08a332c246aca7416a66a6a105e537c28480"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/region-probe.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2536,
+   "sha256": "508c9259576af1c71fa90dac7c6a6e5cc1257c2e0493987aefd178a77fe3c98e"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/regions.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5683,
+   "sha256": "3ca7fd32088f3adb81cfec9ea4f25bfec9403efbc4898a44746356c6f69b294d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/registry.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5276,
+   "sha256": "2aefcdcf532cc64ebe943a3817903daea0945c682a0230f2af269fc2e3bd171f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/restart.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 12248,
+   "sha256": "2d19d3b4f3f76023faa6844f4e4e524f02b3bb73326cf2b3928b3e38d307bc17"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/routes.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4623,
+   "sha256": "2b1daef76ad72f4f7cf93dbae41d42f089c071c7e2888717578469159a4e90ed"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/settings.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6143,
+   "sha256": "7e541eceba7b69956f7567a9c0705c0f135faf0a22cf9103f174ecf307125b6e"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/snapshot.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4518,
+   "sha256": "9d6d07e9bf4b7680edf29e80442023062059bb161c12036fa166949917462eed"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/source-migration.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 400,
+   "sha256": "655802591158894db4b491daaad1d7694cebccf297ab4436cbdbacbd60dfed1d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/sources.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 16607,
+   "sha256": "6f95f12aaef22d6de575c4711c13fc858cbfbf3931307a28caca3e195e89a153"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/store.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1628,
+   "sha256": "b2201eae18c3f72402c30a89ab78c1a2dfad88b8ec10c5d4439b0bff102df7e6"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/themes.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1590,
+   "sha256": "69f572a72615668b2935665dd5b8fe679853bbed65b00b84fe36ba05ca899464"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/trial.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2705,
+   "sha256": "b0759e8f5717c5407c96064ede4aaf90defeb74c0064e9570857f6b67627d6aa"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/update-api-v1.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2539,
+   "sha256": "cf97f90ea918f7bcec24cbbc7aedf8877ba160646f2570aa9975daf8fbb899d6"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/updates.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7344,
+   "sha256": "5b4e7e10a6c9e76505d82cd37cf28f43b70a457b868e346658352707f922f6ec"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/lib/types/verify.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 10691,
+   "sha256": "5f54137998971b54072ee48025578f8b731207260e0fd3b8dcf8494a5fdfa033"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/locale/en.json",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 17,
+   "sha256": "53b4411680fd544bed77843c3356a8e115801fbc0e4f10f28226c821835b5f1d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/locale/zh.json",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 104,
+   "sha256": "cd7094792a2cdd29a4de950eeb3864e3a9ee88efcbf6c09f26933b8c480f7b49"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/accelerate.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 9927,
+   "sha256": "d141886c40ac21913533192f8bdd67c9e93b7369c4d55072b79c95d68129ae1c"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/agents.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1490,
+   "sha256": "72c0b347bf7e2bf81945f0b2a97140c862beab9959d3117a278a54aba6bbb3a3"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/backup.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 28189,
+   "sha256": "1d4a221178573fec198538416556b2da208a881004d856c8a9bb319726ed97c8"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/catalog-local-match.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8075,
+   "sha256": "5ed46f1b83d087d456d88c80aa2cf8c3920a3f4fcd918a6cf2a0ba1498ccc27f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/catalog-npm.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5530,
+   "sha256": "05e8cef882d145efbeba98a2c1a08e9d2e520649bad27bda907d8635533b6ed1"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/changelog.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 15298,
+   "sha256": "7091824d17a168241af30022e5cd6e35b0d1e587bb16257df4a8fe4cb4ba08bd"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/channels.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2970,
+   "sha256": "07f598dc90f6912c17657dd6372c4d64bd9903a4856a88e1f3d02b18c7f1131c"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/check.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 68613,
+   "sha256": "60b6886cfe332f89004aa32da1258635d5fa8d1ce36fa8408f940f663c7c2878"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/compatibility.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 11616,
+   "sha256": "8cf2fdfba42746b15d9a9f3d606cfdd5effca493af0340bf745e9858da1b5260"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/diagnostics.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2724,
+   "sha256": "5172317cb75eadd88d2dc2fdabf15e82f8a7625f0a5382d435e7cd57179f38cb"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/discovery-compatibility.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 17784,
+   "sha256": "6acef32509a199d38363fa10faf5cabca32d7f84a47f5d60305e0cb0de7d67f0"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/dsh-cli.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 72546,
+   "sha256": "75fb2a648a615f0fb397eff2d2309c390edd44ef5dbf3c9d4228da0cc16f2ca7"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/dsh-install.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 9134,
+   "sha256": "eb2b6d21594f83d263286b45fca379f1b2c393029b016a54e5f0aacd5586bbf5"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/entry-identity.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3720,
+   "sha256": "1dda62ed3034872c71dabe834d68b222d9ac3f19f7a2882f0ed270478bf8ea54"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/gist.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 15732,
+   "sha256": "6322cc21b9f07c80452fcbd964a53fbe81246475ce68470b7ccf7e45d4e07ed5"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/groups.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4573,
+   "sha256": "b0ea41992b2deef1de598f1de8a99c94fd184f303d7a94a75fb4962ff6a0fb24"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/home-paths.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1058,
+   "sha256": "a95c4bbaec7947ea0f137fea93f986fb63da07b82258bc48ea739782e6975d5a"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/hot.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 38939,
+   "sha256": "155595cb93fb6c645777999cdbabbe1f3233a2e0f411228f93b3bbb7155dba13"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/http.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8651,
+   "sha256": "94f20754a46bfa855aa794595a087ca5598ba53799eabefb12944fe143d17ee0"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/index.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 16666,
+   "sha256": "ea856841a379b23b3a74e6056a40d9ddcba9ae338f8fd721c6b02600c1ec3b8a"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/install.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 37366,
+   "sha256": "7d4fa2276dc420ad4bb8f357ef9463c49c118e1a8d4819d86c099cbaa6acf695"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/lifecycle.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1215,
+   "sha256": "196d7c65dd9089509746ce0e0c9f51fb552dc1370c3d6e90bc6c0f427a00e691"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/log.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8725,
+   "sha256": "ad851ac0d21f74329fdcdd8f1b876f911251b890c990d54219429542a8dd8013"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/ndjson.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6571,
+   "sha256": "75276ec8dae33cccae51529d842866288330ade538fa33c8b11a2cebff9bb432"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/net.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5657,
+   "sha256": "761d958095f8bef996fb0d50ee162bb34a5cd4729249974a59d7cca09cedd42e"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/official-desktop.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8225,
+   "sha256": "841ef0bc9904ce8c9317b896b5d8ef972c2200bb99e4641fa6eda4fc6e337b14"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/order.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 12519,
+   "sha256": "44d7e366d160766475e889526c7cd8f037be4f1ac1b9cfb8349625107e06d4bc"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/patch.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 24761,
+   "sha256": "8613e1b5d39f9a3aa8e1c84ab3e742cb51a2b02f75263518b511712bae3fd4ba"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/pnpm-compat.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 50794,
+   "sha256": "bfddad6ea742b88068acb22cbdd4e2c20286a163dd0a3d513c38340cfa170e68"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/presets.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 15703,
+   "sha256": "0f3a471ba5b1ec67d4b2364a8df8a286f0e8c92acccc0ad3c4577e79b9b2316b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/profile.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 61894,
+   "sha256": "88756d09948736f0c78af657d9bfa3f44eab0bac2f3fc72259b40ff66995567c"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/recovery.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 51169,
+   "sha256": "cdcdafc2d9735cf81df92f5e1fea703facd5b2fa2b002cf2447f838e72e129e4"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/region-probe.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4285,
+   "sha256": "b8fd6b619a9ac0b32721730edfaaa51913ed7d21167f9a932b0f8620452a1950"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/regions.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 12715,
+   "sha256": "bbecb62100b995bdf7a9cf6d447b0de94f76072879f7cf5688963b5c4d8a368b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/registry.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 20021,
+   "sha256": "1870d0fedf7ac28087f9fa8c31e825e77e3c4c56e9ba6bf7b3882c756c8bd9e8"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/restart.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 28450,
+   "sha256": "3865ee4841fe8f944b5d84dbc66e03d8dca0f61740f48ba5962dcc1ebfcddc88"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/routes.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 331407,
+   "sha256": "70669ad86a14ed2207260bf0924a706c5f01c0a93803c90e2148a7bdfa193461"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/settings.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 10131,
+   "sha256": "e6ef765d9c0a24a6aa043943eb4a15c082fc5bb01079f6ab60293a1b80f1fd67"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/snapshot.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 22264,
+   "sha256": "b45d317fb610af4ae76a7eb7728e4d78b84a9e3c3e92acf90028695dde2802a1"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/source-migration.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2483,
+   "sha256": "9963a922210cc32d14008e9610a4ca8185e9736fc1f961283bdbeba99b0b854f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/sources.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 41872,
+   "sha256": "f271c28dc6f71e72edf9e132f9ed05f84c81ce630db15fa1b627244d24ab75c0"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/store.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3479,
+   "sha256": "ac7b6f134dc8eb3bd0f7aad233b926e6d4a6716010d84b395def08ec43884ecb"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/themes.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 12006,
+   "sha256": "656e80d9d9e34a051bc608529baea076ef160be2006b4f6eb1af1dc5f180c382"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/trial.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7228,
+   "sha256": "d65794925002b8397ad1c810ebe36a3d67d35a9aafe64025cbe65106f66f4d1d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/update-api-v1.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 9315,
+   "sha256": "a797ab979622be55b5f34188221fc863dddd72356f7cd842bc423553bc77ed23"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/updates.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 22003,
+   "sha256": "d34e67daf1244268302bfd303090e71a2cae404394129054daa04d2947bd2ab1"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/verify.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 30594,
+   "sha256": "1adbbf6195378692717e98871e95429ceec874167883236b26b77093f694681e"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/comments.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2400,
+   "sha256": "f49658711939273aeb553d347e6dd62df8110f625a8df703d28eeab70ee9c00a"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/CommentsModal.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4298,
+   "sha256": "c5b09b30431a63085c2c6bcd9fcb6a6f9bd0ae444f50ce5700ae59f6dff6ae34"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/Diagnostics.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 40941,
+   "sha256": "c02bf0a72e8414144e4fd3884d8cc37fa70baf95b3f3510e8207eff3806f4eaf"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/download-stats.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1622,
+   "sha256": "76a5ae5e674b322c21e0c07079c005afd8f2f32ac8ac2e1e8d74d2d4d61be48b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/ErrorBoundary.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4547,
+   "sha256": "93b09be9601519d2f8c460bd8a120caeb78cdd2f1a0755a6476fafc856043733"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/globals.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 314,
+   "sha256": "a698d1a9f1653f87865dd6f830d934e62ebc73ded2a0f431ead4363f6933e58b"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/icons.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6616,
+   "sha256": "500b8bcbcd6e086edd9b15047a063cb349c482520bab4ad9923882a58d1a5667"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/index.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 13459,
+   "sha256": "745d9e8afcfdd7a2409e06cd670b1a941a7e50bc9479072f60de84023e29daae"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/InstallToast.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1112,
+   "sha256": "8a3def5b5074e2a442b056e53bc100562ecc6db6d577b548bdacc7fd47cd1553"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/locales.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 80951,
+   "sha256": "30313b80e94dcef47b7a28edef5d1975a9b13158fd5718ee283aa1f75c69801d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/market-data.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 63834,
+   "sha256": "f3a8f34e6a3fe6e9a1e144d725c85ae673db1e430b9166312361ff9c0d4bf363"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/market-element.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2453,
+   "sha256": "7a4cb7a885eb8df758208e06053d6b162986931f3aa8976f12414768cd2ffe16"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/market-mark.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1873,
+   "sha256": "b9d8dd6b4c33734e5ffb372f064226e707ab1a745045dabc528ff3c712f7b32f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/Market.module.css",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 91399,
+   "sha256": "5ddf843fe9af91f4a086b7d5a973ec7bd1f12bf859435e770ebb0df31e40b3e3"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/MarketSection.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 374311,
+   "sha256": "bbf06ced39d173179bdbbedf206247646a801513c5bb36834cb3b1ff96d25544"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/operations.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 8920,
+   "sha256": "f0168cdeec961663fe18c1e528affceb21e4f97b7d80b0198966bb34074f2e97"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/OperationsPanel.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 18575,
+   "sha256": "a5d376cf3a5bb938b5c8f82a35fb8631b2b03440623225f1d1ca0e915bd6c772"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/optional-primitives.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3891,
+   "sha256": "403a476a5ea8a94cdb7ac5dc18e9609f86ee3befde6a547d987549d61bb37a4d"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/preset-panel.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 11313,
+   "sha256": "042bb393ca049f611b541a851d72d39dd9117a82e2759c7665065eb5c92897b5"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/primitives.d.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7334,
+   "sha256": "5690aac47239c028348e18b3318d4c4adc8af1602b2fedf5c1bd0345949abc24"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/RecoveryPanel.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 10757,
+   "sha256": "3f0b3768fcc958a54be3973d8468d1cf2cc8e281da31de2e73136fce49f3e33f"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/SearchInput.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4446,
+   "sha256": "68d5c35c7c0360714bdde006517b901520b5e9745460f6f63146ed73f93fdca5"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/section-gate.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2684,
+   "sha256": "bcb5e3b637dc1842ec217ba247009eb7ca5d0b3e4f164abb99193fb80e80a868"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/self-check.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7049,
+   "sha256": "96a042cf65fce98c33e6bff614b2b2c0aa643b1c21c6139c0f89dd31c0b63436"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/settings-nav-icon.ts",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 6745,
+   "sha256": "779ce0663d854b0e87dea5ed0f7a8cb8ebf380a78e6c23f6981f790b503a8509"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/SettingsCard.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 31432,
+   "sha256": "46daf824167186caf59e7f9ad36a9daee1d54278ed35450c0fc57b730e58e277"
+  },
+  {
+   "repo_path": "desktop/plugins/dshmarket/src/client/snapshot-panel.tsx",
+   "source_path": "npm:dshmarket",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 9722,
+   "sha256": "4c8b6f78924881d9cda8081095270d9f2ec483ad3d5a2e22cfadd39046177868"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/cordis.patch.yml",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 323,
+   "sha256": "af1079526ff529424f5f4ae0bd98f1d4d3f417b501fd4ae8d51c92d4cb6452c7"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/LICENSE",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1091,
+   "sha256": "7ae90fa1535e1811b794cd43249f0fd960d6d3facc139237d5b0ef9a8a9058f3"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/package.json",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 881,
+   "sha256": "be2749e7f6be7784c63716b5fd4491d7a587be0401d950273a479ee47d8c11b3"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/README.md",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 5098,
+   "sha256": "8c7182230527f68163cd656f48bab6b0fcfd5f0099890056430265833bf863cf"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/lib/client.js",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 26074,
+   "sha256": "39f1b5ddb5bc92c93d66749d458f068a6d8996538df74fbe2148e1ad4df3f5b1"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/lib/es.exe",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 138832,
+   "sha256": "5101b3a6d9542de378e077f4b8c66c4e608d3bff088092427749b65fbb18b342"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-everything-search/lib/index.js",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 10896,
+   "sha256": "7418042307952c60bd023b569121f2a905377b8e6f72f4045b5276fd783eb6c7"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/client.js",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 7401,
+   "sha256": "b39c636d7846be9988cd62a737a6f6a637abf16bbd43e9795296d9eaa0e58705"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/cordis.patch.yml",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 269,
+   "sha256": "9b6ba87410f66483031fa19fe8808638c89b4ab456cbe5fbc1c96d888598a7fe"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/index.js",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 4142,
+   "sha256": "cf8b3d3a2be584bffabb85f2331800358029dcfcf396627e016e72930af311e1"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/LICENSE",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1089,
+   "sha256": "9b7682c1ab737bb70b3494bad5b7f54d33872c8f95a7d6aef0fdcfec7e0fd792"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/package.json",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 1663,
+   "sha256": "a31f84fbbb09c20912e7de86f0286024a2ce6c9d6a078df19e70d91e03e1721f"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/README.md",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3732,
+   "sha256": "b35c5ec839642618b2884c96a2feec74bfd185f416c2b1e610fb4eef956a3202"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/README.zh.md",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 3668,
+   "sha256": "f2e60c654ce0f39dc063c1a0b0b53a643031a7437843957cec7e50ed0403ae45"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/relaunch.js",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2453,
+   "sha256": "f288f4093b582569b1e8394e744753b8a9e2aac4a778df89d19fbb0605a4091c"
+  },
+  {
+   "repo_path": "desktop/plugins/_upstream-reference/dsh-setting-restart/typert.host.js",
+   "source_path": "npm:_upstream-reference",
+   "origin": "npm-registry",
+   "kind": "thirdparty",
+   "bytes": 2528,
+   "sha256": "22feece92ee3a83c5be7f04c8175e00e83241c44400049274bc6dfac9d0fc29b"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/OMB接入18190账本-验收.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\OMB接入18190账本-验收.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4785,
+   "sha256": "52a8ed4dcf07d25d30739f1208914905361ab623f5ae290f1c94bfba3a9d2847"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/OMB接管-ACP打通.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\OMB接管-ACP打通.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4389,
+   "sha256": "1c80281c83eaddb7e222c9b32391daf08ffbb3a3590467f9f46140f8650a24c9"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/OMB接管-本轮交付.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\OMB接管-本轮交付.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4620,
+   "sha256": "73effbe6791de690fb3e1d1e8c6077a33e00c38a3337b1e29560df5a0e0645e0"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/P0-四项安全修复-验收.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\P0-四项安全修复-验收.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 5245,
+   "sha256": "a99e95ba5d27e31fe7b50160a62440705c312f0df1754c2fb2f1211d7c38488f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/第三阶段-授权派工闭环-交付.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\第三阶段-授权派工闭环-交付.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 5237,
+   "sha256": "daea9defd6af55ddfa4a3b3bc1b38cdf755c232798cb60647abccb16494dd767"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/第二阶段-自动接力-交付.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\第二阶段-自动接力-交付.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 5791,
+   "sha256": "96e6f7746208f208a1edc12c0293c2cf21ccbb5a13a34c545a0c0a865368ce5a"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-18999.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\omb-18999.png",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 40737,
+   "sha256": "bd4b388a61f370a1c1ac01d52c131629d26b66058f116e6fc180e9793d0c6165"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-acp-task-sent.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\omb-acp-task-sent.png",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 24492,
+   "sha256": "bc73e2665a9fca4f5691be1f69e0215640d1accd00f915fb18cdf893b7984b27"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-acp-task2.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\omb-acp-task2.png",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 25545,
+   "sha256": "e0997fd15b8f227557335f1423cbeea472ae69fe03a88f4a157e4440d71a5b22"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-ledger-sent.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\omb-ledger-sent.png",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 27270,
+   "sha256": "f9271c18052afd23d3a909a5d7cfcf0923f0f581fbe694c80765a8786578fddc"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-pair-done.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\omb-pair-done.png",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 24143,
+   "sha256": "65fcd8ae25d4e5015c4c68403f77165718665440d41ec6bbcdd201471efbdd41"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-paired.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\omb-paired.png",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 30776,
+   "sha256": "b5a2cf58c10250f43b6887672c196e271ce4ddcacddae2d79eb9f9e7cbaeeec2"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/omb-task-sent.png",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\omb-task-sent.png",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 24098,
+   "sha256": "5559f89c97210e2e360aa38208b2a6c11752a32ecd1e9757f6b3941ffc9cf2e3"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-01.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-01.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1119,
+   "sha256": "9137ccd9882f30ccfd42acb03fcfb6af7d0fadb9f51562d562ff22d6ef01c5ff"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-02.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-02.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 746,
+   "sha256": "ab3c9f33639d843b8b67ce4bb4a8249b638dd111afc01a18f646e4d291b4b563"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-03.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-03.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 798,
+   "sha256": "1f8cd3e08fa93c301a22f57657c99f6b373666a760b83392bb9196549a4febdc"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-04.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-04.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2354,
+   "sha256": "fc5b0829a8397c9660879381f07cdf292750653f055c842782ad5c32d0a2f079"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-05.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-05.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 3342,
+   "sha256": "73ca79a4f46841fa87f46367654af879e1b9a59b029efcb9881f89cdcbcf3863"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-06.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-06.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 3001,
+   "sha256": "13e70e6a61b9f5d76279a66f43eca5fe851d51785d5a26999cf9617136543b1e"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-07.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-07.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2490,
+   "sha256": "34f3c14add7b341ca66876e4d1647485c36db7d266033a6da27f5957dd184d0a"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-08.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-08.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1995,
+   "sha256": "f494cfe579278dd2109a6cd93cd346a699bdcfbc820067f848430fbcc326274e"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/ego/round-09.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\ego\\round-09.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1739,
+   "sha256": "4fd8c496fd1ed5f2d1a051068c17586ccd345d7362a3ac42562f0dd47e2a3ea1"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G-阶段成果报告.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\G-阶段成果报告.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 8305,
+   "sha256": "3340cbcbf0dd56c951684b7bed373cddb97d0d2cec80d455f83a1df279f64cdc"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-事故最终报告.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-事故最终报告.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 9530,
+   "sha256": "f839e1075077ed1c462b6ace8986cf307f86464dde0a929a46939da92d4d3069"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-插件技能包体被清空.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-插件技能包体被清空.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4427,
+   "sha256": "113154421d0edd8729ac2b9e3c80e1d1222e8129adf5d70c5a20950234baafa2"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/STATUS-基础设施阻断.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\STATUS-基础设施阻断.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 5331,
+   "sha256": "96dfbade24867d25f3267b86586a9171fcb4cf035e9ebb313ead95f5589f30cf"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/_g-verify.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\_g-verify.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 7807,
+   "sha256": "8aac646313df52b138b74db8904902e8accf2348a341a3376dcc6a3432584b7f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/_verify-result.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\_verify-result.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 7080,
+   "sha256": "ba8fc41a699761ff4b15afb25f705716a13219c857c98c4bd83e272d4958d867"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/_verify-result.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\_verify-result.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2372,
+   "sha256": "23f5d92b1585b9c6d0d5760e3e2eb04b3bebab67e177236e1c4d9cf3b4d92208"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/A-cli-fix/work/acp-proof.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\A-cli-fix\\work\\acp-proof.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 13,
+   "sha256": "15842e1e8f294bd41ac245b3c75df55432f9223ddadb5c9abcfe258955ac3873"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/Desktop-CLI-能力矩阵.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\Desktop-CLI-能力矩阵.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 27669,
+   "sha256": "4976fe7b49b94deab26dea7007882d6920b0288d1d596ca8c25118661af87e4e"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/实测证据.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\实测证据.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 46897,
+   "sha256": "c79d8ed03ab00f9dc282fa9054992364f11a913a3f69216ffd537c927dd82928"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/presets/bm-probe/agent.cordis.yml",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\presets\\bm-probe\\agent.cordis.yml",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 6172,
+   "sha256": "6c81e88f30ba065258a5376b4a7bee453cf5731021844a4e018588e4f223d7e0"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/presets/bm-probe/preset.yml",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\presets\\bm-probe\\preset.yml",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 143,
+   "sha256": "00f72e8d543d3a6e6dac97e6e739e248c0add3987f114bdcc176b34d81dbb3df"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/acp-dump-config.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\acp-dump-config.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 14065,
+   "sha256": "838a6d05b23e3c77e2ae9752851632a7aec5e8002a6affec98358a19d685652d"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/acp-dump-schema.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\acp-dump-schema.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 687904,
+   "sha256": "2e88570386e34f46a81f2dd128dff5037ec1968a11de8e85c2b2aa6cafb9dab7"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/collect.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\collect.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 7005,
+   "sha256": "9f3a8935ee3dca3c911886a833143605a29d52791a91f88331dfc5a9565ec9ea"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run1-assistant.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run1-assistant.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 7651,
+   "sha256": "f9d15ceb3d7396de92ec9aec017a9f13ef7f59a0afd01f470352cde4d0e4e1b7"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run1-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run1-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 899,
+   "sha256": "0499b776245d44266eb495f1f4816dd233fccf51bbfb414120e8950b6892b8f6"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run2-assistant.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run2-assistant.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1482,
+   "sha256": "ed99b6253714a1c01335568c2483108d61f07790480e0128aa101fe3a65e1470"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run2-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run2-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 902,
+   "sha256": "02b03296e10f269579246377835bd7fa62efebe2b99935eb208465836bb4f156"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run3-assistant.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run3-assistant.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2838,
+   "sha256": "77ed9bb0144b97a7387eeeb2b417a10f1420debf1634f1d0319e5583d42cd1fa"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run3-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run3-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 988,
+   "sha256": "3deaa0153e23eeb05f4944d02c84e31f22a32a9386e766ad35354e52982495f1"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run4-assistant.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run4-assistant.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2846,
+   "sha256": "f37d17f0714144cc96542c655b4427c14827b56ebaa06cfb1ba61583fbf69341"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run4-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run4-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1004,
+   "sha256": "72daee58e682b3c49076688f67e29498f3725c5e4dc22064530f742af74a8c2b"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run5-assistant.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run5-assistant.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 616,
+   "sha256": "abda928eff613d708265ce4d5fbfcdeb1b303486a5b6e86289a1b27a4c90289b"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run5-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run5-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2558,
+   "sha256": "c577eeb50aee0bea5b56b759cf8bef62ef89bd43295dd5e55fb37a0bd3b57567"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run6-assistant.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run6-assistant.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 20,
+   "sha256": "e8b2a79f0330d551fd321f8d284d435d99c54404b239ed7c94e5759e54bbc23e"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run6-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run6-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 900,
+   "sha256": "09c9a853147d042c831020ad0f4517a989cf305ea65f29ff2cb722db37c8607d"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run6-result.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run6-result.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2223,
+   "sha256": "95d29660c1583e4a83349c5cace6eb0f082d35a648f7cc777dad526382b3b8fa"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run7-assistant.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run7-assistant.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 584,
+   "sha256": "ae2565a9753f857e98a99000340c39686f74bad94e43080b454a92fa10a9aa3f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run7-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run7-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 903,
+   "sha256": "67b1cc6dc72093ec7702b03eda71b2ff7b03db350e8a3ba704f58304977ac734"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run8-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run8-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 901,
+   "sha256": "9bc258601ad9e026b62e366c2b87b765762fff48820a0b43748e5286dc879286"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/raw/run9-launch.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\raw\\run9-launch.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 903,
+   "sha256": "f6fff75ff4f1ec40b694d9775d0f5c62744440aeefd711538060ea21b67d1e5e"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/bm-fs-probe.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\work\\bm-fs-probe.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 54,
+   "sha256": "b7452a0c72242f7da33a55953c8fe1e7940d337d2b239fc952602c27bffd6eed"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/desktop-side-probe.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\work\\desktop-side-probe.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 41,
+   "sha256": "41108769e4ea062dacf0087b4a380d67d2ff44385aa0bf9060e77a03adb5f200"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/ego-probe.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\work\\ego-probe.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 479,
+   "sha256": "ae623ae1cd285f766f6de9aa70a068331c2b4fb0e4c7f91d1e63ef0b4f4a58ea"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/B-matrix/work/endpoints-bm.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\B-matrix\\work\\endpoints-bm.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2024,
+   "sha256": "152c731319b2bd33ddab2fefcb1785aba2b59dd3819515f24fef4f40e110429f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/C-e2e/c-e2e-result.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\C-e2e\\c-e2e-result.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 11672,
+   "sha256": "d8b394435e9c7ec29310a296865e6b211cd3b75c1f4da7632fce057f244e1b05"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/C-e2e/c-e2e.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\C-e2e\\c-e2e.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 8703,
+   "sha256": "78c903e26ee0791a50330279abcf744dcbbcb4c0eb5a4ee93331454bee287323"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/C-e2e/work/w1-c-proof.txt",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\C-e2e\\work\\w1-c-proof.txt",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 14,
+   "sha256": "cd886fc0a0041f798df6eccc400f96f6fe232cc850c3294db997e4315ed2b1a0"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G0-inventory/g0-live.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\G0-inventory\\g0-live.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 480,
+   "sha256": "c5bfa1f41301507f6aa48cf13a87bcf1bd6526e1c13e23f5884759111e783cae"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G1-dsh-goal/DSH-GOAL-SOURCE-AUDIT.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\G1-dsh-goal\\DSH-GOAL-SOURCE-AUDIT.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 13631,
+   "sha256": "2f50620addad82cb4c6b10614978fe15301af240f07dc4e7e7fa061814771324"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/G2-oss/AUTONOMOUS-ORCHESTRATION-OSS-RESEARCH.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\G2-oss\\AUTONOMOUS-ORCHESTRATION-OSS-RESEARCH.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 30396,
+   "sha256": "393f7c381f695e99135fc80e93bdf47cd4c3e73b575d3664f232c80e7c766386"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/scene-snapshot.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\scene-snapshot.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 19213,
+   "sha256": "b42404fcc60eede0b63faef588f6a4a2f187f7bb56050d3893a3f9b94fc801d1"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/t0-recovery-evidence.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\t0-recovery-evidence.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 991,
+   "sha256": "e7a33090b2f23d92e817bfe3f58263c5b03c288b461cf28e6c554864e4a4edf6"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/cordis.patch.yml",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\cordis.patch.yml",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 303,
+   "sha256": "ef9249d7cb59fb35682f2aefca41bb469b0ca6789a36a91b68e7fe5545b379e7"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/index.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\index.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 65999,
+   "sha256": "f4cb8602db38731d8fa64dc1502693112e051e9de6d158fd2b8b8024fec03d77"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/package.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\package.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 429,
+   "sha256": "e8fbcf2ac65ed6defd1e1d5682d54a495d3f1aea54fbb35093ff594086b6647f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/post-restart-check.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\post-restart-check.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 505,
+   "sha256": "e4b37ff2e101b7496a111cb5499b6c6874d52a227e625021c72fb16748608e24"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/post-restart-check.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\post-restart-check.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4799,
+   "sha256": "97432f8ce015025afa68adebbedd14436d5a5aa61783ac8e8dae7664af5223f4"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/protocol.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\protocol.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 27510,
+   "sha256": "a8fafb921646235d2210b84a8e4784ee2092d89b971d1060b38dcf3dd5632585"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/README.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\README.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2972,
+   "sha256": "91a3c26de762da7d33b0ec9fa302d59b2efe1c38afb5a719df8be7a87e752658"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/verify.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\verify.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 21321,
+   "sha256": "0fc2916525b50bb82e868edfd75021af7e72b519418f875d757ab15163fef8c9"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_compat_test.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_compat_test.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 6155,
+   "sha256": "8f3e6747411ffd1f2a59e0b0c3e1f31e350a61bf520fb3d20e1111e79c818f38"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_e2e.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 12939,
+   "sha256": "343a0a4d7c49c079d333ced86ad008c5e7296cf0baa285d7ba16dc3fdbe47f9c"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/index.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-compat-20261013-130814\\index.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 63338,
+   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/protocol.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-compat-20261013-130814\\protocol.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 21519,
+   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-compat-20261013-130814/verify.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-compat-20261013-130814\\verify.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 21321,
+   "sha256": "0fc2916525b50bb82e868edfd75021af7e72b519418f875d757ab15163fef8c9"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.fixed",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-inject-20261013-005542\\index.js.fixed",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 63338,
+   "sha256": "4e780ff50e4bfd848357730cf9cb073c006c762478f8d467a3f1a7e55a5c9d8f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/index.js.orig",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-inject-20261013-005542\\index.js.orig",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 63326,
+   "sha256": "ec905a100e4feac3d5c66049c7cfe9f5531dee6a3c53ff82b36611f524f35681"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-inject-20261013-005542/protocol.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-inject-20261013-005542\\protocol.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 21519,
+   "sha256": "7f8d63fe76c1349cc462dd31651052d8db5725b980344cb72a16752561428ee3"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_backup-tooloutput-20261013-212056/index.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_backup-tooloutput-20261013-212056\\index.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 65102,
+   "sha256": "86362270d91712b0f5a783b0cbea6290d658be716b27537b494ce1ccd3ce332c"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/config.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_e2e-data\\config.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 269,
+   "sha256": "5793e02abdd006c2359ab1b93bc4533e132b366b7532ff316b0588a0caca1045"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/history.jsonl",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_e2e-data\\history.jsonl",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 55287,
+   "sha256": "921876918db520569715bf00f17c87b3d3745f7aa37ace0265ac1fa885199ccc"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/project-memory.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_e2e-data\\project-memory.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 12790,
+   "sha256": "c6d2055a63ff26ab536dee32d9ef2f32706c48702128e1b9b5fba60cf23c2184"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-bridge/_e2e-data/prompts.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-bridge\\_e2e-data\\prompts.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 3209,
+   "sha256": "bf88d3ea73fc7ca773d359ffe3372306923730ff7b6d5d70fe1bb96e2e493185"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/cordis.patch.yml",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\cordis.patch.yml",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 704,
+   "sha256": "29f12bde3e508e1edf2038cc165cdfa20dbb3d2e4918938fa1837fc6094833c1"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/package.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\package.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 755,
+   "sha256": "fa8678f9c0174f677f3e4a5939c33a4e56d36b5e127298df63c3c7524786a97d"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/context-indexer.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\src\\context-indexer.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 20440,
+   "sha256": "090bade2f5171f7397c804fea512a08c4c8b0f342ab80dea9fa5078b4772ea5b"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/context-layer.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\src\\context-layer.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 24736,
+   "sha256": "ce9954bd73dda15ea9b5a15579a7005c9de330ed321cad600186d721734e4b74"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/index.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\src\\index.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 12155,
+   "sha256": "4f9f47f5bad31f62621a377646f12c2d18b081d03d8b3ce723c8e054eced8cb5"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/prefix-budget-guard.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\src\\prefix-budget-guard.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 12538,
+   "sha256": "5a760d83be3b3d48182c7236c734eb683d562c8d58cb0c90045f5bd6500a4d31"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/prefix-lock.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\src\\prefix-lock.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 10989,
+   "sha256": "278946404ea31e1375a8586ebbef1f683122da1c52336dba8068a3c805f28830"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/src/storage.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\src\\storage.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 5852,
+   "sha256": "6503b25c88ca0e5844ed62d97ed4bd3f1d58e709145c7e557c5183530d13edac"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-context-stabilizer/test/context-stabilizer.test.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-context-stabilizer\\test\\context-stabilizer.test.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 35837,
+   "sha256": "5a3031eb2859f9202456cf3db91ebf1f78db9ab389a109a989c7812e5544d910"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/cordis.patch.yml",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-desktop\\cordis.patch.yml",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 211,
+   "sha256": "5ba983c89823e19108ded4c5321110b40d8b43797c2dcdeb347f1ed85108a5b6"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/index.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-desktop\\index.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 11303,
+   "sha256": "bf3142655977fa85e2058d8019158071e18e5796f99cafd7158272a33b7034de"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/package.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-desktop\\package.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 368,
+   "sha256": "dea55e0b66bf7e5b18f4330ac8d545d853b235a6fe41238a4f3d25f70fe7692d"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-desktop/verify.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-desktop\\verify.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4276,
+   "sha256": "1389340ff364e22ddc2750cfd2dc5f1a5edaca048881aad9c196c2b28df99fa6"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/index.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\index.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 778,
+   "sha256": "58d944818f9b552a2ff5cdd49796a95862af3441133fa3cc3d40b902ffb8cee0"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/package.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\package.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 841,
+   "sha256": "2da96c883e96d0f010291215e1bd83b6fa4a276c9f3c70d591923662f55774ee"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/selfcheck.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\selfcheck.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 3095,
+   "sha256": "4d9e1cd547b1046e897f6eb03987985161790bc26bcefa805456e6cec8683e01"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/lib/measure.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\lib\\measure.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4326,
+   "sha256": "73473706ec42b3cbde3e8933a34097681b389f65fbe3cdccfb1b3069758ef818"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-34-40-530Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-12T17-34-40-530Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "f2592feea282370143fa52e476d49e56d4e2c20c3cf5bef34a43699c319f1636"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-34-40-666Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-12T17-34-40-666Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "06a65665bfff791c431e2c47a073e2b1b2ff2105c4727b1f18855eb8ff8aac01"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-34-40-796Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-12T17-34-40-796Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "223f36c003e650465506cf2b6d19a84eb40bd4ee75b5e1314142fd696c72dc69"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-46-59-276Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-12T17-46-59-276Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "085b4d3971852a577e1b66570dfb481af2eecd671712ff152d482ba71327275c"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-46-59-401Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-12T17-46-59-401Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "ca08bf6d4b99da3e41b1ad63894810413e860ccaf5fdac37ca4ed6bcb415210f"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-12T17-46-59-527Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-12T17-46-59-527Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "044ed8a6578a6f3df2402d44d218e569affc19a88c3b15b0ec75bf34d9c3da78"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-13T05-06-21-768Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-13T05-06-21-768Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "e38fbea7980be9bb50a550368d3bce386cb0a4687b845df0a9713d5e34674245"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-13T05-06-22-344Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-13T05-06-22-344Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "b0adafc412417e00056e7f0f56e028c6ce3e1fe526f651fb701af005f3fb9058"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-13T05-06-22-931Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-13T05-06-22-931Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "ee049cd09cb090f3d2ae07abd7197e778e80a6e0167cee80405fe46fb0a075e7"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-injection-probe/out/probe-2026-10-26T15-21-54-687Z.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-injection-probe\\out\\probe-2026-10-26T15-21-54-687Z.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2465,
+   "sha256": "7b9877e3d314d4e12502197075d754e838bbc775f53256ceec696fac0c3b119e"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/cordis.patch.yml",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\cordis.patch.yml",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1286,
+   "sha256": "97494f2d0a942afd1acde3adcffaff1a537df6abe1c61b8cdbbf64b9b5ea01b3"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/package.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\package.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 301,
+   "sha256": "3178c766b6237f04da3fa9f933c4884fc2281da4d61c8c102bdb8377ead6c653"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/报表.bat",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\报表.bat",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1017,
+   "sha256": "f0e263050c5f5b7b39bce60046404bc4dc38dd9a1b5ba5db9c40fc2835631472"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/lib/index.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\lib\\index.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 9920,
+   "sha256": "261c7e2a7dcf73371e929fe9ee1b96a69bd840a4c665c4540964dd871f9e4cb5"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/reports/custom.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\reports\\custom.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2678,
+   "sha256": "883deb1ed004a7e798cc32f8da8e8aff8bc637394130f73915a71659b4cfb2f0"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/reports/model-meter-report.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\reports\\model-meter-report.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2664,
+   "sha256": "4815da30f64ab13ffba0141745c9730013b4775816f8c10cc9b3e15ea1f4879a"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/scripts/stats.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\scripts\\stats.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 10060,
+   "sha256": "1c01fc1641a98e113d4267df337ef5607e68d021ea1550645e53e8844d954f46"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-model-meter/scripts/test-meter.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-model-meter\\scripts\\test-meter.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 6286,
+   "sha256": "5f884d2673f44f1725cecb4f8e800b1032e5ba20bed586c1175ac40f1f4a6066"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/.gitignore",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\.gitignore",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 30,
+   "sha256": "63edb613f4ad0e8fb35ecf08a37c63012efbaafa08012d85b1aa608964606016"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/CHANGELOG.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\CHANGELOG.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 543,
+   "sha256": "87caa40c663370c1da62a8b31ebee55b47d552572078f32e564a478bd63f0c12"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/cordis.patch.yml",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\cordis.patch.yml",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 235,
+   "sha256": "39776029dfed01bd465d06442953ebd937fb7431f941a101d6fee451b669de27"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/LICENSE",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\LICENSE",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1063,
+   "sha256": "9722af6c1352a98e21855db77f3e2338fe44f3dad7e8f20772c34b784bcbd510"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/package.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\package.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1346,
+   "sha256": "738444d09407edb1f8daa03a45e68870b3ae81140de1eaab8c65e67bb95206fc"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/README.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\README.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 5039,
+   "sha256": "09fdc7067c2bac748afbd9f949473b80a2bd8aaed11fc69ac8eb90d3cf8c8375"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/README.zh-CN.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\README.zh-CN.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4909,
+   "sha256": "82fec1fd13c7a1c718dac99227f1f9e051dd5af2f9361763d0886b3bf9328cec"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/lib/index.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\lib\\index.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 10424,
+   "sha256": "3512f4e7b0187a67b75894f93b1022855d1aede0ed0e7cddd52194625d968b5e"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/lib/types/index.d.ts",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\lib\\types\\index.d.ts",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1633,
+   "sha256": "5f3d504521a0ce6bc61825bfd1113a86755fdd742f1b506ab66156b2bf943749"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-opencode-session-header/tests/smoke.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-opencode-session-header\\tests\\smoke.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 6882,
+   "sha256": "3525d8ea1ef42dd8cef006f3db03b883a5a7f4e9fe8fa0511224384c38a7db79"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-qwen-bridge/test-record.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-qwen-bridge\\test-record.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 2368,
+   "sha256": "4e5b6e4bf83602fd9a299fefdab19287f57d2c026b52a9cf8378e53a658870b5"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-recall/lib/log.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-recall\\lib\\log.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 3845,
+   "sha256": "f38d7f2607d889791f989dbedce7ff2c8a701a0d0c29a2c5faf86eb049c9e981"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/plugins--dsh-session-shift/lib/index.js",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\plugins--dsh-session-shift\\lib\\index.js",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 91068,
+   "sha256": "fb362ff76d83d6fd8a5c86bf00546434b237a75d689d728d18d93f9c0c3cc196"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/SKILL.md",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\skills--ego-ai-ask\\SKILL.md",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 8745,
+   "sha256": "9113991d29eedf320d52d7db32cc2c7a4cb65ccf633e52ebd926b12def99aaea"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/scripts/ask.cmd",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\skills--ego-ai-ask\\scripts\\ask.cmd",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 886,
+   "sha256": "17e057f5acbabff2e96f31435f760ed19ff903acd5c20b53a38dfda89e179702"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/scripts/ask.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\skills--ego-ai-ask\\scripts\\ask.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 11255,
+   "sha256": "4612ee8abac09859c9ef0efc375609612d92e7f225c22acd412f77b1f7b56154"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--ego-ai-ask/scripts/ask.vbs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\skills--ego-ai-ask\\scripts\\ask.vbs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 918,
+   "sha256": "31c17580cb23bf89251633c9fdebd79174fe79111ea906824803604f746ac56d"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--writerx-book-flow/scene_link.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\skills--writerx-book-flow\\scene_link.py",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 20431,
+   "sha256": "6a9b5f182d43c6a6e95a2858d036492438acfde8153ad0e43e94485579ec47d3"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--writerx-book-flow/verify_all.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\skills--writerx-book-flow\\verify_all.py",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4813,
+   "sha256": "6d172478527def665c06b7459c497981ceafb35f82868c3bc5437f8cc3478d7a"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/P0-recovery/backup-partial/skills--writerx-flesh-engine/backend/sched.py",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\P0-recovery\\backup-partial\\skills--writerx-flesh-engine\\backend\\sched.py",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 5477,
+   "sha256": "0513a236cb9e79e083de846cf2ad47b37186287bc32465d44677fd7cb67c3bf1"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/T16-calibration/calibrate.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\T16-calibration\\calibrate.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 12267,
+   "sha256": "cfa2d16dde2c56d71064676f9e50073b4679d3c9cd798432238dae86cb34d918"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/G-autonomy/T16-calibration/goal-baseline.json",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\G-autonomy\\T16-calibration\\goal-baseline.json",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 4734,
+   "sha256": "37df2df0dc7b90907f313dc6ada342177c7077b9d689dfca82d8ddc1ead99fd8"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/relay/omb-relay.mjs",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\relay\\omb-relay.mjs",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 15265,
+   "sha256": "a15897c1a0bfaf22d219f94c74020b688c1543902e25c43b6076d481b53c69d6"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/relay/relay-start.ps1",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\relay\\relay-start.ps1",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1671,
+   "sha256": "acccc0af06d61084e86805c51f66459c29f0dc7d96494aef70c39a314f300b62"
+  },
+  {
+   "repo_path": "projects/jarvis-autonomy/relay/relay-stop.ps1",
+   "source_path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\真贾维斯\\relay\\relay-stop.ps1",
+   "origin": "workspace/真贾维斯",
+   "kind": "custom",
+   "bytes": 1027,
+   "sha256": "cb25f747a761b9b07a8e07537f60ddebe9b21f54f72823368b15ebaefbea005b"
+  }
+ ],
+ "recovery_stage2": [
+  {
+   "name": "dshmarket",
+   "version": "1.66.8",
+   "files": 177,
+   "via": "npm registry",
+   "tarball": "https://registry.npmjs.org/dshmarket/-/dshmarket-1.66.8.tgz",
+   "tarball_sha256": "b2b94cb2c8533a152a5fe93c7f79ec320ec8a241e74d1852ce294f9549588236",
+   "basis": "profile package.json 锁定 dshmarket@1.66.8，版本完全一致"
+  },
+  {
+   "name": "dsh-everything-search",
+   "version": "1.0.3",
+   "files": 7,
+   "via": "npm registry",
+   "tarball": "https://registry.npmjs.org/dsh-everything-search/-/dsh-everything-search-1.0.3.tgz",
+   "tarball_sha256": "1b9f11091da7cdddd6eec023604fcbc9cc2a9eb2ac29be66e0417b9f0ee815c3",
+   "basis": "同名同功能上游包；本地定制版本已丢失，无法证明同源 → 仅作参考"
+  },
+  {
+   "name": "dsh-setting-restart",
+   "version": "1.0.0",
+   "files": 9,
+   "via": "npm registry",
+   "tarball": "https://registry.npmjs.org/dsh-setting-restart/-/dsh-setting-restart-1.0.0.tgz",
+   "tarball_sha256": "af47ccf8202ae0d829c755a5b545da0d2eb436e98297368de9a1c21f7fdbe904",
+   "basis": "同名同功能上游包；本地定制版本已丢失，无法证明同源 → 仅作参考"
   }
  ]
 }

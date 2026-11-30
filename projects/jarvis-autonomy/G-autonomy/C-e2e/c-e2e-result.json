@@ -1,0 +1,359 @@
+{
+  "at": "2026-11-30T05:34:32.494Z",
+  "ids": {
+    "projectId": "p-dcdfc4f6",
+    "taskId": "n-a4d2ab34e6",
+    "runId": "run-28dbcea58553",
+    "serviceRunId": "run-28dbcea58553",
+    "artId": "art-060b64f14e",
+    "cliRunId": "run-mx2tz7d7-8e87b8a10b75",
+    "sessionId": "cd5137f8-c37c-440e-b0eb-bf3e22dab72f",
+    "botId": "5310bb1c-1997-47b7-9325-167b651838f2",
+    "threadId": "fe368b5c-f354-405e-ad7d-30ed14e0eb9e"
+  },
+  "verdict": {
+    "A_接到任务": true,
+    "B_完成任务": true,
+    "C_交回结果": true
+  },
+  "file": {
+    "path": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\C-e2e\\work\\w1-c-proof.txt",
+    "bytes": 14,
+    "sha256": "CD886FC0A0041F798DF6ECCC400F96F6FE232CC850C3294DB997E4315ED2B1A0",
+    "content": "W1-DISPATCH-OK"
+  },
+  "evidence": [
+    {
+      "step": "1.建项目",
+      "at": "2026-11-30T05:31:48.080Z",
+      "status": 201,
+      "project_id": "p-dcdfc4f6",
+      "raw": {
+        "ok": true,
+        "project": {
+          "id": "p-dcdfc4f6",
+          "project_id": "p-dcdfc4f6",
+          "name": "[G-C-E2E] 1796016707657",
+          "upstream": {
+            "ok": true,
+            "project_id": "p-dcdfc4f6"
+          }
+        }
+      }
+    },
+    {
+      "step": "2.建任务",
+      "at": "2026-11-30T05:31:48.714Z",
+      "status": 201,
+      "task_id": "n-a4d2ab34e6",
+      "pending": 1
+    },
+    {
+      "step": "2b.人工转正",
+      "at": "2026-11-30T05:31:48.977Z",
+      "status": 200,
+      "pending": 0,
+      "raw": {
+        "ok": true,
+        "task": {
+          "task_id": "n-a4d2ab34e6",
+          "project_id": "p-dcdfc4f6",
+          "parent_task_id": null,
+          "subtask_ids": [],
+          "title": "[G-C-E2E] 端到端文件创建与哈希校验",
+          "description": "CLI 在隔离目录创建 w1-c-proof.txt，内容 W1-DISPATCH-OK，读回并校验 SHA256",
+          "status": "待执行",
+          "status_raw": "PLANNED",
+          "status_source": "9134:PLANNED",
+          "priority": "P2",
+          "category": "统一任务服务",
+          "area": "",
+          "progress_pct": 0,
+          "blocking_reason": null,
+          "pending": 0,
+          "actor": "human",
+          "session_id": "",
+          "origin_turn": null,
+          "evidence": null,
+          "tags": [],
+          "is_focus": 0,
+          "is_deleted": 0,
+          "archived": false,
+          "run_count": 0,
+          "latest_run_id": null,
+          "latest_run": null,
+          "external_id": "ombtask:n-a4d2ab34e6",
+          "created_at": "2026-11-30T13:31:48",
+          "updated_at": "2026-11-30T13:31:48"
+        }
+      }
+    },
+    {
+      "step": "3.分配分控",
+      "at": "2026-11-30T05:31:49.055Z",
+      "status": 200,
+      "raw": {
+        "ok": true,
+        "task": {
+          "task_id": "n-a4d2ab34e6",
+          "project_id": "p-dcdfc4f6",
+          "parent_task_id": null,
+          "subtask_ids": [],
+          "title": "[G-C-E2E] 端到端文件创建与哈希校验",
+          "description": "CLI 在隔离目录创建 w1-c-proof.txt，内容 W1-DISPATCH-OK，读回并校验 SHA256",
+          "status": "待执行",
+          "status_raw": "PLANNED",
+          "status_source": "9134:PLANNED",
+          "priority": "P2",
+          "category": "统一任务服务",
+          "area": "",
+          "progress_pct": 0,
+          "blocking_reason": null,
+          "pending": 0,
+          "actor": "human",
+          "session_id": "",
+          "origin_turn": null,
+          "evidence": null,
+          "tags": [],
+          "is_focus": 0,
+          "is_deleted": 0,
+          "archived": false,
+          "run_count": 0,
+          "latest_run_id": null,
+          "latest_run": null,
+          "external_id": "ombtask:n-a4d2ab34e6",
+          "created_at": "2026-11-30T13:31:48",
+          "updated_at": "2026-11-30T13:31:48"
+        }
+      }
+    },
+    {
+      "step": "4.回读分控",
+      "at": "2026-11-30T05:31:49.109Z",
+      "status": 200,
+      "status_field": "待执行",
+      "meta_assignee": "agent-cli-runner"
+    },
+    {
+      "step": "5.开Run",
+      "at": "2026-11-30T05:31:49.488Z",
+      "status": 201,
+      "raw": {
+        "ok": true,
+        "run_id": "run-28dbcea58553",
+        "task_id": "n-a4d2ab34e6",
+        "attempt": 1,
+        "corr_id": "corr-4b056f8b6dca",
+        "exec_state": "dispatched",
+        "acceptance": "UNVERIFIED",
+        "session_id": "",
+        "agent_id": "agent-cli-runner"
+      }
+    },
+    {
+      "step": "6.CLI受理",
+      "at": "2026-11-30T05:31:51.015Z",
+      "runId": "run-mx2tz7d7-8e87b8a10b75",
+      "pid": 30288,
+      "provider": "opencode-go",
+      "model": "deepseek-v4.1-flash"
+    },
+    {
+      "step": "7.CLI结果",
+      "at": "2026-11-30T05:34:27.376Z",
+      "status": "succeeded",
+      "exitReason": "end_turn",
+      "sessionId": "cd5137f8-c37c-440e-b0eb-bf3e22dab72f",
+      "toolCallCount": 2,
+      "assistantChars": 280,
+      "artifacts": [
+        "D:/DSH_Cache/cache/tmp/team-workspace-v2/G-autonomy/C-e2e/work/w1-c-proof.txt"
+      ]
+    },
+    {
+      "step": "8.磁盘核验",
+      "at": "2026-11-30T05:34:27.378Z",
+      "path": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\C-e2e\\work\\w1-c-proof.txt",
+      "bytes": 14,
+      "sha256": "CD886FC0A0041F798DF6ECCC400F96F6FE232CC850C3294DB997E4315ED2B1A0",
+      "content": "W1-DISPATCH-OK"
+    },
+    {
+      "step": "9.登记产物",
+      "at": "2026-11-30T05:34:27.527Z",
+      "status": 201,
+      "raw": {
+        "ok": true,
+        "artifact_id": "art-060b64f14e",
+        "run_id": "run-28dbcea58553",
+        "task_id": "n-a4d2ab34e6",
+        "path": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\C-e2e\\work\\w1-c-proof.txt",
+        "type": "txt",
+        "sha256": "cd886fc0a0041f798df6eccc400f96f6fe232cc850c3294db997e4315ed2b1a0",
+        "bytes": 14,
+        "verified": 0,
+        "file_exists": true
+      }
+    },
+    {
+      "step": "10.产物校验",
+      "at": "2026-11-30T05:34:27.569Z",
+      "status": 200,
+      "raw": {
+        "ok": true,
+        "artifact_id": "art-060b64f14e",
+        "task_id": "n-a4d2ab34e6",
+        "run_id": "run-28dbcea58553",
+        "path": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\C-e2e\\work\\w1-c-proof.txt",
+        "expected_sha256": "cd886fc0a0041f798df6eccc400f96f6fe232cc850c3294db997e4315ed2b1a0",
+        "actual_sha256": "cd886fc0a0041f798df6eccc400f96f6fe232cc850c3294db997e4315ed2b1a0",
+        "match": true,
+        "verified": 1
+      }
+    },
+    {
+      "step": "11.Run结算",
+      "at": "2026-11-30T05:34:27.894Z",
+      "status": 200,
+      "raw": {
+        "ok": true,
+        "run": {
+          "run_id": "run-28dbcea58553",
+          "task_id": "n-a4d2ab34e6",
+          "project_id": "p-dcdfc4f6",
+          "attempt": 1,
+          "agent_id": "agent-cli-runner",
+          "session_id": "",
+          "corr_id": "corr-4b056f8b6dca",
+          "exec_state": "done",
+          "result": "SUCCEEDED",
+          "acceptance": "UNVERIFIED",
+          "progress_pct": 0,
+          "started_at": "2026-11-30T13:31:49",
+          "ended_at": "2026-11-30T13:34:27",
+          "exit_code": null,
+          "error_class": null,
+          "error_msg": null,
+          "log_ref": null,
+          "idem_key": "077fae60492473c7d295b23169c62aa91ed7cbf18b8b21d0af3e9974484b3ab0",
+          "created_at": "2026-11-30T13:31:49",
+          "idem_base": "80ec93ba35cd18880bc577ceb6ac48fc6493a8adc5b0254c88d216528a72f5c9"
+        }
+      }
+    },
+    {
+      "step": "12.进度回写",
+      "at": "2026-11-30T05:34:28.224Z",
+      "status": 200,
+      "raw": {
+        "ok": true,
+        "task": {
+          "task_id": "n-a4d2ab34e6",
+          "project_id": "p-dcdfc4f6",
+          "parent_task_id": null,
+          "subtask_ids": [],
+          "title": "[G-C-E2E] 端到端文件创建与哈希校验",
+          "description": "CLI 在隔离目录创建 w1-c-proof.txt，内容 W1-DISPATCH-OK，读回并校验 SHA256\n[11-30 13:34] CLI 执行完成，产物已登记并校验",
+          "status": "待审核",
+          "status_raw": "READY",
+          "status_source": "run:run-28dbcea58553 完成待验收",
+          "priority": "P2",
+          "category": "统一任务服务",
+          "area": "",
+          "progress_pct": 100,
+          "blocking_reason": "AWAITING_REVIEW:run=run-28dbcea58553",
+          "pending": 0,
+          "actor": "human",
+          "session_id": "",
+          "origin_turn": null,
+          "evidence": null,
+          "tags": [],
+          "is_focus": 0,
+          "is_deleted": 0,
+          "archived": false,
+          "run_count": 1,
+          "latest_run_id": "run-28dbcea58553",
+          "latest_run": {
+            "run_id": "run-28dbcea58553",
+            "task_id": "n-a4d2ab34e6",
+            "project_id": "p-dcdfc4f6",
+            "attempt": 1,
+            "agent_id": "agent-cli-runner",
+            "session_id": "",
+            "corr_id": "corr-4b056f8b6dca",
+            "exec_state": "done",
+            "result": "SUCCEEDED",
+            "acceptance": "UNVERIFIED",
+            "progress_pct": 100,
+            "started_at": "2026-11-30T13:31:49",
+            "ended_at": "2026-11-30T13:34:27",
+            "exit_code": null,
+            "error_class": null,
+            "error_msg": null,
+            "log_ref": null,
+            "idem_key": "077fae60492473c7d295b23169c62aa91ed7cbf18b8b21d0af3e9974484b3ab0",
+            "created_at": "2026-11-30T13:31:49",
+            "idem_base": "80ec93ba35cd18880bc577ceb6ac48fc6493a8adc5b0254c88d216528a72f5c9"
+          },
+          "external_id": "ombtask:n-a4d2ab34e6",
+          "created_at": "2026-11-30T13:31:48",
+          "updated_at": "2026-11-30T13:34:27",
+          "writeback": {
+            "ok": true,
+            "id": "n-a4d2ab34e6",
+            "title": "[G-C-E2E] 端到端文件创建与哈希校验",
+            "from": 100,
+            "to": 100,
+            "changed": false
+          }
+        }
+      }
+    },
+    {
+      "step": "13.任务终态",
+      "at": "2026-11-30T05:34:28.433Z",
+      "status": 200,
+      "task_status": "待审核",
+      "meta": {
+        "task_id": "n-a4d2ab34e6",
+        "external_id": "ombtask:n-a4d2ab34e6",
+        "plane_issue_id": null,
+        "created_by_service": "human:yg",
+        "created_at": "2026-11-30T13:31:48",
+        "updated_at": "2026-11-30T13:34:27",
+        "assignee": "agent-cli-runner",
+        "assignee_at": "2026-11-30T13:31:49",
+        "last_run_id": "run-28dbcea58553",
+        "deleted": 0,
+        "stage_no": null,
+        "task_type": null
+      }
+    },
+    {
+      "step": "14.回传OMB",
+      "at": "2026-11-30T05:34:28.475Z",
+      "status": 202,
+      "bot": "5310bb1c-1997-47b7-9325-167b651838f2",
+      "thread": "fe368b5c-f354-405e-ad7d-30ed14e0eb9e",
+      "raw": {
+        "ok": true,
+        "threadId": "fe368b5c-f354-405e-ad7d-30ed14e0eb9e",
+        "message": {
+          "id": "c6031344-cbdf-42a6-ae40-859ad81699aa",
+          "at": 1796016868447,
+          "parentId": "c39ff286-274a-41f8-b29d-9c3aafd55cb3",
+          "role": "user",
+          "kind": "text",
+          "text": "[G-C-E2E] 端到端完成。Task=n-a4d2ab34e6 Run=run-28dbcea58553 Session=cd5137f8-c37c-440e-b0eb-bf3e22dab72f 产物=D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\C-e2e\\work\\w1-c-proof.txt bytes=14 sha256=CD886FC0A0041F798DF6ECCC400F96F6FE232CC850C3294DB997E4315ED2B1A0 内容=W1-DISPATCH-OK"
+        }
+      }
+    },
+    {
+      "step": "15.OMB落库确认",
+      "at": "2026-11-30T05:34:32.494Z",
+      "status": 200,
+      "total": 37,
+      "found": true
+    }
+  ]
+}

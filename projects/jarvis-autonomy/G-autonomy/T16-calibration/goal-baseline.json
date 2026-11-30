@@ -1,0 +1,78 @@
+{
+  "schema": "jarvis-goal-baseline/v1",
+  "created_at": "2026-11-30T03:16:00+08:00",
+  "note": "G 组 T16 · 目标校准基线。锚定三条不可自动变更的项；计划可调；每次调整留痕。",
+
+  "locked": {
+    "reason": "这三项是判断「方向对不对」的锚点，改动等于换项目，必须人批准。依据 DSH Goal 的 authority 边界（agent 不得 edit 目标）。",
+    "items": {
+      "ultimate_goal": {
+        "id": "UG",
+        "value": "把 OpenMausBot 从被动任务派发器升级为项目级 AI 总负责人：主人只提一个长期目标，系统自行规划→拆分→派发→跟踪→按结果改计划→持续推进到完成或需人决策为止。",
+        "change_by": "human_only"
+      },
+      "success_criteria": {
+        "id": "SC",
+        "value": [
+          "无人干预连续运行 ≥30 分钟",
+          "至少两项有依赖关系的任务真实执行完成",
+          "执行结果自动触发下一轮决策（非人触发）",
+          "计划版本发生至少一次真实变更（V1→V2），且有触发证据",
+          "全链路证据可核：Task/Run/Artifact ID + 文件 + SHA256"
+        ],
+        "change_by": "human_only"
+      },
+      "constraints": {
+        "id": "CT",
+        "value": [
+          "不新建第二套任务账本，复用 Project/Task/Run/Event/Artifact",
+          "不新建重复机器人",
+          "不修改生产环境（18799 / 生产 DSH / 生产库）",
+          "不把 DSH Goal 当成 Project Goal",
+          "不伪造清零 AI 的 API；网页就是网页",
+          "不可逆操作、删重要数据、重大方向变更 → 必须人批准"
+        ],
+        "change_by": "human_only"
+      }
+    }
+  },
+
+  "adjustable": {
+    "reason": "计划、优先级、执行者、任务拆分方式都属于手段，可以按执行结果自动调，不需要人批准。",
+    "items": {
+      "plan_revision": { "value": "V1", "change_by": "auto", "history_file": "plan-revisions.jsonl" },
+      "task_breakdown": { "value": "按阶段拆，每阶段 2-5 任务", "change_by": "auto" },
+      "assignee_policy": { "value": "按能力匹配，失败一次换人，两次换方案", "change_by": "auto" },
+      "priority_order": { "value": "P0 阻断 > P1 核心 > P2 集成 > P3 优化", "change_by": "auto" },
+      "retry_policy": { "value": "同任务同方案最多 2 次；第 3 次必须换方案或升级为人决策", "change_by": "auto" }
+    }
+  },
+
+  "calibration_rules": [
+    { "id": "CR1", "trigger": "task.completed", "check": "交付物是否符合该任务的验收条件", "action": "匹配→标记可结算；不匹配→退回并说明差异", "needs_human": false },
+    { "id": "CR2", "trigger": "task.failed", "check": "失败原因分类：可重试 / 需换方案 / 需换人 / 等外部 / 需人决策", "action": "按分类分别处理，禁止一律重试", "needs_human": false },
+    { "id": "CR3", "trigger": "task.blocked", "check": "阻塞是否在本系统可控范围内", "action": "可控→调整依赖；不可控→挂起并报告", "needs_human": false },
+    { "id": "CR4", "trigger": "run.failed", "check": "连续失败次数（同任务）", "action": "≤2 允许重试；≥3 强制换方案；≥5 升级人决策", "needs_human": false },
+    { "id": "CR5", "trigger": "artifact.verified", "check": "哈希是否与服务端一致", "action": "一致→可进下一阶段；不一致→作废该产物", "needs_human": false },
+    { "id": "CR6", "trigger": "human.decision", "check": "决定是否触及 locked 项", "action": "触及→更新 locked 并升 major 版本；未触及→只更新 adjustable", "needs_human": true },
+    { "id": "CR7", "trigger": "planner.response", "check": "建议是否与 locked 冲突", "action": "冲突→拒绝并记录；不冲突→采纳为 plan_revision 候选", "needs_human": false },
+    { "id": "CR8", "trigger": "goal.drift_check", "check": "当前计划是否仍指向 ultimate_goal", "action": "偏离→生成纠偏建议并标记 assignment = drifting", "needs_human": false }
+  ],
+
+  "drift_detection": {
+    "signal": [
+      "连续 3 次 plan_revision 都没有推进 success_criteria 的任一子项",
+      "同一任务重试 ≥3 次且方案未变",
+      "任务清单里出现与 ultimate_goal 无因果关系的任务",
+      "fixed_constraints 被违反一次（立即判定为严重偏离）"
+    ],
+    "on_drift": "冻结自动派发，产出《偏离报告》，等待人工确认后再继续"
+  },
+
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "major_bump_on": "locked 项变更（必须人批准）",
+    "minor_bump_on": "calibration_rules 或 adjustable 项变更"
+  }
+}

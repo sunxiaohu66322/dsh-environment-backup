@@ -1,0 +1,70 @@
+{
+  "schema": "probe.snapshot/1.0",
+  "probe_id": "dsh-injection-probe",
+  "phase": "phase-1-minimal",
+  "taken_at": "2026-10-12T17:46:59.527Z",
+  "sources": [
+    {
+      "id": "S1",
+      "label": "AGENTS.md",
+      "path": "I:\\DSHHome\\AGENTS.md",
+      "exists": true,
+      "bytes": 88733,
+      "sha256": "9229e4b46097f8c28d8134072bbf69cbf26fa1032739601241bcfaa82f40e64a",
+      "prefix_hash_512": "c91ea0fb7d8b4759afb33335044c7c61bbe31726805a0feea4455dbcf950b1a1",
+      "suffix_hash_512": "47dd9891d4443a6f3583481864e84e9d0febeb60e38a325ffdae700713635e0b",
+      "mtime": "2026-10-12T17:46:37.044Z"
+    },
+    {
+      "id": "S2",
+      "label": "MASTER.md",
+      "path": "I:\\DSHHome\\MASTER.md",
+      "exists": true,
+      "bytes": 38958,
+      "sha256": "670b226b53257e8c0d7a81e5fe3f59729da53852000e163a5ec2bde36902d39a",
+      "prefix_hash_512": "63ab235555843147da90cf2bc302633247fbd77c147672f04dae6e5200dbe1ad",
+      "suffix_hash_512": "410f173cd9874b53453a7691e12710b1f579400fc9d464631c674b410bf8ece5",
+      "mtime": "2026-10-11T12:59:04.773Z"
+    },
+    {
+      "id": "S3",
+      "label": "dsh-master-rules/lib/index.js",
+      "path": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\plugins\\dsh-master-rules\\lib\\index.js",
+      "exists": true,
+      "bytes": 9497,
+      "sha256": "813e44e73867a6728b1e78596e561180fd818c0481793a03186fd4a666a5a719",
+      "prefix_hash_512": "dc6e42be50b88e0dae3444e1af8ef6a690dbddf31e94ac6be93f059a19fc09f1",
+      "suffix_hash_512": "bcc15f00fc5b4b31e45b5902ce681cdf4d0b7ec14f0a111a218886ea7a0c0b4a",
+      "mtime": "2026-10-11T13:12:19.626Z"
+    }
+  ],
+  "delivered": {
+    "available": false,
+    "delivered_bytes": null,
+    "delivered_sha256": null,
+    "channels": [
+      {
+        "channel": "插件 ctx.systemPrompt.section",
+        "canRead": false,
+        "reason": "只可见自身 section，看不到其它 section 与最终合串"
+      },
+      {
+        "channel": "引擎组装后的最终字符串",
+        "canRead": false,
+        "reason": "无任何 API 暴露"
+      },
+      {
+        "channel": "workspace instruction 截断结果",
+        "canRead": false,
+        "reason": "截断由 Host 内部完成，不落盘、无接口"
+      },
+      {
+        "channel": "system-reminder 文本",
+        "canRead": false,
+        "reason": "被 C2 明令禁止采信，不作取值来源"
+      }
+    ]
+  },
+  "rule_judgement": null,
+  "selfcheck": null
+}

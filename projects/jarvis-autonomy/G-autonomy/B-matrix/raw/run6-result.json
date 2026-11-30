@@ -1,0 +1,63 @@
+{
+  "status": "succeeded",
+  "ok": true,
+  "exitReason": "end_turn",
+  "error": null,
+  "sessionId": "afa9b0fa-5094-47d8-aae6-39bbdc5097f2",
+  "taskId": "BM-MODELCFG",
+  "correlationId": "cor-mx2ue79o-83340a93b713",
+  "parentRunId": null,
+  "assistantText": "EXTERNAL-CONFIG-OK",
+  "assistantChars": 18,
+  "thoughtChars": 0,
+  "toolCallCount": 0,
+  "artifacts": [
+    {
+      "path": "D:/DSH_Cache/cache/tmp/team-workspace-v2/G-autonomy/B-matrix/work/endpoints-bm.json",
+      "name": "endpoints-bm.json",
+      "bytes": 2024,
+      "mtime": "2026-11-30T05:43:30.359Z"
+    }
+  ],
+  "attempts": 1,
+  "turns": 1,
+  "cwd": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\B-matrix\\work",
+  "preset": null,
+  "provider": "bm-mirror",
+  "model": "deepseek-v4.1-flash",
+  "baseURL": "http://127.0.0.1:18099/v1",
+  "patchFiles": [
+    "D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/patches/generated/model.patch.yml"
+  ],
+  "startedAt": "2026-11-30T05:43:30.932Z",
+  "durationMs": 148033,
+  "stopReason": "end_turn",
+  "configOptions": [
+    {
+      "id": "model",
+      "name": "Model",
+      "currentValue": "[\"deepseek-official\",\"deepseek-v4.1-flash\"]",
+      "optionCount": 1,
+      "optionIds": [
+        null
+      ]
+    },
+    {
+      "id": "reasoning_effort",
+      "name": "Reasoning effort",
+      "currentValue": "high",
+      "optionCount": 4,
+      "optionIds": [
+        "off",
+        "low",
+        "high",
+        "max"
+      ]
+    }
+  ],
+  "stderrTail": "dsh: skipping profile bundle \"@local/dsh-master-rules\": Error: dsh: cannot resolve profile bundle \"@local/dsh-master-rules\" from the dsh installation or I:\\DSHHome-rc3\\profiles\\acp; run 'dsh plugin --profile acp install' if its dependency is not installed\n[CodeGraph MCP] No .codegraph/ at or above D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\G-autonomy\\B-matrix\\work: no default project, live sync disabled until an indexed project is accessed via projectPath.\n[CodeGraph MCP] Query pool: up to 2 worker thread(s) for concurrent reads.\n",
+  "toolCalls": [],
+  "runId": "run-mx2ue79n-6b9019fb2909",
+  "finishedAt": "2026-11-30T05:45:58.957Z",
+  "eventCount": 16
+}

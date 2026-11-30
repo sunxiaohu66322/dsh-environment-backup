@@ -1,0 +1,64 @@
+我会按顺序执行这三项任务，并逐字捕获每项的真实输出。三项任务均已完成，以下为真实原始输出（未改写）。
+
+## 任务1：`Get-Location` 与 `$PSVersionTable.PSVersion.ToString()`
+
+```
+Path
+----
+D:\DSH_Cache\cache\tmp\team-workspace-v2\G-autonomy\B-matrix\work
+7.6.10
+```
+
+（命令：`Get-Location; $PSVersionTable.PSVersion.ToString()`）
+
+## 任务2：创建 `bm-fs-probe.txt` 后 read 回读（前 5 行）
+
+```
+1: BM-FILE-OK
+2: 能力矩阵校验
+3: 2026-11-30
+
+(End of file - total 3 lines)
+```
+
+SHA256（创建后）：
+
+```
+41108769E4EA062DACF0087B4A380D67D2FF44385AA0BF9060E77A03ADB5F200
+```
+
+## 任务3：追加 `BM-MODIFIED` 之后
+
+新 SHA256：
+
+```
+B7452A0C72242F7DA33A55953C8FE1E7940D337D2B239FC952602C27BFFD6EED
+```
+
+`Get-Content` 完整内容：
+
+```
+BM-FILE-OK
+能力矩阵校验
+2026-11-30
+BM-MODIFIED
+```
+
+`(Get-Item bm-fs-probe.txt).Length`：
+
+```
+54
+```
+
+## 六行汇总
+
+```
+1) cwd        D:\DSH_Cache\cache\tmp\team-workspace-v2\G-autonomy\B-matrix\work
+2) 创建       bm-fs-probe.txt（3 行，write + read 回读一致）
+3) 读回       1: BM-FILE-OK / 2: 能力矩阵校验 / 3: 2026-11-30
+4) sha256-1   41108769E4EA062DACF0087B4A380D67D2FF44385AA0BF9060E77A03ADB5F200
+5) sha256-2   B7452A0C72242F7DA33A55953C8FE1E7940D337D2B239FC952602C27BFFD6EED
+6) 字节数     54
+```
+
+补充说明（不影响上面原始输出）：PowerShell 版本为 `7.6.10`；两次哈希不同，符合追加一行后的预期。

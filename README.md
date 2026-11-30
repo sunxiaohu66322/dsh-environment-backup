@@ -14,7 +14,7 @@
 ```
 desktop/                  Desktop 端（已验收，稳定）
   profiles/desktop/       profile 主配置：cordis.patch.yml / package.json / pnpm-lock.yaml
-  plugins/                自定义与第三方插件源码（14 个，其中 3 个为残片，见 STATUS.md）
+  plugins/                插件源码（15 个目录 + `_upstream-reference/` 上游参考件，见 STATUS.md §3）
   skills/                 全部 Skills（30 个，含 SKILL.md / 脚本 / 资源）
   presets/                Agent Presets（jarvis-lab / liangshen / redteam / unrestricted / value-mode）
                           + router-laya（layered 意图路由，含 Python 服务源码）
@@ -29,13 +29,20 @@ shared/                   两端共用
   common-assets/          scripts/ + disk-guard.yaml + 家级 cordis.patch.yml + 其它小配置
 projects/                 已完成的定制项目源码
   jarvis/                 真贾维斯任务总清单与队列
+  jarvis-autonomy/        真贾维斯系统：G-autonomy 能力矩阵 / T16 目标校准 / OMB 中继 / 交付文档
   task-graph/             任务图谱（graph 服务、观察者、xmind 导出、web 面板）
-recovery/                 恢复脚本（Desktop / 完整环境）与恢复说明
+recovery/                 恢复脚本（Desktop / CLI / 完整环境）与恢复说明
 manifests/                清单与指纹
   desktop-inventory.json  逐文件：来源路径、大小、sha256、来源类别
   file-hashes.json        逐文件 sha256（验收用）
   cli-inventory.json      CLI 端盘点（当前为空壳状态）
 ```
+
+> **`PROJECTS_INDEX.md`** 是全部 DSH 软件资产的总索引（三个仓库 + 未建仓项目），先看那张表。
+> 独立软件另有两个私有仓库：
+> [`dsh-local-service-center`](https://github.com/sunxiaohu66322/dsh-local-service-center)、
+> [`dsh-project-navigation`](https://github.com/sunxiaohu66322/dsh-project-navigation)。
+> 本仓库**只放索引**，不复制它们的源码。
 
 ## 2. 如何恢复（新电脑 / 重装）
 

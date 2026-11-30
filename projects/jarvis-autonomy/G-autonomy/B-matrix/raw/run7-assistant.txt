@@ -1,0 +1,17 @@
+两次调用都实际执行了，下面是原样回显。
+
+**1) `skill` → name=`ctf-web`，返回内容的前 3 行（工具原始返回的开头）：**
+
+```
+<skill_content name="ctf-web">
+<skill_resources>
+Base directory for this skill: F:\Users\Administrator\.agents\skills\ctf-web
+```
+
+正文确实读到了（`<skill_instructions>` 之后第一行是 `# CTF Web Exploitation`，后面依次是 Prerequisites、Additional Resources 等章节）。
+
+**2) `skill` → name=`brain-bridge`，返回原文：**
+
+```
+Error: skill "brain-bridge" is unknown or no longer available
+```

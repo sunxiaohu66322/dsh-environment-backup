@@ -1,0 +1,12 @@
+{
+  "name": "dsh-model-meter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSH 模型用量 / 成本 / 显卡占用统计（补 token-ledger 未覆盖的 opencode-go2 与 qwen3-8b）",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "at": "2026-11-30T05:34:50.386Z",
+  "node": "v24.21.0",
+  "sections": {
+    "t16": {
+      "tests": [
+        {
+          "name": "基线可解析（locked/adjustable/calibration_rules）",
+          "ok": true
+        },
+        {
+          "name": "CR1 有产物→READY",
+          "ok": true
+        },
+        {
+          "name": "CR1 无产物→REJECT",
+          "ok": true
+        },
+        {
+          "name": "CR2 超时→retryable",
+          "ok": true
+        },
+        {
+          "name": "CR2 权限→needs_human",
+          "ok": true
+        },
+        {
+          "name": "CR2 同方案3次→change_plan",
+          "ok": true
+        },
+        {
+          "name": "CR2 累计5次→needs_human",
+          "ok": true
+        },
+        {
+          "name": "CR2 文件不存在→needs_fix",
+          "ok": true
+        },
+        {
+          "name": "CR2 连接被拒→external",
+          "ok": true
+        },
+        {
+          "name": "CR4 change_plan 触发版本递增 V1→V2",
+          "ok": true
+        },
+        {
+          "name": "CR5 哈希一致→ACCEPT",
+          "ok": true
+        },
+        {
+          "name": "CR5 哈希不一致→VOID",
+          "ok": true
+        },
+        {
+          "name": "CR6 触及locked→major",
+          "ok": true
+        },
+        {
+          "name": "CR6 未触及→minor",
+          "ok": true
+        },
+        {
+          "name": "CR8 无偏离",
+          "ok": true
+        },
+        {
+          "name": "CR8 计划空转3次→偏离",
+          "ok": true
+        },
+        {
+          "name": "CR8 违反约束→偏离",
+          "ok": true
+        },
+        {
+          "name": "CR8 无关任务→偏离",
+          "ok": true
+        },
+        {
+          "name": "未知事件被拒",
+          "ok": true
+        },
+        {
+          "name": "记录型事件不判定",
+          "ok": true
+        },
+        {
+          "name": "指纹稳定",
+          "ok": true
+        },
+        {
+          "name": "指纹随方案变",
+          "ok": true
+        },
+        {
+          "name": "CR7 规划建议与约束冲突被拒",
+          "ok": true
+        }
+      ],
+      "pass": 23,
+      "total": 23
+    },
+    "ports": {
+      "9134": true,
+      "18099": true,
+      "18180": false,
+      "18181": true,
+      "18190": true,
+      "18799": false,
+      "18999": true,
+      "35668": false
+    },
+    "health": {
+      "task18190": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "service": "unified-task-service",
+          "version": "1.1",
+          "port": 18190,
+          "truth_source": "http://127.0.0.1:9134",
+          "ledger": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+          "runs": 68,
+          "artifacts": 17,
+          "upstream": {
+            "status": "ok",
+            "db": true,
+            "dist": true,
+            "port": 9134
+          },
+          "omb_plane_9137": {
+            "ok": false,
+            "error": "<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+          },
+          "schema": "ledger-v1+runs.idem_base+task_meta.assignee"
+        }
+      },
+      "caps18190": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "service": "unified-task-service",
+          "version": "1.1",
+          "truth_source": "http://127.0.0.1:9134",
+          "ledger": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+          "contract": {
+            "execution_completed_neq_accepted": "Run.result 只到 READY(待审核)；DONE 只能 POST /accept 且 actor=human:*",
+            "append_only_runs": "重跑走 /retry → attempt+1 新行，不覆盖旧行",
+            "no_second_task_db": "Task/Project/Event 读写 9134；本库只有 Run/Artifact/audit"
+          },
+          "endpoints": {
+            "GET /api/health": "服务+双上游探活",
+            "GET /api/capabilities": "本清单",
+            "GET /api/statuses": "七态与映射",
+            "GET /api/stats": "按七态/项目/Run/交付物统计",
+            "GET|POST /api/projects": "列/建项目（代理 9134）",
+            "GET /api/projects/{pid}": "项目详情",
+            "GET /api/projects/{pid}/tasks": "项目任务",
+            "POST /api/projects/{pid}/attach": "任务挂到阶段",
+            "POST /api/projects/{pid}/settle": "规划层结算（提议）",
+            "POST /api/projects/{pid}/confirm": "人确认结算（human:*）",
+            "GET|POST /api/tasks": "列/建任务（支持 parent_task_id / project_id / assignee）",
+            "GET|PATCH /api/tasks/{id}": "详情（含 runs/artifacts/events/subtasks）/改",
+            "GET /api/tasks/{id}/tree": "子树",
+            "POST /api/tasks/{id}/assign": "分配执行者",
+            "POST /api/tasks/{id}/progress": "进度/备注/证据回写",
+            "POST /api/tasks/{id}/runs": "开一次执行（防重复派发）",
+            "POST /api/tasks/{id}/retry": "失败后重试（attempt+1）",
+            "POST /api/tasks/{id}/accept": "人验收通过（human:*）",
+            "POST /api/tasks/{id}/reject": "人验收驳回（human:*）",
+            "POST /api/tasks/{id}/confirm": "pending 提议转正（human:*）",
+            "DELETE /api/tasks/{id}": "软删除（human:*）",
+            "POST /api/dispatch/next": "原子领活：待执行 → 开 Run",
+            "GET|PATCH /api/runs/{id}": "Run 详情/回写结果与进度",
+            "POST /api/tasks/{id}/artifacts": "登记交付物（自动算 sha256）",
+            "GET /api/artifacts/{id}/verify": "复核交付物哈希"
+          }
+        }
+      },
+      "board18181": {
+        "status": 200,
+        "body": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">\n<title>AI Team Workspace — 任务看板 v1.1</title>\n<style>\n:"
+      },
+      "omb18999": {
+        "status": 200,
+        "body": {
+          "app": "openmausbot",
+          "version": "0.1.182",
+          "pid": 26516,
+          "static": false,
+          "capabilities": {
+            "guardedMessages": 1,
+            "guardedRequests": 1,
+            "guardedFullAccess": 1,
+            "guardedOnBehalfOf": 1
+          },
+          "box": "off",
+          "doctor": {
+            "at": "2026-11-29T15:18:14.933Z",
+            "version": "0.1.182",
+            "checked": 9,
+            "fixed": [],
+            "problems": [],
+            "thisStart": false
+          }
+        }
+      }
+    },
+    "deps": [
+      {
+        "path": "J:\\dsh-022rc3\\node_modules\\koffi\\package.json",
+        "exists": false
+      },
+      {
+        "path": "J:\\dsh-022rc3\\node_modules\\undici\\package.json",
+        "exists": false
+      },
+      {
+        "path": "J:\\dsh-022rc3\\packages\\web\\web-fetch-http\\node_modules\\undici\\index.js",
+        "exists": true
+      },
+      {
+        "path": "J:\\dsh-022rc3\\packages\\subprocess\\win32-process\\node_modules\\koffi\\package.json",
+        "exists": true
+      }
+    ]
+  }
+}

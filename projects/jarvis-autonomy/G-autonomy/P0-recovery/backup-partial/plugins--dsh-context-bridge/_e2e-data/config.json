@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "port": 9171,
+  "triggers": {
+    "repeatFailure": true,
+    "stall": true,
+    "tokenAnomaly": false,
+    "manual": true
+  },
+  "dataDir": "G:/Users/Administrator/Documents/deepseek-harness/default-workspace/plugins/dsh-context-bridge/_e2e-data"
+}

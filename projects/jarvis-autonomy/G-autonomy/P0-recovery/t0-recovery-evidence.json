@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-30T14:36:28+08:00",
+  "t0": {
+    "package": "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\plugins\\dsh-master-rules",
+    "files": [
+      "package.json(703B)",
+      "lib\\index.js(2285B)",
+      "cordis.patch.yml(421B)"
+    ],
+    "method": "rewritten from scratch against DSH 0.2.3 ctx.systemPrompt.section() public API; original source unrecoverable",
+    "master_md": "I:\\DSHHome-rc3\\MASTER.md 30039B intact",
+    "cli_test": {
+      "runId": "run-mx2w86ec-a2fe3d61fc68",
+      "verdict": "T0_PRESENT",
+      "answer": "1)有 2)「先完成主人明确要求的最小闭环，再做优化和扩展。」 3)有（§0.14 任务闭环优先）"
+    },
+    "desktop_test": "未执行：需重启 DSH Desktop 才会加载新插件；按铁律22 等授权"
+  },
+  "skills_restored": [
+    "archive-experience (7 files, from F:\\Users\\Administrator\\.agents\\skills)"
+  ],
+  "skills_lost": 25,
+  "plugins_lost": 11
+}

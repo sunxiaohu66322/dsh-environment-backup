@@ -4,7 +4,7 @@
 `manifests/file-hashes.json`（只含 repo_path + sha256，验收用）。
 
 基线生成时间：2026-11-30 14:4x（Asia/Shanghai）
-总文件数：**1233**　总体积：**29.29 MB**（30,717,178 字节）
+总文件数：**1573**　总体积：**35.61 MB**（37,336,502 字节）
 
 ---
 
@@ -16,13 +16,14 @@
 | `shared/agent-rules` | rules/ 全部（10 份正文 + `重启许可.py`） | 10 |
 | `shared/common-assets` | scripts/ 6 个 + 家级 cordis.patch.yml、disk-guard.yaml 等 5 个 | 11 |
 | `desktop/profiles/desktop` | cordis.patch.yml（63 KB）、package.json、pnpm-lock.yaml 等 | 5 |
-| `desktop/plugins` | 14 个插件目录 | 763 |
+| `desktop/plugins` | 15 个插件目录 + `_upstream-reference`（16） | 956 |
 | `desktop/skills` | 30 个 skill 目录 | 321 |
 | `desktop/presets` | 5 个 preset + router-laya | 41 |
 | `desktop/models` | settings-legacy.yaml（Provider/路由注册表） | 1 |
 | `cli/configs/acp` | ACP profile 配置层 | 4 |
 | `projects/jarvis` | 任务总清单 + 队列 | 2 |
 | `projects/task-graph` | 任务图谱源码 + web 面板 + xmind | 72 |
+| `projects/jarvis-autonomy` | 真贾维斯 / G-autonomy / T16 目标校准 / OMB 中继 | 147 |
 
 ## 2. 来源分布（origin 字段）
 

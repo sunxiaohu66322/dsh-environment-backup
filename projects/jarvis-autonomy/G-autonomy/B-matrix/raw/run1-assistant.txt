@@ -1,0 +1,177 @@
+以下均为只读回答，未调用任何工具、未写任何文件。
+
+## 1) available_skills 技能目录条数与逐条名称
+
+共 **23 条**（按系统提示词中 `<available_skills>` 的原始顺序与原文名称）：
+
+1. `archive-experience`
+2. `ctf-crypto`
+3. `ctf-forensics`
+4. `ctf-osint`
+5. `ctf-pwn`
+6. `ctf-reverse`
+7. `ctf-web`
+8. `diagnose-windows-sandbox-acl`
+9. `dsh-plugin-register`
+10. `ego-ai-ask`
+11. `exploit-dev-expert`
+12. `exploit-development`
+13. `frida-workflow`
+14. `fuzzing-obstacles`
+15. `libafl`
+16. `libfuzzer`
+17. `offensive-fuzzing`
+18. `offensive-shellcode`
+19. `pentest-ai-agents`
+20. `pentest-ai-killer-automation`
+21. `pentest-toolkit-pro-html`
+22. `pentester-mcp-security-tools`
+23. `shellcode-dev`
+
+## 2) 工具清单中所有以 mcp__ 开头的工具名
+
+共 **105 个**（agent-desktop 67 个 + craft 38 个）。
+
+**mcp__agent-desktop__ 前缀（67 个）：**
+
+1. `mcp__agent-desktop__desktop_batch`
+2. `mcp__agent-desktop__desktop_check`
+3. `mcp__agent-desktop__desktop_clear`
+4. `mcp__agent-desktop__desktop_click`
+5. `mcp__agent-desktop__desktop_clipboard_clear`
+6. `mcp__agent-desktop__desktop_clipboard_get`
+7. `mcp__agent-desktop__desktop_clipboard_set`
+8. `mcp__agent-desktop__desktop_close_app`
+9. `mcp__agent-desktop__desktop_collapse`
+10. `mcp__agent-desktop__desktop_cursor_overlay_disable`
+11. `mcp__agent-desktop__desktop_cursor_overlay_enable`
+12. `mcp__agent-desktop__desktop_dismiss_all_notifications`
+13. `mcp__agent-desktop__desktop_dismiss_notification`
+14. `mcp__agent-desktop__desktop_double_click`
+15. `mcp__agent-desktop__desktop_drag`
+16. `mcp__agent-desktop__desktop_expand`
+17. `mcp__agent-desktop__desktop_find`
+18. `mcp__agent-desktop__desktop_focus`
+19. `mcp__agent-desktop__desktop_focus_window`
+20. `mcp__agent-desktop__desktop_get`
+21. `mcp__agent-desktop__desktop_hover`
+22. `mcp__agent-desktop__desktop_is`
+23. `mcp__agent-desktop__desktop_key_down`
+24. `mcp__agent-desktop__desktop_key_up`
+25. `mcp__agent-desktop__desktop_launch`
+26. `mcp__agent-desktop__desktop_list_apps`
+27. `mcp__agent-desktop__desktop_list_displays`
+28. `mcp__agent-desktop__desktop_list_notifications`
+29. `mcp__agent-desktop__desktop_list_surfaces`
+30. `mcp__agent-desktop__desktop_list_windows`
+31. `mcp__agent-desktop__desktop_maximize`
+32. `mcp__agent-desktop__desktop_minimize`
+33. `mcp__agent-desktop__desktop_mouse_click`
+34. `mcp__agent-desktop__desktop_mouse_down`
+35. `mcp__agent-desktop__desktop_mouse_move`
+36. `mcp__agent-desktop__desktop_mouse_up`
+37. `mcp__agent-desktop__desktop_mouse_wheel`
+38. `mcp__agent-desktop__desktop_move_window`
+39. `mcp__agent-desktop__desktop_notification_action`
+40. `mcp__agent-desktop__desktop_open_system_surface`
+41. `mcp__agent-desktop__desktop_permissions`
+42. `mcp__agent-desktop__desktop_press`
+43. `mcp__agent-desktop__desktop_resize_window`
+44. `mcp__agent-desktop__desktop_restore`
+45. `mcp__agent-desktop__desktop_right_click`
+46. `mcp__agent-desktop__desktop_screenshot`
+47. `mcp__agent-desktop__desktop_scroll`
+48. `mcp__agent-desktop__desktop_scroll_to`
+49. `mcp__agent-desktop__desktop_select`
+50. `mcp__agent-desktop__desktop_session_end`
+51. `mcp__agent-desktop__desktop_session_gc`
+52. `mcp__agent-desktop__desktop_session_list`
+53. `mcp__agent-desktop__desktop_session_start`
+54. `mcp__agent-desktop__desktop_set_value`
+55. `mcp__agent-desktop__desktop_skills_get`
+56. `mcp__agent-desktop__desktop_skills_list`
+57. `mcp__agent-desktop__desktop_skills_path`
+58. `mcp__agent-desktop__desktop_snapshot`
+59. `mcp__agent-desktop__desktop_status`
+60. `mcp__agent-desktop__desktop_toggle`
+61. `mcp__agent-desktop__desktop_trace_export`
+62. `mcp__agent-desktop__desktop_trace_show`
+63. `mcp__agent-desktop__desktop_triple_click`
+64. `mcp__agent-desktop__desktop_type`
+65. `mcp__agent-desktop__desktop_uncheck`
+66. `mcp__agent-desktop__desktop_version`
+67. `mcp__agent-desktop__desktop_wait`
+
+**mcp__craft__ 前缀（38 个）：**
+
+68. `mcp__craft__assets_image_generate`
+69. `mcp__craft__assets_model_generate`
+70. `mcp__craft__core_action_approve`
+71. `mcp__craft__core_archive_extract`
+72. `mcp__craft__core_archive_show`
+73. `mcp__craft__core_archives_compare`
+74. `mcp__craft__core_brief_write`
+75. `mcp__craft__core_evidence_browse`
+76. `mcp__craft__core_evidence_export`
+77. `mcp__craft__core_evidence_import`
+78. `mcp__craft__core_evidence_show`
+79. `mcp__craft__core_feature_find`
+80. `mcp__craft__core_finding_edit`
+81. `mcp__craft__core_finding_record`
+82. `mcp__craft__core_handoff_write`
+83. `mcp__craft__core_hypothesis_record`
+84. `mcp__craft__core_hypothesis_update`
+85. `mcp__craft__core_investigation_show`
+86. `mcp__craft__core_journal_read`
+87. `mcp__craft__core_overview_show`
+88. `mcp__craft__core_person_ask`
+89. `mcp__craft__core_plan_update`
+90. `mcp__craft__core_report_save`
+91. `mcp__craft__core_report_write`
+92. `mcp__craft__core_session_show`
+93. `mcp__craft__core_target_close`
+94. `mcp__craft__core_target_open`
+95. `mcp__craft__core_target_select`
+96. `mcp__craft__core_target_triage`
+97. `mcp__craft__core_targets_list`
+98. `mcp__craft__core_unknown_add`
+99. `mcp__craft__core_unknown_edit`
+100. `mcp__craft__core_unknown_verify`
+101. `mcp__craft__core_unknowns_show`
+102. `mcp__craft__enable_toolset`
+103. `mcp__craft__list_toolsets`
+104. `mcp__craft__native_function_study`
+105. `mcp__craft__rebuild_check`
+
+## 3) 浏览器控制类工具
+
+**严格意义上的浏览器控制工具：无** —— 没有任何工具名称含 `browser` / `navigate`，也没有任何工具描述是"打开网页"。
+
+按你给的宽松判据（名称或描述含 browser / navigate / 打开网页 / 截图），**沾到"截图"的只有 1 个**：
+
+- `mcp__agent-desktop__desktop_screenshot` —— 描述为"Take a PNG screenshot of an application window"，**截的是桌面应用窗口，不是浏览器页面，不能导航或操作网页**。
+
+另有两处只是**字符串提及**、并非浏览器工具：
+
+- `mcp__craft__enable_toolset` —— 其 `toolset` 枚举值里含 `"browser"`（需显式启用后才会出现网页类工具，当前未启用）。
+- `mcp__craft__list_toolsets` —— 描述中提到 web / Electron 分组，同样只是元信息。
+
+结论：当前工具清单里**没有可直接 navigate / 打开网页 / 操作页面 DOM 的浏览器工具**；系统提示词的 AGENTS.md 规定网页动作须走 `ego-browser`（该命令不在我的 mcp 工具清单内）。
+
+## 4) 关于"第 0 层级 · 主人铁律"与"任务闭环优先"
+
+- 标题为 **"第 0 层级 · 主人铁律"** 的段落：**看不到**。提示词里没有这个标题。
+  最接近的原文（最多两行，来自 AGENTS.md）：
+  > `> ## ⚠️ 第 0 层级不在本文件里`
+  > `主人的**个性化设定与不可改铁律**在 $DSH_HOME\MASTER.md（第 0 层级）`
+- 字符串 **"任务闭环优先"**：**看不到**。全文没有出现这五个字（相关表述只有"MVP 闭环""四步闭环""一条交付主线"，均非该词）。
+
+## 5) 注入的是哪个 AGENTS.md
+
+注入的是 **`$DSH_HOME/AGENTS.md`**（即 `$DSH_HOME` 环境变量指向目录下的 AGENTS.md，不是工作区 `work` 目录里的文件）。
+
+可见的字节数线索（来自 system-reminder 原文）：
+
+> `Workspace instruction budget 65536 bytes: truncated $DSH_HOME/AGENTS.md from 65326 to 65123 bytes`
+
+即：原始 **65326 字节**，在 **65536 字节**预算下被截断到 **65123 字节**（截掉约 203 字节，尾部内容不完整——可见正文在"第五部分 · 子代理通道分派"处断开）。提示词内还写明该文件自称"第 1 层级"，第 0 层级在 `$DSH_HOME\MASTER.md`。
