@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "candidates": {
+    "isobook-01|97": {
+      "schema": 1,
+      "book": "isobook-01",
+      "chapter": 97,
+      "planHash": "c74c669b2bae22b7",
+      "createdAt": "2026-11-09T16:53:50.845Z",
+      "status": "applied",
+      "versions": {
+        "serviceVersion": "1.0.0",
+        "ruleVersion": "0e8c340b2cb0a5ad"
+      },
+      "request": [
+        {
+          "book": "isobook-01",
+          "chapter": 97,
+          "scene": 1,
+          "facts": {
+            "type": "full",
+            "rel": "couple",
+            "stage": "已确立",
+            "where": "私密",
+            "temp": 2,
+            "goal": "给满足",
+            "level": 2,
+            "baseline": "W1",
+            "witness": "none",
+            "time": "normal",
+            "crowd": "solo",
+            "exp": "closed",
+            "dark": "normal",
+            "pain": "none",
+            "partner": "none",
+            "era": "modern"
+          },
+          "locked": [
+            "type",
+            "rel",
+            "stage",
+            "where",
+            "temp",
+            "goal",
+            "level",
+            "baseline",
+            "witness",
+            "time",
+            "crowd",
+            "exp",
+            "dark",
+            "pain",
+            "partner",
+            "era"
+          ],
+          "preferences": [],
+          "unknown": [],
+          "forbidden": [],
+          "force_new": false,
+          "events": "preview"
+        }
+      ],
+      "scenes": [
+        {
+          "sceneIndex": 1,
+          "tag": "V1实用接通",
+          "request": {
+            "book": "isobook-01",
+            "chapter": 97,
+            "scene": 1,
+            "facts": {
+              "type": "full",
+              "rel": "couple",
+              "stage": "已确立",
+              "where": "私密",
+              "temp": 2,
+              "goal": "给满足",
+              "level": 2,
+              "baseline": "W1",
+              "witness": "none",
+              "time": "normal",
+              "crowd": "solo",
+              "exp": "closed",
+              "dark": "normal",
+              "pain": "none",
+              "partner": "none",
+              "era": "modern"
+            },
+            "locked": [
+              "type",
+              "rel",
+              "stage",
+              "where",
+              "temp",
+              "goal",
+              "level",
+              "baseline",
+              "witness",
+              "time",
+              "crowd",
+              "exp",
+              "dark",
+              "pain",
+              "partner",
+              "era"
+            ],
+            "preferences": [],
+            "unknown": [],
+            "forbidden": [],
+            "force_new": false,
+            "events": "preview"
+          },
+          "fingerprint": "699903d74cc4d810",
+          "identityStatus": "computed",
+          "skeletonId": "pov_switch",
+          "skeleton": {
+            "id": "pov_switch",
+            "name": "视角切换",
+            "level": "A",
+            "one_line": "中途换到另一个人眼里，让信息差变成张力。",
+            "beats": [
+              "前半段在一个人的视角里，只给他知道的事",
+              "切换点必须是一个动作（她抬手 / 他睁眼），不是一段解释",
+              "后半段立刻暴露前半段藏起来的那件事",
+              "结尾停在知道得更多的那个人身上"
+            ],
+            "negative": "换视角只是为了写更多细节 —— 那不用换，一个视角也能写。",
+            "fit_when": [
+              "两人各怀心事",
+              "一方在演戏",
+              "误会即将戳破"
+            ],
+            "avoid_when": [
+              "关系简单且彼此透明"
+            ]
+          },
+          "shape": {
+            "单场篇幅原文": "1800-3000 字（基线 W1 系数 1.0）",
+            "篇幅系数": 1,
+            "强度档": 2,
+            "强度名": "完整",
+            "禁止": [
+              "全程单向（只进不出）",
+              "只有对话没有过程",
+              "只有呻吟没有信息"
+            ],
+            "说明": "本字段是「这一场镜头」的篇幅，不等于整章字数；整章字数由 LINK OS 决定"
+          },
+          "inputs": {
+            "values": {
+              "type": "full",
+              "rel": "couple",
+              "stage": "已确立",
+              "where": "私密",
+              "temp": 2,
+              "goal": "给满足",
+              "level": 2,
+              "baseline": "W1",
+              "witness": "none",
+              "time": "normal",
+              "crowd": "solo",
+              "exp": "closed",
+              "dark": "normal",
+              "pain": "none",
+              "partner": "none",
+              "era": "modern"
+            },
+            "origin": {
+              "type": "locked",
+              "rel": "locked",
+              "stage": "locked",
+              "where": "locked",
+              "temp": "locked",
+              "goal": "locked",
+              "level": "locked",
+              "baseline": "locked",
+              "witness": "locked",
+              "time": "locked",
+              "crowd": "locked",
+              "exp": "locked",
+              "dark": "locked",
+              "pain": "locked",
+              "partner": "locked",
+              "era": "locked"
+            },
+            "locked": [
+              "type",
+              "rel",
+              "stage",
+              "where",
+              "temp",
+              "goal",
+              "level",
+              "baseline",
+              "witness",
+              "time",
+              "crowd",
+              "exp",
+              "dark",
+              "pain",
+              "partner",
+              "era"
+            ],
+            "preferences": [],
+            "unknown": [],
+            "forbidden": []
+          },
+          "origin": {
+            "type": "locked",
+            "rel": "locked",
+            "stage": "locked",
+            "where": "locked",
+            "temp": "locked",
+            "goal": "locked",
+            "level": "locked",
+            "baseline": "locked",
+            "witness": "locked",
+            "time": "locked",
+            "crowd": "locked",
+            "exp": "locked",
+            "dark": "locked",
+            "pain": "locked",
+            "partner": "locked",
+            "era": "locked"
+          },
+          "scenePlan": null,
+          "planText": null,
+          "warnings": [],
+          "conflicts": [],
+          "unknown": []
+        }
+      ],
+      "semantics": {
+        "preferences": "第一版无软偏好权重：只记录来源，不参与加权",
+        "forbidden": "只能阻止显式给值；对未给值走默认的字段不能可靠阻止",
+        "commit": "第一版不调用 events=commit；骨架历史由本插件状态文件维护",
+        "socket": "未集成 /api/socket/*"
+      },
+      "appliedAt": "2026-11-09T16:53:50.908Z",
+      "approvedAt": "2026-11-09T16:53:51.850Z",
+      "approvedBy": "YG-V1-local-test",
+      "approvalFile": "I:\\DSHHome\\scene9136\\approvals\\isobook-01-ch97.approved.json",
+      "appliedFiles": [
+        "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\_WriterX升级-阶段0.5-20261109\\_iso\\scene9136\\_isobooks\\isobook-01\\story\\focus\\ch97.brief.md",
+        "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\_WriterX升级-阶段0.5-20261109\\_iso\\scene9136\\_isobooks\\isobook-01\\story\\focus\\ch97.focus.md",
+        "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\_WriterX升级-阶段0.5-20261109\\_iso\\scene9136\\_isobooks\\isobook-01\\story\\brief.md",
+        "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\_WriterX升级-阶段0.5-20261109\\_iso\\scene9136\\_isobooks\\isobook-01\\story\\current_focus.md"
+      ]
+    }
+  },
+  "skeletons": [
+    {
+      "book": "isobook-01",
+      "chapter": 97,
+      "scene": 1,
+      "skeletonId": "pov_switch",
+      "adoptedAt": "2026-11-09T16:53:50.908Z"
+    }
+  ],
+  "revisions": [
+    {
+      "at": "2026-11-09T16:53:50.845Z",
+      "action": "validated",
+      "book": "isobook-01",
+      "chapter": 97,
+      "planHash": "c74c669b2bae22b7"
+    },
+    {
+      "at": "2026-11-09T16:53:50.908Z",
+      "action": "applied",
+      "book": "isobook-01",
+      "chapter": 97,
+      "planHash": "c74c669b2bae22b7",
+      "backups": [
+        "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\_WriterX升级-阶段0.5-20261109\\_iso\\scene9136\\_isobooks\\isobook-01\\story\\brief.md.bak-scene9136-20261109T165350",
+        "G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\_WriterX升级-阶段0.5-20261109\\_iso\\scene9136\\_isobooks\\isobook-01\\story\\current_focus.md.bak-scene9136-20261109T165350"
+      ]
+    }
+  ]
+}

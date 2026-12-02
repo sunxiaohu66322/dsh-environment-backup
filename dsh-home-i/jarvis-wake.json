@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "items": [],
+  "last": {
+    "id": "w-8170f320",
+    "dueAt": "2026-11-29T17:35:14.977Z",
+    "firedAt": "2026-11-29T17:35:15.007Z",
+    "sessionId": "session-027bf0e8-359a-402e-968e-70da2e532a65",
+    "title": "novel-rag 索引完成检查",
+    "ok": true,
+    "error": ""
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "accounts": [
+    {
+      "id": "trae-cb37c0be",
+      "provider": "trae",
+      "nickname": "186******88",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_CB37C0BE",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795846916912
+    },
+    {
+      "id": "trae-55073a78",
+      "provider": "trae",
+      "nickname": "191******81",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_55073A78",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795846916927
+    },
+    {
+      "id": "zcode-ec31cc91",
+      "provider": "zcode",
+      "nickname": "zcode-ec31cc91",
+      "enabled": true,
+      "credentialRef": "ZCODE_ACCOUNT_EC31CC91",
+      "createdAt": 1795756051167,
+      "refreshable": true
+    },
+    {
+      "id": "minimax-3e30588b",
+      "provider": "minimax",
+      "nickname": "minimax-3e30588b",
+      "enabled": true,
+      "credentialRef": "MINIMAX_ACCOUNT_3E30588B",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795776632440
+    },
+    {
+      "id": "qoder-8979078e",
+      "provider": "qoder",
+      "nickname": "qoder-8979078e",
+      "enabled": true,
+      "credentialRef": "QODER_ACCOUNT_8979078E",
+      "createdAt": 1795756051167,
+      "refreshable": true
+    },
+    {
+      "id": "qodercn-f50ae6b5",
+      "provider": "qodercn",
+      "nickname": "qodercn-f50ae6b5",
+      "enabled": true,
+      "credentialRef": "QODERCN_ACCOUNT_F50AE6B5",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1798285184000
+    },
+    {
+      "id": "trae-9cd92aa8",
+      "provider": "trae",
+      "nickname": "177******62",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_9CD92AA8",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795846916922
+    },
+    {
+      "id": "loomy-640021d8",
+      "provider": "loomy",
+      "nickname": "loomy-640021d8",
+      "enabled": true,
+      "credentialRef": "LOOMY_ACCOUNT_640021D8",
+      "createdAt": 1795756051167,
+      "refreshable": true
+    },
+    {
+      "id": "trae-0441029f",
+      "provider": "trae",
+      "nickname": "193******57",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_0441029F",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795846916914
+    },
+    {
+      "id": "cline-56b81277",
+      "provider": "cline",
+      "nickname": "cline-56b81277",
+      "enabled": true,
+      "credentialRef": "CLINE_ACCOUNT_56B81277",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795759652000
+    },
+    {
+      "id": "qodercn-24c23e66",
+      "provider": "qodercn",
+      "nickname": "qodercn-24c23e66",
+      "enabled": true,
+      "credentialRef": "QODERCN_ACCOUNT_24C23E66",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1798285184000
+    },
+    {
+      "id": "raccoon-79ea10cd",
+      "provider": "raccoon",
+      "nickname": "RaccoonAiden (0670)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_79EA10CD",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795934956000
+    },
+    {
+      "id": "trae-52e60d60",
+      "provider": "trae",
+      "nickname": "166******52",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_52E60D60",
+      "createdAt": 1795756051167,
+      "refreshable": false
+    },
+    {
+      "id": "trae-f91d93fc",
+      "provider": "trae",
+      "nickname": "193******70",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_F91D93FC",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1795846916927
+    },
+    {
+      "id": "raccoon-a1582408",
+      "provider": "raccoon",
+      "nickname": "RaccoonZoey (2388)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_A1582408",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796111606000
+    },
+    {
+      "id": "raccoon-cdbe0535",
+      "provider": "raccoon",
+      "nickname": "RaccoonSophia (6557)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_CDBE0535",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796111812000
+    },
+    {
+      "id": "raccoon-d6aa1d92",
+      "provider": "raccoon",
+      "nickname": "RaccoonEmma (7852)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_D6AA1D92",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796126857000
+    },
+    {
+      "id": "raccoon-3e64fa8b",
+      "provider": "raccoon",
+      "nickname": "RaccoonDavid (4362)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_3E64FA8B",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796127292000
+    },
+    {
+      "id": "raccoon-fb66d7fe",
+      "provider": "raccoon",
+      "nickname": "RaccoonMadison (5503)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_FB66D7FE",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796289307000
+    },
+    {
+      "id": "raccoon-b02feba1",
+      "provider": "raccoon",
+      "nickname": "RaccoonEmma (8296)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_B02FEBA1",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796440724000
+    },
+    {
+      "id": "raccoon-c7511bc9",
+      "provider": "raccoon",
+      "nickname": "RaccoonIsabella (7863)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_C7511BC9",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796440764000
+    }
+  ],
+  "disabledModels": {},
+  "loomyPermanentLocked": false,
+  "gatewayEnabled": true,
+  "providerOrder": []
+}

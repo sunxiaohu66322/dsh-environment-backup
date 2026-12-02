@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "accounts": [
+    {
+      "botId": "wx_0481f9a46a5526484d5bbdfa",
+      "accountId": "94ba806ff706@im.bot",
+      "tokenRef": "DSH_WEIXIN_BOT_TOKEN_0481F9A46A5526484D5BBDFA",
+      "ownerUserId": "o9cq809X08_NvriqirYWT6IcCosw@im.wechat",
+      "baseUrl": "https://ilinkai.weixin.qq.com/",
+      "createdAt": "2026-11-12T11:39:24.537Z",
+      "connectedAt": "2026-11-12T11:39:24.537Z"
+    }
+  ]
+}

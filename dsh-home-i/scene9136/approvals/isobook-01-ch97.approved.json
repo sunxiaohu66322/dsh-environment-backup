@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "book": "isobook-01",
+  "chapter": 97,
+  "planHash": "c74c669b2bae22b7",
+  "approvedAt": "2026-11-09T16:53:51.850Z",
+  "approvedBy": "YG-V1-local-test",
+  "via": "manual:确认.py equivalent"
+}

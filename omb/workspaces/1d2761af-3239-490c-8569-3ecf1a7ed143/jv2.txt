@@ -1,0 +1,32 @@
+﻿BEGIN 2026-12-01T16:36:52
+=== STOP MY EARLIER LONG-RUNNING SCRIPT ===
+none
+=== CLEAN STRAY CMD (run-loop.bat) ===
+kill_cmd=11396
+=== PORT BEFORE ===
+free_before
+=== BACKUP ===
+backup=G:\Users\Administrator\Documents\deepseek-harness\default-workspace\真贾维斯\jarvis-view\start-hidden.vbs.bak-20261201-163711 exists=True
+=== WRITE NEW VBS ===
+written ok, size=572 mtime=2026-12-01T16:37:11
+=== START ===
+wscript_pid=63220
+=== PORT AFTER ===
+listen pid=21368 name=node
+=== NODE jarvis-view ===
+node_pid=21368 cmd="C:\Program Files\nodejs\node.exe"  "G:\Users\Administrator\Documents\deepseek-harness\default-workspace\真贾维斯\jarvis-view\server.mjs" 
+=== PING_BEGIN ===
+{"ok":true,"pid":21368,"uptimeSec":20}
+=== PING_END ===
+=== STATE_BEGIN ===
+{"updated":"2026-12-01T16:35:00+08:00","now":"搭建运行视图独立门户（19200）","bots":[{"name":"参谋长","role":"主思考 · 主秘书","status":"running","doing":"设计并搭运行视图独立服务","id":"self"},{"name":"电脑操作员","role":"桌面 / 文件 / 终端执行","status":"idle","doing":"待派活","id":"1d2761af"},{"name":"小贾维斯","role":"分身 · 只推演不决策","status":"idle","doing":"待召唤","id":"321d17c0"}],"tasks":[{"id":1,"title":"部门名改中文：建「总参部」，全部机器人迁入","status":"done","owner":"我","progress":100},{"id":2,"title":"清理早期测试机器人 7 个、房间与项目文件夹","status":"done","owner":"我","progress":100},{"id":3,"title":"机器人改中文名：DSHCI → 电脑操作员","status":"done","owner":"我","progress":100},{"id":4,"title":"建错题词库（语音输入纠错，查不到就问）","status":"done","owner":"我","progress":100},{"id":5,"title":"叠加型任务分派与进度机制","status":"done","owner":"我","progress":100},{"id":6,"title":"记忆体系调查 + 融合方案（三层漏斗）","status":"done","owner":"我","progress":100},{"id":7,"title":"派电脑操作员跑一次最小实机任务，验证真能操作电脑","status":"todo","owner":"未派","progress":0,"note":"等主人一句话"},{"id":8,"title":"记忆三层读通：知识库 9150 + 101 检索通道实测可用","status":"done","owner":"我","progress":100},{"id":9,"title":"旧版运行视图补完（OMB 内）","status":"todo","owner":"我","progress":0,"note":"被 #14 取代，只保留历史记录"},{"id":10,"title":"建分身「小贾维斯」：只推演、对抗审阅","status":"done","owner":"我","progress":100},{"id":11,"title":"运行视图第一刀切哪块","status":"done","owner":"我","progress":100,"note":"已定：树状任务表 + 真实时动态"},{"id":12,"title":"101 补 858 条嵌入积压（补完最近记录才搜得到）","status":"waiting","owner":"我","progress":0,"note":"等主人一句话"},{"id":13,"title":"我的定稿事实落回 Obsidian 库的固定路径","status":"todo","owner":"我","progress":0},{"id":14,"title":"运行视图独立门户（19200）：脱离 OMB，第二块屏常驻","status":"running","owner":"我","progress":45,"added":"2026-12-01T16:30:00+08:00","children":[{"id":"14-1","title":"独立 node 服务 19200，零依赖，不经过 OMB","status":"done","progress":100},{"id":"14-2","title":"状态文件 + 文件变更推送（SSE），不轮询造假","status":"done","progress":100},{"id":"14-3","title":"树状任务表：状态色、进度条、谁在做、已跑多久","status":"running","progress":70},{"id":"14-4","title":"开机自启 + 崩溃自拉（隐藏窗口，不打扰）","status":"running","progress":60},{"id":"14-5","title":"真实账本联动（18190 未起，先标「账本未连线」不假装）","status":"todo","progress":0}]}],"__meta":{"stateMtime":"2026-12-01T08:27:14.292Z","serverStart":"2026-12-01T08:37:12.282Z","uptimeSec":20}}
+=== STATE_END ===
+state_len=2164
+state_parse=ok
+has_tasks=True
+has_bots=True
+tasks_count=14
+bots_count=3
+=== LOG TAIL ===
+[jarvis-view] http://127.0.0.1:19200  pid=21368
+DONE

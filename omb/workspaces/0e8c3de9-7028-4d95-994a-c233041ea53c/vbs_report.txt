@@ -1,0 +1,28 @@
+--- 行号 ---
+  1| ' 无窗启动：小浣熊积水面板（本机端口 19487）
+  2| ' 已在跑就退出，不重复起第二个
+  3| Dim sh, fso, here, py, script
+  4| Set sh = CreateObject("WScript.Shell")
+  5| Set fso = CreateObject("Scripting.FileSystemObject")
+  6| here = fso.GetParentFolderName(WScript.ScriptFullName)
+  7| py = "F:\pyenvs\douyin\Scripts\python.exe"
+  8| script = here & "\server.py"
+  9| 
+ 10| ' 探活：能连上就说明已经在跑
+ 11| On Error Resume Next
+ 12| Dim http
+ 13| Set http = CreateObject("MSXML2.XMLHTTP")
+ 14| http.Open "GET", "http://127.0.0.1:19487/api/health", False
+ 15| http.Send
+ 16| If Err.Number = 0 And http.Status = 200 Then
+ 17|   WScript.Quit 0
+ 18| End If
+ 19| Err.Clear
+ 20| On Error GoTo 0
+ 21| 
+ 22| sh.CurrentDirectory = here
+ 23| sh.Run """" & py & """ """ & script & """", 0, False
+ 24| 
+
+--- 19487 端口 ---
+19487 = OPEN

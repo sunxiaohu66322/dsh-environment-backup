@@ -1,0 +1,42 @@
+{
+  "schema": "channel-pack/auto-checkin/v1",
+  "enabled": true,
+  "lastDate": "2026-11-27",
+  "lastResult": "5 个渠道：6 个账号领取成功（+900积分），1 个今天已领，2 个失败，3 个渠道不支持签到",
+  "lastAt": 1795710986581,
+  "channels": [
+    {
+      "provider": "cline",
+      "text": "无签到接口"
+    },
+    {
+      "provider": "loomy",
+      "text": "1 个今天已领"
+    },
+    {
+      "provider": "minimax",
+      "text": "1 个 +400积分"
+    },
+    {
+      "provider": "qoder",
+      "text": "1 个失败"
+    },
+    {
+      "provider": "qodercn",
+      "text": "2 个未开启"
+    },
+    {
+      "provider": "raccoon",
+      "text": "无签到接口"
+    },
+    {
+      "provider": "trae",
+      "text": "5 个 +500积分，1 个失败"
+    },
+    {
+      "provider": "zcode",
+      "text": "需手动签到"
+    }
+  ],
+  "dismissedRunAt": 0
+}

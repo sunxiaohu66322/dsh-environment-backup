@@ -1,0 +1,206 @@
+﻿{
+    "openaiCompat":  {
+                         "url":  "https://opencode.ai/inference/go/v1",
+                         "model":  "raccoon/sn-deepseek-v4-1-flash-1017",
+                         "apiKey":  "REDACTED_SECRET"
+                     },
+    "instances":  {
+                      "grok":  {
+                                   "driver":  "grokAgent"
+                               },
+                      "kimi":  {
+                                   "driver":  "kimiAgent"
+                               },
+                      "droid":  {
+                                    "driver":  "droidAgent"
+                                },
+                      "cursor":  {
+                                     "driver":  "cursorAgent"
+                                 },
+                      "githubCopilot":  {
+                                            "driver":  "copilotAgent"
+                                        },
+                      "commandCode":  {
+                                          "driver":  "commandCodeAgent"
+                                      },
+                      "kiro":  {
+                                   "driver":  "kiroAgent"
+                               },
+                      "devin":  {
+                                    "driver":  "devinAgent"
+                                },
+                      "claude":  {
+                                     "driver":  "claudeAgent"
+                                 },
+                      "codex":  {
+                                    "driver":  "codex"
+                                },
+                      "chatgpt":  {
+                                      "driver":  "codex",
+                                      "displayName":  "ChatGPT plan"
+                                  },
+                      "antigravity":  {
+                                          "driver":  "antigravityAgent"
+                                      },
+                      "opencodeGo":  {
+                                         "driver":  "opencodeGo"
+                                     },
+                      "openaiCompat":  {
+                                           "driver":  "openai-compat"
+                                       },
+                      "mistral":  {
+                                      "driver":  "mistral"
+                                  },
+                      "mistralVibe":  {
+                                          "driver":  "mistralVibeAgent"
+                                      },
+                      "cerebras":  {
+                                       "driver":  "cerebras"
+                                   },
+                      "groq":  {
+                                   "driver":  "groq"
+                               },
+                      "greenference":  {
+                                           "driver":  "greenference"
+                                       },
+                      "modelgo":  {
+                                      "driver":  "modelgo"
+                                  },
+                      "meta":  {
+                                   "driver":  "meta"
+                               },
+                      "deepseek":  {
+                                       "driver":  "deepseekAgent",
+                                       "config":  {
+                                                      "cli":  "node \"J:/dsh-022rc3/apps/cli/lib/bin.js\" --patch \"D:/DSH_Cache/cache/tmp/team-workspace-v2/B-cli/patches/generated/model.patch.yml\""
+                                                  }
+                                   },
+                      "museCode":  {
+                                       "driver":  "museCode"
+                                   },
+                      "openai":  {
+                                     "driver":  "openai-compat",
+                                     "displayName":  "OpenAI",
+                                     "icon":  {
+                                                  "kind":  "preset",
+                                                  "preset":  "openai"
+                                              },
+                                     "access":  "api"
+                                 },
+                      "claudeApi":  {
+                                        "driver":  "claudeAgent",
+                                        "displayName":  "Claude (API key)",
+                                        "icon":  {
+                                                     "kind":  "preset",
+                                                     "preset":  "anthropic"
+                                                 },
+                                        "access":  "api"
+                                    },
+                      "xaiApi":  {
+                                     "driver":  "grok",
+                                     "displayName":  "xAI",
+                                     "icon":  {
+                                                  "kind":  "preset",
+                                                  "preset":  "xai"
+                                              },
+                                     "access":  "api"
+                                 },
+                      "openrouter":  {
+                                         "driver":  "openai-compat",
+                                         "displayName":  "OpenRouter",
+                                         "icon":  {
+                                                      "kind":  "preset",
+                                                      "preset":  "openrouter"
+                                                  },
+                                         "access":  "api"
+                                     },
+                      "qwen":  {
+                                   "driver":  "qwenAgent"
+                               },
+                      "hermes":  {
+                                     "driver":  "hermesAgent"
+                                 },
+                      "cline":  {
+                                    "driver":  "clineAgent"
+                                },
+                      "pi":  {
+                                 "driver":  "piAgent"
+                             },
+                      "omp":  {
+                                  "driver":  "ompAgent"
+                              },
+                      "openai-compat-7126867d-a888-427a-b567-c37c9c19ee56":  {
+                                                                                 "driver":  "openai-compat",
+                                                                                 "displayName":  "opencode0",
+                                                                                 "access":  "api",
+                                                                                 "config":  {
+                                                                                                "key":  "REDACTED_SECRET",
+                                                                                                "url":  "http://127.0.0.1:18999/v1",
+                                                                                                "managedModels":  [
+                                                                                                                      "deepseek-v4.1-flash"
+                                                                                                                  ]
+                                                                                            }
+                                                                             }
+                  },
+    "imageGen":  {
+
+                 },
+    "onboarding":  {
+                       "completedAt":  "2026-12-01T04:59:50.284Z",
+                       "version":  1,
+                       "hintsSeen":  [
+                                         "met-chief-v1",
+                                         "grok-move-2026-11",
+                                         "github-star-dismissed",
+                                         "modelgo-offer-2026-12"
+                                     ]
+                   },
+    "profile":  {
+                    "aboutMe":  "- 2026-12-01 · learned by MausBot · The person cannot read English and wants names such as department names to be in Chinese.\n- 2026-12-01 · learned by 贾维斯 · 用户用语音输入沟通，识别常出错；遇到莫名其妙或不通顺的英文/词汇时，应先查错题词库，查不到就问一句确认，绝不自己编一个含义继续做。\n- 2026-12-01 · learned by 贾维斯 · 用户的任务是叠加型的：交代新任务时旧任务照旧继续做，不停、不替换；只有他明说要改或停才动旧的，新任务排进任务进度或派子机器人并行。\n- 2026-12-01 · learned by 贾维斯 · 他最反感 AI 迎合：禁止顺着他的话往下说。要求以事实和证据为依据独立判断，他说的不对就明确指出错在哪，不好就否定，不确定就直说，不许和稀泥。回复里凡是我实际查过的，要说明查到什么；凡是我没查到的，要说没查到，不许把推测写成结论。\n- 2026-12-02 · learned by 贾维斯 · 汇报一律用大白话讲，不用技术词。主人是不懂代码的电商老板：文件夹说「仓库货架」、配置说「开工清单」、技能说「会干的本事」、插件说「配的工具」。每条汇报先给结论，再给依据。"
+                },
+    "mcpServers":  {
+                       "files":  {
+                                     "command":  "C:\\Program Files\\nodejs\\npx.cmd",
+                                     "args":  [
+                                                  "-y",
+                                                  "@modelcontextprotocol/server-filesystem",
+                                                  "C:\\",
+                                                  "D:\\",
+                                                  "E:\\",
+                                                  "F:\\",
+                                                  "G:\\",
+                                                  "I:\\"
+                                              ],
+                                     "env":  {
+
+                                             },
+                                     "enabled":  true
+                                 },
+                       "cmd":  {
+                                   "command":  "C:\\Program Files\\nodejs\\npx.cmd",
+                                   "args":  [
+                                                "-y",
+                                                "mcp-server-commands"
+                                            ],
+                                   "env":  {
+
+                                           },
+                                   "enabled":  true
+                               },
+                       "ego":  {
+                                   "command":  "C:\\Program Files\\nodejs\\npx.cmd",
+                                   "args":  [
+                                                "-y",
+                                                "chrome-devtools-mcp@1.14.0",
+                                                "--browserUrl",
+                                                "http://127.0.0.1:9224",
+                                                "--backgroundNewPages",
+                                                "--no-usage-statistics"
+                                            ],
+                                   "env":  {
+                                               "CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS":  "true"
+                                           },
+                                   "enabled":  true
+                               }
+                   }
+}

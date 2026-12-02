@@ -14,7 +14,7 @@
     "opencode-go": {
       "baseURL": "https://opencode.ai/zen/go/v1",
       "model": "deepseek-v4.1-flash",
-      "apiKey": "oc_sk_0a6d694961c5_gIc9JI09Dnbvynn5mN_yettmZ-_G65mm",
+      "apiKey": "REDACTED_SECRET",
       "extraHeaders": {
         "x-opencode-session": "dsh-w1-stable-session"
       },

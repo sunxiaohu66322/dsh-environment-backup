@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "principals": [
+    {
+      "id": "principal-local-ced09353-033d-41d6-ac02-442bb8de5938",
+      "kind": "local-profile",
+      "createdAt": 1789112211106
+    }
+  ],
+  "devices": [],
+  "grants": [],
+  "sessions": [
+    {
+      "sessionId": "session-8f1a00cf-f799-464b-8d84-e8130fa4757c",
+      "createdByPrincipalId": "principal-local-ced09353-033d-41d6-ac02-442bb8de5938",
+      "createdAt": 1789112212085,
+      "updatedAt": 1789112212618
+    },
+    {
+      "sessionId": "session-e2e76d95-fcd9-42cc-9013-73f141a4bc4f",
+      "createdByPrincipalId": "principal-local-ced09353-033d-41d6-ac02-442bb8de5938",
+      "createdAt": 1789119626612,
+      "updatedAt": 1789119626634
+    },
+    {
+      "sessionId": "session-91160642-d0f5-4b6b-93f8-96c28938f0e0",
+      "createdByPrincipalId": "principal-local-ced09353-033d-41d6-ac02-442bb8de5938",
+      "createdAt": 1789119716403,
+      "updatedAt": 1789119716415
+    },
+    {
+      "sessionId": "session-0f6a44fd-cd1c-4ed8-b8f4-cd1a03d7d270",
+      "createdByPrincipalId": "principal-local-ced09353-033d-41d6-ac02-442bb8de5938",
+      "createdAt": 1789119785981,
+      "updatedAt": 1789119785994
+    },
+    {
+      "sessionId": "session-06c465ca-7de9-4e0a-a137-ae21aa62bec1",
+      "createdByPrincipalId": "principal-local-ced09353-033d-41d6-ac02-442bb8de5938",
+      "createdAt": 1789135149453,
+      "updatedAt": 1789135149470
+    }
+  ]
+}

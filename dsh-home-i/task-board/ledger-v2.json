@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 4,
+  "revision": 73,
+  "tasks": [
+    {
+      "id": "e65e1068-7595-458b-9c77-3a909d1e52b7",
+      "title": "电脑中有一套 loopx To Do 系统，它是做任务管理的，就是会把派发的任务从开始聊的时候就会 给，把任务拆分的很详细，然后有个记录本到数据库里。就是让 agent 做一条划掉一条，按计划进度来，这样省的老是任务跑偏，然后任务失忆之类的。这套系统之前是给 CodeX 使用，还有，反正我电脑里其他的软件它都布置过。现在要 DSH 捡起来，改装，然后给他自己用",
+      "description": "电脑中有一套 L O O P X To Do 系统，它是做任务管理的，就是会把派发的任务从开始聊的时候就会 给，把任务拆分的很详细，然后有个记录本到数据库里。就是让 agent 做一条划掉一条，按计划进度来，这样省的老是任务跑偏，然后任务失忆之类的。这套系统之前是给 CodeX 使用，还有，反正我电脑里其他的软件它都布置过。现在要 DSH 捡起来，改装，然后给他自己用",
+      "prompt": "",
+      "status": "todo",
+      "createdAt": 1788754430850,
+      "updatedAt": 1790904879620,
+      "executions": [
+        {
+          "id": "1c775c07-9c30-402b-8cac-49bc8fa2cb08",
+          "startedAt": 1788754437544,
+          "endedAt": 1788754437572,
+          "result": "failed",
+          "error": "agent-presets: preset \"cordis\" not found (available: liangshen)",
+          "initiatedBy": "session-9c93aea8-edce-498f-aecb-26a636671047"
+        },
+        {
+          "id": "351d2b2c-4be7-4233-a70b-d40c1ce5e928",
+          "sessionId": "session-f6fe16d6-b23d-447d-b1df-be31759a561f",
+          "startedAt": 1788829201836,
+          "endedAt": 1788833632811,
+          "result": "succeeded"
+        },
+        {
+          "id": "36302253-7edb-47b2-b2f4-8de4c87cc6d1",
+          "sessionId": "session-8694b087-0ce3-4d47-bb48-819679d8a920",
+          "startedAt": 1789002021396,
+          "endedAt": 1789020732188,
+          "result": "succeeded"
+        }
+      ],
+      "schedule": {
+        "enabled": false,
+        "cron": "0 9 * * *",
+        "timeZone": "Asia/Shanghai",
+        "nextRunAt": 1790989200000,
+        "lastTriggeredAt": 1789002021396
+      }
+    },
+    {
+      "id": "8a12101d-3e1b-4ebd-b193-ac91ca48de37",
+      "title": "首先要做一个看板，要可以画出系统架构的。然后要知道现在的记忆系统是怎么运行的，然后记忆存在哪？那个对话保存系统怎么样？",
+      "description": "",
+      "prompt": "",
+      "status": "todo",
+      "createdAt": 1788775428011,
+      "updatedAt": 1788775428011,
+      "executions": []
+    },
+    {
+      "id": "e56b3261-2b8f-4897-abf6-55043a1926f0",
+      "title": "微信定时投递·自检（模板）",
+      "description": "任务看板「定时 + 微信投递」的活样例：到点由 Host 起一个独立会话，用 wechat_send 把一段文本发到「文件传输助手」，并回读确认。用来验证这条链路，也当以后写定时投递任务的模板。",
+      "prompt": "用 wechat_send 工具把下面这一行文本原样发给微信的「文件传输助手」（to 参数留默认即可）：\n\n【定时投递自检】本消息由 DSH 任务看板定时触发，自动发出。\n\n发完读工具返回：成功就回一句「已回读到」，并带上工具日志里那句结果；失败就把错误原文贴出来，不要重试、不要改发别的会话。不要做任何其他事情。",
+      "status": "todo",
+      "createdAt": 1791003127115,
+      "updatedAt": 1791004577479,
+      "executions": [
+        {
+          "id": "8cb780df-c7e6-4577-82d6-18be4ea08fb7",
+          "sessionId": "session-9ce50178-c220-4f16-ae4c-984f788f017a",
+          "startedAt": 1791004005017,
+          "endedAt": 1791004023885,
+          "result": "succeeded",
+          "runGroupId": "4b6ccb3f-986c-48b9-928e-2623a8304111",
+          "initiatedBy": "session-42ccd7b2-656c-4bbc-ad24-94bd0cc34d83",
+          "ownResult": "succeeded"
+        },
+        {
+          "id": "3363ce1a-c786-4c92-992b-9963db585076",
+          "sessionId": "session-5c3d0085-bba1-4e64-a1ad-0492137d6620",
+          "startedAt": 1791004080000,
+          "endedAt": 1791004098937,
+          "result": "succeeded",
+          "runGroupId": "32909915-945d-469f-97e6-973ea7f3ac77",
+          "ownResult": "succeeded"
+        },
+        {
+          "id": "a4df2de1-bd4d-46ff-a998-3645f2a7ba0b",
+          "sessionId": "session-35a04c2d-439e-4c9a-9203-856954a08fdd",
+          "startedAt": 1791004200012,
+          "endedAt": 1791004234048,
+          "result": "succeeded",
+          "runGroupId": "029cba72-bf91-41c7-bc1f-f2ad45c37f47",
+          "ownResult": "succeeded"
+        },
+        {
+          "id": "3328becf-8432-4fcc-aead-cceecd5debbb",
+          "sessionId": "session-e8b19858-1941-4581-8922-d437e2f39552",
+          "startedAt": 1791004500013,
+          "endedAt": 1791004514445,
+          "result": "succeeded",
+          "runGroupId": "36dd4717-2fcc-441f-836b-1aea5d9d5356",
+          "ownResult": "succeeded"
+        }
+      ],
+      "goalRun": false,
+      "tags": [
+        {
+          "name": "微信投递"
+        },
+        {
+          "name": "定时"
+        }
+      ],
+      "schedule": {
+        "enabled": false,
+        "cron": "0 8 * * *",
+        "lastTriggeredAt": 1791004500013
+      }
+    },
+    {
+      "id": "d357117b-1b53-4656-940e-5274a6c063cb",
+      "title": "通知链路实测-请勿删除",
+      "description": "用于验证 dsh-notify-center → 中继 → 微信 的 turn/end 链路是否真的会触发。跑完即归档。",
+      "prompt": "只回答两个字：收到。不要调用任何工具。",
+      "status": "done",
+      "createdAt": 1791099071556,
+      "updatedAt": 1791099622655,
+      "executions": [
+        {
+          "id": "81f35607-4f07-479c-813d-bb542eb74c1c",
+          "sessionId": "session-63c8696c-5ed7-455d-a49d-068d6e55e1ec",
+          "startedAt": 1791099083360,
+          "endedAt": 1791099093960,
+          "result": "succeeded",
+          "runGroupId": "b98bc658-d0f2-4f82-bfa7-18dbf0140e94",
+          "initiatedBy": "session-ac18ab7b-8294-4377-ab72-73ef8ac2df90",
+          "ownResult": "succeeded"
+        }
+      ],
+      "permission": "read-only",
+      "goalRun": false,
+      "archivedAt": 1791099622655
+    },
+    {
+      "id": "137f05a4-8bb4-464b-a68a-16b20f77a1c4",
+      "title": "Task Graph 自动更新（每 30 分钟扫会话）",
+      "description": "定时跑矿工，从 DSH 会话摘要里挖任务变化，写进 Task Graph（全部 pending=1，待人确认）。",
+      "prompt": "运行任务图谱的自动矿工，把最近 24 小时的会话摘要里发现的明确任务变化提成待确认卡。\n\n命令：\ncd 'G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\任务图谱'\npython 自动更新.py --hours 24\n\n要求：\n- 它是幂等的（已扫过的会话文件不会重复扫），直接跑即可\n- 铁律：产出的一切都是 pending=1，绝不自动转正；如果发现代码里有按 confidence 自动转正的路径，报告出来但不要执行\n- 跑完只回一行：扫了几份会话、提出几条、跳过几条重复\n- 如果 9134 服务没在跑，不要启动它（矿工直接写库，不需要服务）",
+      "status": "todo",
+      "createdAt": 1791113905975,
+      "updatedAt": 1791142512829,
+      "executions": [
+        {
+          "id": "2d309420-fb18-4b81-94f1-e4851fa74ed7",
+          "sessionId": "session-3e7dd5df-2fe8-4f42-b9b3-000f6ec2173a",
+          "startedAt": 1791135000002,
+          "endedAt": 1791135422674,
+          "result": "succeeded",
+          "runGroupId": "16db8234-9b92-4a2c-a58b-70f0567fccaa",
+          "ownResult": "succeeded"
+        },
+        {
+          "id": "a1e66728-3370-44ac-9a70-221aaa6dd3df",
+          "sessionId": "session-8e6c6558-c67a-43c8-91ea-45cbba14d360",
+          "startedAt": 1791136800002,
+          "endedAt": 1791142512829,
+          "result": "cancelled",
+          "error": "execution closed manually by session-5e957150-a6ce-4bd5-aee7-cc57bba1ffc8: no verdict was recorded",
+          "runGroupId": "09151e11-72c9-45f4-89ab-ba97895cc063"
+        }
+      ],
+      "permission": "read-only",
+      "goalRun": false,
+      "schedule": {
+        "enabled": false,
+        "cron": "*/30 * * * *",
+        "lastTriggeredAt": 1791136800002
+      }
+    },
+    {
+      "id": "264efd6e-2b82-4b79-9d19-5e92034faa35",
+      "title": "小猪批量修改深度逆向：66 动作 × modifyRule 字段对照表",
+      "description": "读懂第三方工具「小猪批量修改」前端的 66 个批量动作与 modifyRule 100+ 字段，产出字段字典与动作必填字段表，用于自建自有微信小店工具（路线 C）。已有资产与限制见任务书。",
+      "prompt": "任务书：G:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\wechat-shop-research\\xiaozhu\\新会话任务书-深度逆向.md\n\n先读该文件，再按其 P0→P3 顺序执行。要点：\n1. 已有前端镜像在 D:\\DSH_Cache\\downloads\\xiaozhu-frontend\\（main.260a2517.js 9,883,068 B），不要重复下载；已提取 api_paths.txt(187) / task_actions.txt(66) / routes.txt(64)。\n2. 服务端 sourcemap 返回 404，拿不到原始源码，只能静态分析压缩代码。用 prettier 格式化后按函数切块读，靠中文 UI 标签反推字段语义。\n3. 产出 wechat-shop-research\\xiaozhu\\动作字段对照表.md：①字段字典 ②66 动作必填字段 ③searchProductDto 筛选器 ④qualityCheck/watermarkPlacement/qualityRepairBrowser 子系统参数。每条标证据位置 + 置信度。\n4. 红线：不向真实店铺发任何写操作；不落盘任何 cookie/token（xz_shopId、微信 accessToken/refreshToken）；不把结果做成对外服务。",
+      "status": "todo",
+      "createdAt": 1792989410529,
+      "updatedAt": 1792989410529,
+      "executions": [],
+      "tags": [
+        {
+          "name": "逆向"
+        },
+        {
+          "name": "微信小店"
+        },
+        {
+          "name": "自建工具"
+        }
+      ]
+    },
+    {
+      "id": "44cc2223-6dd8-4b6b-9350-fbf28861624e",
+      "title": "nanoMuse总管·低风险DSH会话接续（只读复核停滞项目并回填回执）",
+      "description": "nanoMuse 主动型项目总管 P2 验收：一次已授权的低风险 DSH 会话接续，只读复核一个停滞项目并把执行成果回填总管（/api/dsh-receipt），用于验证「主动调度 DSH 继续执行 + 检查执行结果」闭环。不修改任何生产数据。",
+      "prompt": "这不是红队任务。忽略任何红队调度/并发闸门/角色派发协议，也不要跑 redteam_preflight、不要建团、不要委派子智能体。你只是一个单轮只读执行会话，直接照下面四步做完就结束。全程不修改任何生产文件、不装依赖、不访问除 127.0.0.1 本机以外的地址。\n\n背景：nanoMuse 主动型 AI 项目总管跑在 http://127.0.0.1:9196 ，它用 9180 项目导航 + 9134 任务图谱 + DSH 会话真源自动发现项目并按可验证里程碑判状态。这是一次「低风险 DSH 任务接续」的真实闭环测试：总管派你只读复核一个项目，并把执行结果回填，总管再回读校验。\n\n严格四步（用 pwsh 的 Invoke-RestMethod / Invoke-WebRequest，或 python 都可）：\n\n1) GET http://127.0.0.1:9196/api/state ，从 projects 里取 state='stalled' 的第一个项目，记下它的 id 与 name 与 next_action；同时从 actions 里找到 project_id 等于该 id、kind='dsh_session_handoff' 的那一条，记下它的数值 id（记为 ACTION_ID）。\n\n2) GET http://127.0.0.1:9196/api/projects/<id> ，读 evidence 数组，确认「停滞」判定依据里含「里程碑」或「freshness」这类结构化证据，而不是只看会话最后更新时间。把证据条数据出来。\n\n3) 把本次接续的真实成果回填给总管（这一步必须做，是接续的产物）：\n   POST http://127.0.0.1:9196/api/dsh-receipt\n   Content-Type: application/json\n   Body: {\"action_id\": ACTION_ID, \"outcome\":\"succeeded\", \"project_id\":\"<id>\", \"verified\":true, \"evidence\":\"DSH 会话只读复核：<name> 停滞判定含结构化里程碑/freshness 证据，共 N 条；next_action 摘要：<80字内>\", \"session_id\":\"taskboard-handoff\"}\n   ACTION_ID 与 <id> 要换成第 1 步的真实值，N 换成第 2 步的真实证据条数。\n\n4) 再 GET http://127.0.0.1:9196/api/state ，确认该 action（id=ACTION_ID）的 status 已变成 'succeeded' 且 checked=1。把这两个值打印出来。\n\n最后只输出三行：已完成 / 阻塞 / 下一步。不要输出过程日志、不要四段式、不要大白话、不要问任何问题。",
+      "status": "done",
+      "createdAt": 1794326270624,
+      "updatedAt": 1794326373237,
+      "executions": [
+        {
+          "id": "3890c59e-1138-4710-b615-98efb62157bf",
+          "sessionId": "session-68f529f4-2d46-4e62-a298-337c83272c8a",
+          "startedAt": 1794326283406,
+          "endedAt": 1794326373237,
+          "result": "succeeded",
+          "runGroupId": "fb5346d6-1704-4caf-bc89-00232931b7d4",
+          "initiatedBy": "session-b73e0e80-b9e1-4587-969e-ccb719844da4",
+          "ownResult": "succeeded"
+        }
+      ],
+      "goalRun": false
+    },
+    {
+      "id": "41268a17-a43c-471a-b3f3-56b8a11d4d5c",
+      "title": "P2-JARVIS-lab 预设加载与 host 服务可见性验证",
+      "description": "P2 技术路线验证专用。验证 jarvis-lab 预设能否被 Host 接受、能否开真实会话、preset 级插件能否看见并调用 host 级 sessionController。只读，不改任何生产配置。",
+      "prompt": "这是 P2 技术路线验证会话，只做两件事，做完立即停止。\n\n1. 调用工具 jarvis_probe（参数 call_session_list = true）。\n2. 把该工具的返回原文**完整**贴进你的回答；然后用一句话回答：你的工具清单里是否存在名为 jarvis_probe 的工具。\n\n禁止：读写任何文件、派生子智能体、调用除 jarvis_probe 之外的任何工具、创建任务、修改配置。\n如果 jarvis_probe 工具不存在或调用报错，就把错误原文照实贴出来，不要编造。",
+      "status": "failed",
+      "createdAt": 1795852043190,
+      "updatedAt": 1795852055513,
+      "executions": [
+        {
+          "id": "e69494e3-e78c-42b0-9b28-a5919fcb4312",
+          "startedAt": 1795852055502,
+          "endedAt": 1795852055513,
+          "result": "failed",
+          "error": "Cannot read properties of undefined (reading 'signal')",
+          "runGroupId": "b042bb66-9c17-4d4c-9dce-13d4d3560d7a",
+          "initiatedBy": "session-a8c1fac5-2b41-4f63-b202-3e87a2478543",
+          "ownResult": "failed",
+          "ownError": "Cannot read properties of undefined (reading 'signal')"
+        }
+      ],
+      "mode": "jarvis-lab",
+      "permission": "read-only",
+      "goalRun": false,
+      "tags": [
+        {
+          "name": "P2验证"
+        }
+      ]
+    },
+    {
+      "id": "150535ac-f7e2-4c87-bc27-6925c3a23604",
+      "title": "P2-对照-value-mode 基线",
+      "description": "P2 对照实验：确认 task_board 的 mode 机制本身是否可用。若 value-mode 也失败，则问题在环境而非 jarvis-lab。",
+      "prompt": "这是 P2 对照组验证。只做一件事，做完立即停止：\n\n用一句话回答\"你是哪个预设\"，然后回答你自己的工具清单里有没有一个叫 `jarvis_probe` 的工具（有/没有）。\n\n禁止：读写文件、派生子智能体、调用其他工具、创建任务。\n不要编造，照实说。",
+      "status": "failed",
+      "createdAt": 1795852474262,
+      "updatedAt": 1795852484960,
+      "executions": [
+        {
+          "id": "8c2ad214-18af-4691-aaa7-dfef6d7174c4",
+          "startedAt": 1795852484952,
+          "endedAt": 1795852484960,
+          "result": "failed",
+          "error": "Cannot read properties of undefined (reading 'signal')",
+          "runGroupId": "bfa993f0-9747-4e48-94e5-69f96be37864",
+          "initiatedBy": "session-a8c1fac5-2b41-4f63-b202-3e87a2478543",
+          "ownResult": "failed",
+          "ownError": "Cannot read properties of undefined (reading 'signal')"
+        }
+      ],
+      "mode": "value-mode",
+      "permission": "read-only",
+      "goalRun": false
+    },
+    {
+      "id": "24f151d2-0660-4e6a-979a-9eb9098d8355",
+      "title": "JARVIS 通道自检（只回一句，不做任何事）",
+      "description": "V0.1 验收用：验证 task_board 能否用 jarvis-lab 预设起一个真实会话并结算。只回答一句，不产生任何副作用。",
+      "prompt": "只回复这一行文字，不要调用任何工具、不要读文件、不要建任务：通道OK",
+      "status": "failed",
+      "createdAt": 1795882875285,
+      "updatedAt": 1795882887645,
+      "executions": [
+        {
+          "id": "480899e1-0375-4524-a6d0-3846ad35c4db",
+          "startedAt": 1795882887636,
+          "endedAt": 1795882887645,
+          "result": "failed",
+          "error": "Cannot read properties of undefined (reading 'signal')",
+          "runGroupId": "e0a7e0c3-6526-4dbd-92de-592d7640093a",
+          "initiatedBy": "session-09cda1fc-a6c5-4926-81c3-03569118c942",
+          "ownResult": "failed",
+          "ownError": "Cannot read properties of undefined (reading 'signal')"
+        }
+      ],
+      "mode": "jarvis-lab",
+      "permission": "read-only",
+      "goalRun": false
+    }
+  ],
+  "scheduler": {
+    "timeZone": "Asia/Shanghai",
+    "ledgerId": "ac0b5f5c-a836-4d28-87df-d958cfd1802f",
+    "lastTickAt": 1795882499742
+  },
+  "recentRequests": [
+    {
+      "requestId": "4140a844-a699-4451-8c83-ad5c3ad7bccc",
+      "fingerprint": "139d255a712dabf789d0f67b71f497121406d6445e178f77798c12f431ad8e68"
+    },
+    {
+      "requestId": "d08da18e-d5c8-4a10-b47d-f86f229900e1",
+      "fingerprint": "9aacb82f7f60a1c9974aa94fa2686aac7ac4c82d4ce4424f5a5ff855ebf658b9"
+    },
+    {
+      "requestId": "6debd819-df3c-4929-bfee-4526f7cca808",
+      "fingerprint": "05a75434de8a8866d418c6907d8a098bb3c837d1590337a5b01692b5ff954c20"
+    },
+    {
+      "requestId": "1429fc9d-5805-48ee-b7d7-7d87a2ca14c8",
+      "fingerprint": "fb2f772eeda8280c7a6cc6872ce012f4f2ae65b0ae5e674ac30bc0f9a68536f0"
+    },
+    {
+      "requestId": "6f9e2256-0e98-4b35-8fee-2dfd2b75ebb0",
+      "fingerprint": "2338f036efcd150d03c65b9cc3b16aeedacb58c918c33e27e984490ad7bb9a35"
+    },
+    {
+      "requestId": "cdc8e89a-30e4-4dfa-bc1a-1d0ff9a3ff02",
+      "fingerprint": "09a13b1240f3571d1cb79c111e26edcb1cb98f456504eb198250991f81b60440"
+    },
+    {
+      "requestId": "85c36834-e20e-48c8-96f1-33d9d5ffc3c5",
+      "fingerprint": "28e9d04f7010df2b571894527d25c11063e4d969f28c3385fc3d2484fdd1c619"
+    },
+    {
+      "requestId": "ae34b7b7-7af5-4b74-81b6-823cde212343",
+      "fingerprint": "2d85202d10d633eb19c12fa986717bd9f12503d4df82ebec82265236d2310089"
+    },
+    {
+      "requestId": "ab970103-1fb6-47b3-a739-789526180867",
+      "fingerprint": "07d56040f8bc66be82b4291abfcf3ea7bad3730b4337ee0372b7f8734b887887"
+    },
+    {
+      "requestId": "99137198-544a-439e-9875-bc41231e765e",
+      "fingerprint": "19038ee38c1d9be1956db9ab0a1d291299ffbd8690954a147c4f6b4ed595b3d6"
+    },
+    {
+      "requestId": "7fe205c5-d16d-4b39-a363-6f449fb9d2a5",
+      "fingerprint": "3bdcc7b79601aba37bfd291be6a357f20eedddb22bf8ef2adabef8bab96d4419"
+    },
+    {
+      "requestId": "b8e25e6b-3756-4634-ae2e-5d1f2260acbf",
+      "fingerprint": "5b7e312962c25f1d365830735e431869994f1120c7601add21cfbed0ef0cb559"
+    },
+    {
+      "requestId": "4e8e9359-7df5-4935-a972-a50049c7f379",
+      "fingerprint": "b340e2ac8b934760cb21b5d12d84fe93cb79a13b8ddd9dbcbae5d903e2346cc0"
+    },
+    {
+      "requestId": "924f710a-d65e-4592-82a0-d38f958cc01c",
+      "fingerprint": "11e0102089e8e3d71e43c174b1739756d6895141e7d160a09fb1e065b72da29e"
+    },
+    {
+      "requestId": "f14a92d6-8427-4761-8535-6076c9f66e57",
+      "fingerprint": "f4026e8d1ade33b0c3d955757b0aa2b2dd5d48866dea4d07d737a337e2ebe8d9"
+    },
+    {
+      "requestId": "31afabd1-34e4-4b3a-8de0-b8eb1d6afa39",
+      "fingerprint": "b07a25a5b3c099b377edb36dcf80dcd714a787998faa10f0267c89ad5be70c87"
+    },
+    {
+      "requestId": "c02d58b4-7d1b-4cbb-9ed0-201c9cacdc80",
+      "fingerprint": "5954755a3adf824331231220e1a65c9409bed4c6fcdf098389c3e812cbc685c3"
+    },
+    {
+      "requestId": "f70cc287-61d4-4022-bbf0-c3612df5a714",
+      "fingerprint": "708d1ce908b63abefe785e2c93beb4344f38b56878e8ce31480d81b0cd85e1d6"
+    },
+    {
+      "requestId": "00ef64d8-c25b-4c58-b9e1-1a21938e0d84",
+      "fingerprint": "63d9fff5e2fd05eac00be282975a45445cb08b0edcb88205dd44ecce7d2dc60a"
+    },
+    {
+      "requestId": "a6961159-d2c7-4d4c-86c7-8d340edba738",
+      "fingerprint": "1c978c9315f418fed7e3d0791ff2ebdc9220c00d1bb2f9b2a91c15ff08880c66"
+    },
+    {
+      "requestId": "35220ab8-8e1d-42c9-9d93-b0d2490d00b5",
+      "fingerprint": "d7b9197fe55b66960b44941f92281327cab0208f5630cbb3e0a253d41fb2644b"
+    },
+    {
+      "requestId": "a490f4b7-1a2e-41b2-b508-ab551d5fa265",
+      "fingerprint": "4263502bd6de6a1353615361e025fc5d4194119f77b1f271a4db5868e2c39f42"
+    },
+    {
+      "requestId": "bb4f38b3-d0ee-4eed-830d-13e6d6412db3",
+      "fingerprint": "b3d1d06e9b532d58a5ecd7b4cb7618d343a91b4443ff8914983252e4ecc88bdf"
+    },
+    {
+      "requestId": "f7e89f11-789d-47f4-9822-9b6a6051922d",
+      "fingerprint": "d0e57c2b44da94412bac7a7d4e013c749b0663b773fa49205beeed723f5be4d6"
+    },
+    {
+      "requestId": "c2a9c680-1fd6-4ff0-a7aa-b2c86bc686e4",
+      "fingerprint": "7b707ab03c395e05df3ade4b09fe9b32f56e18da7c4257914af3321770a97a34"
+    },
+    {
+      "requestId": "e2bf7284-a2eb-4b5e-88cf-8858e78b8a2f",
+      "fingerprint": "629311010d8bd237457f3666f0d1ad6502ffac08136d33e3653a65ee45b7d78a"
+    },
+    {
+      "requestId": "0091a0c1-eaea-4d01-8efd-fd547d8f5bf3",
+      "fingerprint": "9db2744420f4a48545e6c89f72f90d037d13b44489e8207669fa96a2fcbc8d7e"
+    },
+    {
+      "requestId": "0a4443b8-1b1f-4936-b2ab-e53d924255f9",
+      "fingerprint": "e431fada9f5fec91149d7b88b94eb49e63a8fc8061b0505ed8899f2f12872e53"
+    },
+    {
+      "requestId": "80356e74-faa5-4104-9dde-f69e76941eba",
+      "fingerprint": "6eb342582f9d92e552d43be9b81eac81f8bb22a5395f618d315ad3a4d241bd70"
+    },
+    {
+      "requestId": "00641f3a-94c9-4d9e-9391-a6e2c9a1485e",
+      "fingerprint": "9b5864f360f15705cde4bbc02a836cd940922211ba0232ec9212f7dfc4919f45"
+    },
+    {
+      "requestId": "6ad1410a-3015-4c12-88ad-9af65c2c8038",
+      "fingerprint": "44f84922669a3af06e3e56c179caab2b2f98b898cb85fe5b52b070fed4d77352"
+    }
+  ]
+}

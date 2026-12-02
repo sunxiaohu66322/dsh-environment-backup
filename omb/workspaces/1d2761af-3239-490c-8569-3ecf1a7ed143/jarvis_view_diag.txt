@@ -1,0 +1,161 @@
+time=2026-12-01T16:31:06
+log_exists=False
+=== PROCESSES ===
+cmd.exe pid=7416 ppid=6372 cmd=
+conhost.exe pid=8612 ppid=7416 cmd=
+cmd.exe pid=8392 ppid=6180 cmd=
+conhost.exe pid=8348 ppid=8392 cmd=
+conhost.exe pid=13700 ppid=13672 cmd=
+node.exe pid=7664 ppid=6240 cmd="J:\SimonApp\AI-Workspace\deepseek-harness\apps\desktop\.desktop-build\targets\win-x64\runtime\primary-runtime\dependencies\node\bin\node.exe"  "G:\Users\Administrator\Documents\deepseek-harness\default-workspace\API容灾\failover.mjs"
+conhost.exe pid=15764 ppid=7664 cmd=\??\C:\Windows\system32\conhost.exe 0x4
+conhost.exe pid=16532 ppid=16540 cmd=
+conhost.exe pid=16600 ppid=8112 cmd=
+cmd.exe pid=23504 ppid=25548 cmd=
+conhost.exe pid=15736 ppid=23504 cmd=
+node.exe pid=23972 ppid=7328 cmd=
+conhost.exe pid=15236 ppid=23972 cmd=
+node.exe pid=2956 ppid=23972 cmd=
+conhost.exe pid=8056 ppid=14180 cmd=
+conhost.exe pid=27856 ppid=14468 cmd=
+conhost.exe pid=5700 ppid=23800 cmd=
+cmd.exe pid=28968 ppid=1384 cmd=
+conhost.exe pid=38112 ppid=28968 cmd=
+cmd.exe pid=39516 ppid=1384 cmd=
+conhost.exe pid=40188 ppid=39516 cmd=
+cmd.exe pid=31636 ppid=1384 cmd=
+conhost.exe pid=44952 ppid=31636 cmd=
+cmd.exe pid=2716 ppid=1384 cmd=
+conhost.exe pid=41344 ppid=2716 cmd=
+conhost.exe pid=38948 ppid=39548 cmd=
+cmd.exe pid=27996 ppid=1384 cmd=
+conhost.exe pid=12620 ppid=27996 cmd=
+cmd.exe pid=25692 ppid=1384 cmd=
+conhost.exe pid=28912 ppid=25692 cmd=
+conhost.exe pid=21060 ppid=31004 cmd=\??\C:\Windows\system32\conhost.exe 0x4
+conhost.exe pid=32680 ppid=7788 cmd=\??\C:\Windows\system32\conhost.exe 0x4
+cmd.exe pid=23704 ppid=38004 cmd="C:\Windows\System32\cmd.exe" /c D:\DSH_Cache\cache\tmp\find_es.bat
+conhost.exe pid=40344 ppid=23704 cmd=\??\C:\Windows\system32\conhost.exe 0x4
+node.exe pid=28960 ppid=30648 cmd=
+conhost.exe pid=12024 ppid=28960 cmd=
+cmd.exe pid=41388 ppid=1384 cmd=
+conhost.exe pid=20380 ppid=41388 cmd=
+cmd.exe pid=39624 ppid=1384 cmd=
+conhost.exe pid=41384 ppid=39624 cmd=
+cmd.exe pid=22712 ppid=1384 cmd=
+conhost.exe pid=28156 ppid=22712 cmd=
+conhost.exe pid=4232 ppid=44072 cmd=
+conhost.exe pid=23668 ppid=16964 cmd=
+conhost.exe pid=18128 ppid=9688 cmd=
+conhost.exe pid=35764 ppid=14084 cmd=
+cmd.exe pid=2224 ppid=1384 cmd=
+conhost.exe pid=34304 ppid=2224 cmd=
+cmd.exe pid=33344 ppid=1384 cmd=
+conhost.exe pid=32828 ppid=33344 cmd=
+cmd.exe pid=48164 ppid=1384 cmd=
+conhost.exe pid=56932 ppid=48164 cmd=
+conhost.exe pid=60236 ppid=58184 cmd=
+conhost.exe pid=42920 ppid=9120 cmd=
+conhost.exe pid=14212 ppid=24824 cmd=
+conhost.exe pid=31764 ppid=56600 cmd=
+conhost.exe pid=40392 ppid=34788 cmd=
+cmd.exe pid=62076 ppid=1384 cmd=
+conhost.exe pid=49500 ppid=62076 cmd=
+cmd.exe pid=36740 ppid=1384 cmd=
+conhost.exe pid=18884 ppid=36740 cmd=
+cmd.exe pid=21312 ppid=1384 cmd=
+conhost.exe pid=41276 ppid=21312 cmd=
+conhost.exe pid=35032 ppid=34592 cmd=
+conhost.exe pid=33908 ppid=47576 cmd=
+cmd.exe pid=48292 ppid=1384 cmd=
+conhost.exe pid=58708 ppid=48292 cmd=
+conhost.exe pid=33556 ppid=61788 cmd=
+conhost.exe pid=51788 ppid=29076 cmd=
+conhost.exe pid=55092 ppid=31256 cmd=
+conhost.exe pid=35668 ppid=36140 cmd=
+node.exe pid=40140 ppid=4648 cmd=
+conhost.exe pid=60740 ppid=40140 cmd=
+node.exe pid=55536 ppid=4648 cmd=
+conhost.exe pid=29628 ppid=55536 cmd=
+node.exe pid=59260 ppid=21404 cmd=
+conhost.exe pid=26160 ppid=59260 cmd=
+node.exe pid=54196 ppid=28892 cmd=
+conhost.exe pid=28524 ppid=54196 cmd=
+cmd.exe pid=16664 ppid=29852 cmd=
+conhost.exe pid=35172 ppid=16664 cmd=
+cmd.exe pid=44668 ppid=9196 cmd=
+conhost.exe pid=51060 ppid=44668 cmd=
+cmd.exe pid=13500 ppid=49432 cmd=
+conhost.exe pid=34924 ppid=13500 cmd=
+node.exe pid=15232 ppid=13500 cmd=
+cmd.exe pid=51888 ppid=15232 cmd=
+node.exe pid=57712 ppid=51888 cmd=
+cmd.exe pid=58012 ppid=57712 cmd=
+node.exe pid=37208 ppid=58012 cmd=
+node.exe pid=51672 ppid=37208 cmd=
+conhost.exe pid=61992 ppid=41748 cmd=
+conhost.exe pid=63132 ppid=2476 cmd=
+node.exe pid=41812 ppid=18384 cmd=
+conhost.exe pid=49632 ppid=41812 cmd=
+node.exe pid=45336 ppid=41812 cmd=
+node.exe pid=61588 ppid=45336 cmd=
+conhost.exe pid=55704 ppid=54124 cmd=
+cmd.exe pid=48208 ppid=54220 cmd=
+conhost.exe pid=55976 ppid=48208 cmd=
+conhost.exe pid=62412 ppid=62044 cmd=
+conhost.exe pid=52440 ppid=50792 cmd=
+conhost.exe pid=55808 ppid=64336 cmd=
+cmd.exe pid=23156 ppid=48040 cmd=
+conhost.exe pid=47392 ppid=23156 cmd=
+conhost.exe pid=47732 ppid=57708 cmd=\??\C:\Windows\system32\conhost.exe 0x4
+=== PORT BEFORE ===
+free
+=== RUN BAT VIA CMD (hidden) ===
+cmd_pid=11396
+=== PORT AFTER ===
+free_after
+=== PROCESSES AFTER ===
+cmd.exe pid=7416 ppid=6372 cmd=
+cmd.exe pid=8392 ppid=6180 cmd=
+node.exe pid=7664 ppid=6240 cmd="J:\SimonApp\AI-Workspace\deepseek-harness\apps\desktop\.desktop-build\targets\win-x64\runtime\primary-runtime\dependencies\node\bin\node.exe"  "G:\Users\Administrator\Documents\deepseek-harness\default-workspace\API容灾\failover.mjs"
+cmd.exe pid=23504 ppid=25548 cmd=
+node.exe pid=23972 ppid=7328 cmd=
+node.exe pid=2956 ppid=23972 cmd=
+cmd.exe pid=28968 ppid=1384 cmd=
+cmd.exe pid=39516 ppid=1384 cmd=
+cmd.exe pid=31636 ppid=1384 cmd=
+cmd.exe pid=2716 ppid=1384 cmd=
+cmd.exe pid=27996 ppid=1384 cmd=
+cmd.exe pid=25692 ppid=1384 cmd=
+cmd.exe pid=23704 ppid=38004 cmd="C:\Windows\System32\cmd.exe" /c D:\DSH_Cache\cache\tmp\find_es.bat
+node.exe pid=28960 ppid=30648 cmd=
+cmd.exe pid=41388 ppid=1384 cmd=
+cmd.exe pid=39624 ppid=1384 cmd=
+cmd.exe pid=22712 ppid=1384 cmd=
+cmd.exe pid=2224 ppid=1384 cmd=
+cmd.exe pid=33344 ppid=1384 cmd=
+cmd.exe pid=48164 ppid=1384 cmd=
+cmd.exe pid=62076 ppid=1384 cmd=
+cmd.exe pid=36740 ppid=1384 cmd=
+cmd.exe pid=21312 ppid=1384 cmd=
+cmd.exe pid=48292 ppid=1384 cmd=
+node.exe pid=40140 ppid=4648 cmd=
+node.exe pid=55536 ppid=4648 cmd=
+node.exe pid=59260 ppid=21404 cmd=
+node.exe pid=54196 ppid=28892 cmd=
+cmd.exe pid=16664 ppid=29852 cmd=
+cmd.exe pid=44668 ppid=9196 cmd=
+cmd.exe pid=13500 ppid=49432 cmd=
+node.exe pid=15232 ppid=13500 cmd=
+cmd.exe pid=51888 ppid=15232 cmd=
+node.exe pid=57712 ppid=51888 cmd=
+cmd.exe pid=58012 ppid=57712 cmd=
+node.exe pid=37208 ppid=58012 cmd=
+node.exe pid=51672 ppid=37208 cmd=
+node.exe pid=41812 ppid=18384 cmd=
+node.exe pid=45336 ppid=41812 cmd=
+node.exe pid=61588 ppid=45336 cmd=
+cmd.exe pid=48208 ppid=54220 cmd=
+cmd.exe pid=23156 ppid=48040 cmd=
+cmd.exe pid=11396 ppid=57708 cmd="C:\WINDOWS\system32\cmd.exe" /c "G:\Users\Administrator\Documents\deepseek-harness\default-workspace\真贾维斯\jarvis-view\run-loop.bat" 
+=== LOG TAIL ===
+no_log

@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "denyKeywords": [
+    "rm -rf",
+    "rm -fr",
+    "rm -r -f",
+    "rm --recursive --force",
+    "push --force",
+    "force-push",
+    "force push",
+    "drop table",
+    "drop database",
+    "mkfs",
+    "mkfs.ext",
+    "format",
+    "shutdown",
+    "reboot",
+    "dd of=",
+    "delete from",
+    "truncate table",
+    "truncate ",
+    "terraform destroy",
+    "revoke",
+    "清空数据库",
+    "删除数据库",
+    "格式化",
+    "sudo rm",
+    "chmod 777 /",
+    "git reset --hard",
+    "git clean -fd",
+    "docker rm",
+    "docker system prune"
+  ],
+  "allowRules": [
+    {
+      "mode": "workspace-write",
+      "description": "工作区写入（可回补，对应 acceptEdits/workspace-write）"
+    }
+  ],
+  "denyRules": [],
+  "hardCategories": [
+    "deletion",
+    "credential",
+    "remote",
+    "system",
+    "bulk"
+  ],
+  "riskyThreshold": 3,
+  "judgeTimeoutMs": 20000,
+  "learning": {
+    "enabled": true
+  }
+}

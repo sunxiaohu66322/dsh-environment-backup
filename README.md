@@ -98,3 +98,43 @@ pwsh -File recovery/verify-restore.ps1 -Root D:\DSH_Cache\restore-test
 **必读：`STATUS.md`**。2026-11-30 发生过一次清理事故（`dsh-cache-clean.py` 顺着 junction 进入代码仓库删除文件），
 导致部分插件与 `I:\DSHHome-rc3\skills` 被清空。本仓库已把**能找回的全部找回**，
 找不回的在 `STATUS.md` 里逐条标记为"缺失"，**没有用空壳冒充**。
+
+---
+
+## 6. 四块个性化备份（2026-12-02 增量）
+
+在原有 `desktop/` `cli/` `shared/` `projects/` 之上，补齐四块「本机被升级弄坏后能照仓库恢复」的内容：
+
+| 分区 | 来源 | 文件数 | 体积 | 内容 |
+|---|---|---|---|---|
+| `dsh-home-f/` | `F:\Users\Administrator\.dsh` | 733 | 18.3 MB | 旧家：AGENTS.md / MASTER.md / prompt-inject.md / cordis.patch.yml / settings-legacy.yaml / disk-guard.yaml / rules / skills / plugins / .agent-presets / memory / skins / task-board |
+| `dsh-home-i/` | `I:\DSHHome-rc3` | 421 | 10.2 MB | Desktop 家：同上（与 `desktop/` 分区互补，`desktop/` 是验收过的精选层） |
+| `projects/jarvis-view/` | `G:\...\default-workspace\真贾维斯\jarvis-view` | 14 | 1.2 MB | 运行视图（19200/19201）：server.mjs / live-api.mjs / projects-api.mjs / html / vendor |
+| `omb/` | `D:\DSH_Cache\cache\tmp\omb-a-isolated` | 101 | 8.8 MB | OMB 总参部：`bots.json`（6 个机器人的名字/角色/soul/模型）、`bots/<id>/`、`workspaces/<id>/`（记忆/技能）、`routines.json`、`config.json` |
+
+### 6.1 一键恢复（3 步）
+
+1. `git clone https://github.com/sunxiaohu66322/dsh-environment-backup.git`
+2. 把四个分区原样拷回去：`dsh-home-f\` → `F:\Users\Administrator\.dsh`；`dsh-home-i\` → `I:\DSHHome-rc3`；`projects\jarvis-view\` → `G:\...\真贾维斯\jarvis-view`；`omb\` → OMB 数据目录 `D:\DSH_Cache\cache\tmp\omb-a-isolated`
+3. 补三样东西：密钥（`.env`、`.credentials.yaml`、`omb/config.json` 里的 `apiKey` 都是 `REDACTED_SECRET`）、`pnpm install`、插件 junction（`pnpm link`）
+
+### 6.2 本次排除的东西
+
+| 排除项 | 原因 |
+|---|---|
+| `profiles/`（2.0 GB / 1.7 GB）、`plugins-imported/`（852 MB / 410 MB） | 运行时依赖与缓存，可由 lock 文件重建 |
+| `graph-memory/`（101 MB）、`sessions/`、`attachments/`、`dsh-checkpoint-rewind/`、`dsh-usage/`、`dsh-runtimes/` | 运行时数据库与会话数据 |
+| `.env*`、`.credentials*`、`*.bak*`、`*.log`、`*.lock`、`*.db*` | 密钥、改前副本、日志 |
+| `projects/jarvis-view/access-token.txt`、`ai-feed-key.txt`、`state.json` | 运行凭据与状态 |
+
+### 6.3 本次脱敏（值已替换为 `REDACTED_SECRET`，键名保留）
+
+| 文件 | 处数 | 说明 |
+|---|---|---|
+| `omb/config.json` | 2 | `openaiCompat.apiKey`、`instances.opencode0.config.key` |
+| `projects/jarvis-autonomy/.../work/endpoints-bm.json` | 1 | `opencode-go.apiKey` |
+| `dsh-home-f/memories/modsearch-installation-20260906.md` | 1 | 示例配置里的 `apiKey` |
+| `dsh-home-i/memories/modsearch-installation-20260906.md` | 1 | 同上 |
+
+扫描方式：正则匹配 `ghp_` / `github_pat_` / `gh[ousr]_` / `sk-` / `AKIA` / `AIza` / `xox?-` / `-----BEGIN ... PRIVATE KEY-----` / `"apiKey": "…"` / 40 位以上十六进制串。
+全库最终只剩 sha256 指纹（`manifests/*.json` 与插件签名）命中「长十六进制」，那是校验值，不是密钥。

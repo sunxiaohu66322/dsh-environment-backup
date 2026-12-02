@@ -1,0 +1,12 @@
+--- 代理设置 ---
+ProxyEnable    REG_DWORD    0x1
+ProxyOverride    REG_SZ    ;localhost.*;;localhost;127.*;192.168.*;10.*;172.16.*;172.17.*;172.18.*;172.19.*;172.20.*;172.21.*;172.22.*;172.23.*;172.24.*;172.25.*;172.26.*;172.27.*;172.28.*;172.29.*;172.30.*;172.31.*;<local>
+ProxyServer    REG_SZ    127.0.0.1:7890
+
+--- 19487 监听 ---
+TCP    127.0.0.1:19487        0.0.0.0:0              LISTENING       14196
+
+--- pid 14196 ---
+CommandLine=F:\pyenvs\douyin\Scripts\python.exe G:\Users\Administrator\Documents\deepseek-harness\default-workspace\С����Զ�ǩ��\dashboard\server.py
+CreationDate=20261201220104.515433+480
+ProcessId=14196

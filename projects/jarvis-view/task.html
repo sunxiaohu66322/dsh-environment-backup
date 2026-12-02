@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>任务详情 · 贾维斯</title>
+<style>
+  :root{--bg:#0b0f14;--panel:#121922;--panel2:#161f2a;--line:#233040;--txt:#e6edf5;--dim:#8497ab;--dim2:#5d6f83;
+    --run:#3ba7ff;--done:#2fd18a;--todo:#6b7f95;--wait:#f2b13c;--err:#ff5d5d;--block:#c98bff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Microsoft YaHei","Segoe UI",system-ui,sans-serif;font-size:14px}
+  a{color:var(--run);text-decoration:none}
+  header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#101821,#0e151d);flex-wrap:wrap}
+  header .back{color:var(--dim);font-size:13px}
+  header h1{font-size:17px;margin:0;font-weight:700}
+  main{padding:16px 22px 60px;max-width:1300px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:14px;overflow:hidden}
+  .card h2{font-size:12.5px;margin:0;padding:10px 14px;color:var(--dim);letter-spacing:1.5px;background:var(--panel2);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center}
+  .card h2 .n{color:var(--txt);letter-spacing:0;font-weight:700}
+  .card h2 .more{margin-left:auto;font-size:11.5px;color:var(--dim2);letter-spacing:0;font-weight:400}
+  .kv{display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 12px;padding:12px 14px;font-size:13px}
+  .kv .k{color:var(--dim2)}
+  .kv .v{word-break:break-all}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{text-align:left;padding:6px 10px;border-bottom:1px solid #1c2735;vertical-align:top}
+  th{color:var(--dim2);font-weight:500;background:#0f151d}
+  td.mono,.mono{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;color:#c7cbd6;word-break:break-all}
+  tr:hover td{background:#151d28}
+  .st{font-size:11px;padding:1px 7px;border-radius:20px;font-weight:600;white-space:nowrap}
+  .st.running{background:rgba(59,167,255,.15);color:var(--run);border:1px solid rgba(59,167,255,.4)}
+  .st.done{background:rgba(47,209,138,.14);color:var(--done);border:1px solid rgba(47,209,138,.4)}
+  .st.waiting{background:rgba(242,177,60,.14);color:var(--wait);border:1px solid rgba(242,177,60,.4)}
+  .st.failed{background:rgba(255,93,93,.14);color:var(--err);border:1px solid rgba(255,93,93,.4)}
+  .st.blocked{background:rgba(201,139,255,.14);color:var(--block);border:1px solid rgba(201,139,255,.4)}
+  .st.todo,.st.plan,.st.other{background:rgba(107,127,149,.12);color:#94a8bd;border:1px solid #2a3644}
+  .empty{color:var(--dim2);padding:14px}
+  .err{color:#ffb3b3;background:rgba(255,93,93,.1);border:1px solid rgba(255,93,93,.35);border-radius:8px;padding:10px 14px;margin-bottom:14px;display:none}
+  .lvl-error{color:var(--err)}
+  .lvl-warn{color:var(--wait)}
+  footer{padding:10px 22px;color:var(--dim2);font-size:11.5px;border-top:1px solid var(--line)}
+  code{background:#0f151d;border:1px solid #1e2836;border-radius:4px;padding:1px 5px;font-size:11.5px}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="/">← 首页</a>
+  <h1 id="title">任务详情</h1>
+  <span id="hst" class="st other">—</span>
+  <span id="hid" class="mono" style="margin-left:auto"></span>
+</header>
+<main>
+  <div class="err" id="err"></div>
+
+  <div class="card">
+    <h2>基 本 <span class="more" id="srcApi"></span></h2>
+    <div class="kv" id="basic"></div>
+  </div>
+
+  <div class="card">
+    <h2>R U N <span class="n" id="runN"></span><span class="more" id="runMeta"></span></h2>
+    <div id="runs"></div>
+  </div>
+
+  <div class="card">
+    <h2>A R T I F A C T <span class="n" id="artN"></span></h2>
+    <div id="arts"></div>
+  </div>
+
+  <div class="card">
+    <h2>日 志 / T R A C E <span class="n" id="logN"></span><span class="more" id="logSrc"></span></h2>
+    <div id="logs"></div>
+  </div>
+</main>
+<footer>本页数据实时取自 <code>18190 /api/jarvis/task/{id}</code>（经本服务 <code>/api/task?id=</code> 转发），不另存副本。</footer>
+
+<script>
+(function(){
+  const _f = window.fetch;
+  window.fetch = async function(...a){
+    const r = await _f.apply(this, a);
+    if (r.status === 401) { location.href = '/login?next=' + encodeURIComponent(location.pathname + location.search); throw new Error('unauthorized'); }
+    return r;
+  };
+})();
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function el(t,c,h){ const d=document.createElement(t); if(c)d.className=c; if(h!=null)d.innerHTML=h; return d; }
+// 9134 状态 → 七态（与 18190 derive7 的口径一致；这里只做显示映射，不改任何数据）
+const S7 = {IDEA:'待规划',AI_PENDING:'待规划',INBOX:'待规划',PLANNED:'待执行',ACTIVE:'执行中',
+  READY:'待审核',BLOCKED:'阻塞',PAUSED:'阻塞',DONE:'已完成',CANCELLED:'失败',ARCHIVED:'已完成'};
+const CLS = {'待规划':'plan','待执行':'todo','执行中':'running','阻塞':'blocked','待审核':'waiting','已完成':'done','失败':'failed'};
+function s7of(raw){ const k = String(raw==null?'':raw).toUpperCase(); return S7[k] || (raw || '—'); }
+
+const id = new URLSearchParams(location.search).get('id');
+function kv(box, pairs){
+  box.innerHTML='';
+  pairs.forEach(([k,v])=>{ box.appendChild(el('div','k',k)); box.appendChild(el('div','v', v==null||v===''?'—':v)); });
+}
+function table(cols, rows, mapRow){
+  const t = document.createElement('table');
+  const thead = document.createElement('thead'); const tr = document.createElement('tr');
+  cols.forEach(c=>tr.appendChild(el('th',null,esc(c))));
+  thead.appendChild(tr); t.appendChild(thead);
+  const tb = document.createElement('tbody');
+  rows.forEach(r=>{ const tr2 = document.createElement('tr'); mapRow(r).forEach(([txt,cls])=>{
+    const td = el('td', cls||null); td.innerHTML = txt==null?'':txt; tr2.appendChild(td); }); tb.appendChild(tr2); });
+  t.appendChild(tb); return t;
+}
+
+function render(d){
+  const t = d.task || {};
+  const runs = d.runs || [];
+  const arts = d.artifacts || [];
+  const st7 = s7of(t.status);
+  document.getElementById('title').textContent = t.title || '(无标题)';
+  const st = document.getElementById('hst');
+  st.className = 'st ' + (CLS[st7] || 'other');
+  st.textContent = st7;
+  document.getElementById('hid').textContent = t.task_id || id;
+  document.getElementById('srcApi').textContent = d.__fetch ? ('取自 ' + d.__fetch.upstream + ' · ' + d.__fetch.ms + 'ms') : '';
+
+  kv(document.getElementById('basic'), [
+    ['任务编号', '<span class="mono">' + esc(t.task_id) + '</span>'],
+    ['标题', esc(t.title)],
+    ['描述', esc(t.description)],
+    ['状态', '<span class="st ' + (CLS[st7]||'other') + '">' + esc(st7) + '</span> <span class="mono">（18190 原值 ' + esc(t.status) + '）</span>'],
+    ['进度', (t.progress_pct==null?'—':t.progress_pct + '%')],
+    ['负责人', esc(t.assignee)],
+    ['Trace', '<span class="mono">' + esc(t.trace_id) + '</span>'],
+    ['创建 / 更新', esc(t.created_at) + ' / ' + esc(t.updated_at)],
+  ]);
+
+  document.getElementById('runN').textContent = runs.length ? '· ' + runs.length : '';
+  document.getElementById('runMeta').textContent = runs.length ? ('attempt 1…' + runs[runs.length-1].attempt) : '';
+  const rb = document.getElementById('runs'); rb.innerHTML='';
+  if(!runs.length){ rb.appendChild(el('div','empty','该任务还没有 Run（未派工）')); }
+  else {
+    rb.appendChild(table(['Run','attempt','执行者','exec_state','result','验收','起止','耗时','错误'],[...runs].reverse(), r=>{
+      const dur = (r.started_at && r.ended_at) ? Math.round((new Date(r.ended_at) - new Date(r.started_at))/1000) + 's' : '—';
+      const res = String(r.result||'');
+      const cls = res==='SUCCEEDED'?'done':res==='FAILED'?'failed':res==='PARTIAL'?'waiting':'';
+      return [
+        ['<span class="mono">'+esc(r.run_id)+'</span>'],
+        [esc(r.attempt)],
+        [esc(r.agent_id)],
+        [esc(r.exec_state)],
+        ['<span class="st '+(cls||'other')+'">'+esc(res||'—')+'</span>'],
+        [esc(r.acceptance)],
+        ['<span class="mono">'+esc((r.started_at||'')+' → '+(r.ended_at||'进行中'))+'</span>'],
+        [dur],
+        ['<span class="mono">'+esc(r.error_class||'')+(r.error_msg? ' · '+esc(String(r.error_msg).slice(0,400)) : '')+'</span>'],
+      ];
+    }));
+  }
+
+  document.getElementById('artN').textContent = arts.length ? '· ' + arts.length : '';
+  const ab = document.getElementById('arts'); ab.innerHTML='';
+  if(!arts.length){ ab.appendChild(el('div','empty','没有登记产物')); }
+  else {
+    ab.appendChild(table(['Artifact','路径','字节','SHA256','verified','登记时间'], arts, a=>[
+      ['<span class="mono">'+esc(a.artifact_id)+'</span>'],
+      ['<span class="mono">'+esc(a.path)+'</span>'],
+      [esc(a.bytes)],
+      ['<span class="mono">'+esc(a.sha256)+'</span>'],
+      [esc(a.verified)],
+      ['<span class="mono">'+esc(a.created_at)+'</span>'],
+    ]));
+  }
+
+  // 日志：18190 /api/jarvis/task 已带 logs（它自己去 18195 查）
+  let rows = [];
+  if (Array.isArray(d.logs)) rows = d.logs;
+  else if (d.logs && Array.isArray(d.logs.rows)) rows = d.logs.rows;
+  document.getElementById('logN').textContent = rows.length ? '· ' + rows.length : '';
+  document.getElementById('logSrc').textContent = d.log_source ? ('来源 ' + d.log_source + '（18195 日志中心）') : (rows.length ? '' : '无日志行');
+  const lb = document.getElementById('logs'); lb.innerHTML='';
+  if(!rows.length){
+    lb.appendChild(el('div','empty','无日志行：该任务在 18195 日志中心没有匹配记录（或索引未覆盖）'));
+  } else {
+    const asc = [...rows].sort((a,b)=>String(a.ts||a.timestamp_utc||'').localeCompare(String(b.ts||b.timestamp_utc||'')));
+    lb.appendChild(table(['时间','级别','服务','操作','状态','耗时','trace','run'],asc.slice(0,500), r=>[
+      ['<span class="mono">'+esc(r.ts||r.timestamp_utc||'')+'</span>'],
+      ['<span class="lvl-'+(r.level||'')+'">'+esc(r.level||'')+'</span>'],
+      [esc(r.service||'')],
+      [esc(r.operation||'')],
+      [esc(r.status||'')],
+      [esc(r.duration_ms==null?'':r.duration_ms+'ms')],
+      ['<span class="mono">'+esc(r.trace_id||'')+'</span>'],
+      ['<span class="mono">'+esc(r.run_id||'')+'</span>'],
+    ]));
+  }
+}
+
+if(!id){
+  document.getElementById('err').style.display='block';
+  document.getElementById('err').textContent = '缺少参数：/task?id=<任务编号>';
+} else {
+  fetch('/api/task?id=' + encodeURIComponent(id)).then(r=>r.json()).then(d=>{
+    if(!d.ok){ throw new Error(d.error || '上游不可达'); }
+    render(d);
+  }).catch(e=>{
+    const b = document.getElementById('err'); b.style.display='block';
+    b.textContent = '读取失败：' + (e && e.message || e) + '（数据不伪造，请稍后重试）';
+  });
+}
+</script>
+</body>
+</html>

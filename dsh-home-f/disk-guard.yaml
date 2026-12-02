@@ -1,0 +1,14 @@
+# dsh-disk-guard 配置（2026-10-19 装机生成）
+# 优先级：外置 configFile > profile patch 里的 config > 插件默认值
+# 临时目录默认为 <cacheDir>\tmp，npm 缓存默认为 <cacheDir>\npm
+downloadDir: 'D:\DSH_Cache\downloads'
+cacheDir: 'D:\DSH_Cache\cache'
+redirectEnv: true
+writeUserEnvFile: true
+# 2026-10-19：关闭会话提示词注入。目录重定向不依赖它（redirectEnv 独立生效）。
+# 纪律改由 AGENTS.md 顶部「路径纪律」小节承担（常驻、不占会话正文、不重复）。
+# 想恢复：改回 true；或删掉本行并写 I:\DSHHome\disk-guard-prompt.md 自定义正文。
+injectPrompt: false
+cleanupOnBoot: false
+maxAgeDays: 7
+warnC: false

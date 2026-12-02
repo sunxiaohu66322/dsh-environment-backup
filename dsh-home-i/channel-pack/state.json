@@ -1,0 +1,341 @@
+{
+  "accounts": [
+    {
+      "id": "trae-cb37c0be",
+      "provider": "trae",
+      "nickname": "186******88",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_CB37C0BE",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1797179571819,
+      "modelRateLimits": {
+        "deepseek-v4.1-flash": 1795973570973
+      }
+    },
+    {
+      "id": "trae-55073a78",
+      "provider": "trae",
+      "nickname": "191******81",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_55073A78",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1797054841165,
+      "modelRateLimits": {
+        "deepseek-v4.1-flash": 1795970971051
+      }
+    },
+    {
+      "id": "zcode-ec31cc91",
+      "provider": "zcode",
+      "nickname": "zcode-ec31cc91",
+      "enabled": false,
+      "credentialRef": "ZCODE_ACCOUNT_EC31CC91",
+      "createdAt": 1795756051167,
+      "refreshable": true
+    },
+    {
+      "id": "minimax-3e30588b",
+      "provider": "minimax",
+      "nickname": "minimax-3e30588b",
+      "enabled": false,
+      "credentialRef": "MINIMAX_ACCOUNT_3E30588B",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796224110505
+    },
+    {
+      "id": "qoder-8979078e",
+      "provider": "qoder",
+      "nickname": "qoder-8979078e",
+      "enabled": false,
+      "credentialRef": "QODER_ACCOUNT_8979078E",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1798386464000
+    },
+    {
+      "id": "qodercn-f50ae6b5",
+      "provider": "qodercn",
+      "nickname": "qodercn-f50ae6b5",
+      "enabled": false,
+      "credentialRef": "QODERCN_ACCOUNT_F50AE6B5",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1798285184000
+    },
+    {
+      "id": "trae-9cd92aa8",
+      "provider": "trae",
+      "nickname": "177******62",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_9CD92AA8",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1797054841333,
+      "modelRateLimits": {
+        "deepseek-v4.1-flash": 1795973571411
+      }
+    },
+    {
+      "id": "loomy-640021d8",
+      "provider": "loomy",
+      "nickname": "loomy-640021d8",
+      "enabled": true,
+      "credentialRef": "LOOMY_ACCOUNT_640021D8",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1793379708050
+    },
+    {
+      "id": "trae-0441029f",
+      "provider": "trae",
+      "nickname": "193******57",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_0441029F",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1797054841493,
+      "modelRateLimits": {
+        "deepseek-v4.1-flash": 1795971425299
+      }
+    },
+    {
+      "id": "qodercn-24c23e66",
+      "provider": "qodercn",
+      "nickname": "qodercn-24c23e66",
+      "enabled": false,
+      "credentialRef": "QODERCN_ACCOUNT_24C23E66",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1798285184000
+    },
+    {
+      "id": "raccoon-fa813b9b",
+      "provider": "raccoon",
+      "nickname": "RaccoonZoey (2388)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_29EE004E",
+      "refreshable": true,
+      "createdAt": 1795943062354,
+      "expiresAt": 1798535113000,
+      "modelRateLimits": {
+        "sn-deepseek-v4-1-flash-1017": 1796227200000
+      }
+    },
+    {
+      "id": "trae-f91d93fc",
+      "provider": "trae",
+      "nickname": "193******70",
+      "enabled": true,
+      "credentialRef": "TRAE_ACCOUNT_F91D93FC",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1797054841620,
+      "modelRateLimits": {
+        "deepseek-v4.1-flash": 1795972799340
+      }
+    },
+    {
+      "id": "raccoon-8c4c4ac7",
+      "provider": "raccoon",
+      "nickname": "RaccoonOlivia (4681)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_7E93DC3B",
+      "refreshable": true,
+      "createdAt": 1795944176394,
+      "expiresAt": 1798536195000,
+      "modelRateLimits": {
+        "sn-deepseek-v4-1-flash-1017": 1796140800000
+      }
+    },
+    {
+      "id": "raccoon-fb66d7fe",
+      "provider": "raccoon",
+      "nickname": "RaccoonMadison (5503)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_FB66D7FE",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796289307000,
+      "modelRateLimits": {
+        "sn-deepseek-v4-1-flash-1017": 1796140800000
+      }
+    },
+    {
+      "id": "raccoon-d6aa1d92",
+      "provider": "raccoon",
+      "nickname": "RaccoonEmma (7852)",
+      "enabled": false,
+      "credentialRef": "RACCOON_ACCOUNT_D6AA1D92",
+      "createdAt": 1795756051167,
+      "refreshable": true,
+      "expiresAt": 1796126857000,
+      "modelRateLimits": {
+        "sn-deepseek-v4-1-flash-1017": 1796140800000
+      }
+    },
+    {
+      "id": "loomy-663313b3",
+      "provider": "loomy",
+      "nickname": "冬英",
+      "enabled": true,
+      "credentialRef": "LOOMY_ACCOUNT_1F7B5241",
+      "refreshable": false,
+      "createdAt": 1795959023993,
+      "expiresAt": 1797168688242
+    },
+    {
+      "id": "loomy-115125f9",
+      "provider": "loomy",
+      "nickname": "孙晓",
+      "enabled": true,
+      "credentialRef": "LOOMY_ACCOUNT_9BE5A61C",
+      "refreshable": false,
+      "createdAt": 1795959119930,
+      "expiresAt": 1797168735137
+    },
+    {
+      "id": "loomy-1b61c39d",
+      "provider": "loomy",
+      "nickname": "孙晓的苹果",
+      "enabled": true,
+      "credentialRef": "LOOMY_ACCOUNT_0080BA5C",
+      "refreshable": false,
+      "createdAt": 1795959158442,
+      "expiresAt": 1797168790344
+    },
+    {
+      "id": "raccoon-2f9376c7",
+      "provider": "raccoon",
+      "nickname": "RaccoonAiden (0670)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_1745CFBB",
+      "refreshable": true,
+      "createdAt": 1796112483118,
+      "expiresAt": 1798704506000,
+      "modelRateLimits": {
+        "sn-deepseek-v4-1-flash-1017": 1796135410768
+      }
+    },
+    {
+      "id": "raccoon-ebd83396",
+      "provider": "raccoon",
+      "nickname": "RaccoonSophia (6557)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_EAE303E7",
+      "refreshable": true,
+      "createdAt": 1796112535011,
+      "expiresAt": 1798704574000,
+      "modelRateLimits": {
+        "sn-deepseek-v4-1-flash-1017": 1796126139065
+      }
+    },
+    {
+      "id": "raccoon-e8806ba9",
+      "provider": "raccoon",
+      "nickname": "RaccoonDavid (4362)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_FAAFF330",
+      "refreshable": true,
+      "createdAt": 1796112725157,
+      "expiresAt": 1798704739000,
+      "modelRateLimits": {
+        "sn-deepseek-v4-1-flash-1017": 1796126117553
+      }
+    },
+    {
+      "id": "raccoon-b47aa3ac",
+      "provider": "raccoon",
+      "nickname": "RaccoonElijah (5887)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_74E348A2",
+      "refreshable": true,
+      "createdAt": 1796181948726,
+      "expiresAt": 1798774045000
+    },
+    {
+      "id": "raccoon-2fba27bb",
+      "provider": "raccoon",
+      "nickname": "RaccoonWilliam (9428)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_530C9A86",
+      "refreshable": true,
+      "createdAt": 1796182052631,
+      "expiresAt": 1798774081000
+    },
+    {
+      "id": "raccoon-ba1528b4",
+      "provider": "raccoon",
+      "nickname": "RaccoonMatthew (0516)",
+      "enabled": true,
+      "credentialRef": "RACCOON_ACCOUNT_B362AE4A",
+      "refreshable": true,
+      "createdAt": 1796182094838,
+      "expiresAt": 1798774251000
+    }
+  ],
+  "disabledModels": {
+    "loomy": {
+      "spark-x2.6": true,
+      "seedance-2-5": true,
+      "seedance-2-0-fast": true,
+      "seedance-2-0": true,
+      "qwen3.8-flash": true,
+      "Hy4-Flash": true,
+      "DeepSeek-V4.1-Flash": true,
+      "GLM-5.3-Flash": true,
+      "auto": true
+    },
+    "raccoon": {
+      "sn-qwen4-max": true,
+      "sn-glm-5-3": true,
+      "sn-kimi-k3-1-pro": true,
+      "sn-glm-5-3-flash": true,
+      "sn-sensenova-6-8-flash-lite": true
+    },
+    "trae": {
+      "deepseek-V3": true,
+      "code-review-judge": true,
+      "deepseek-V3.1": true,
+      "DeepSeek-V4-Flash": true,
+      "DeepSeek-V4-Pro": true,
+      "DeepSeek-V4-Pro-Official": true,
+      "doubao-2.0-mini": true,
+      "Doubao-Seed-2.0-Code": true,
+      "glm-4.7": true,
+      "glm-5": true,
+      "Doubao-Seed-Code": true,
+      "glm-5.1": true,
+      "glm-5v-turbo": true,
+      "kimi-k2.6": true,
+      "kimi-k2.5": true,
+      "minimax-m2.7": true,
+      "qwen-3.6-plus": true,
+      "qwen-3.5": true,
+      "Doubao-Seed-2.1-Turbo": true,
+      "Doubao-Seed-2.1-Pro": true,
+      "Doubao-Seed-Evolving": true,
+      "glm-5.4": true,
+      "glm-5.3-flash": true,
+      "glm-5.3-flashx": true,
+      "glm-5.3": true,
+      "kimi-k3.1-pro-highspeed": true,
+      "kimi-k3.1-pro": true,
+      "kimi-k3": true,
+      "mimo-v2.6-flash": true,
+      "mimo-v2.6-pro": true,
+      "minimax-m3.1-flash": true,
+      "minimax-m3": true,
+      "step-5-preview": true,
+      "qwen4-max": true,
+      "qwen3.8-flash": true,
+      "qwen3.8-max": true,
+      "multimodal_image_kimi-k2.5": true
+    }
+  },
+  "loomyPermanentLocked": false,
+  "gatewayEnabled": true,
+  "providerOrder": []
+}

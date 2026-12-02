@@ -1,0 +1,39 @@
+﻿BEGIN 2026-12-01T16:38:42
+=== VBS ON DISK (verbatim) ===
+' jarvis-view hidden launcher (ASCII only, no console, restarts node if it exits)
+Dim sh, q, d, nodeExe, srv, logFile, cl
+Set sh = CreateObject("WScript.Shell")
+q = Chr(34)
+d = "G:\Users\Administrator\Documents\deepseek-harness\default-workspace\" & ChrW(30495) & ChrW(36158) & ChrW(32500) & ChrW(26031) & "\jarvis-view"
+nodeExe = q & "C:\Program Files\nodejs\node.exe" & q
+srv = q & d & "\server.mjs" & q
+logFile = q & d & "\server.log" & q
+cl = "cmd.exe /s /c " & q & nodeExe & " " & srv & " >> " & logFile & " 2>&1" & q
+Do
+  sh.Run cl, 0, True
+  WScript.Sleep 3000
+Loop
+vbs_size=572
+=== BACKUPS PRESENT ===
+bak=start-hidden.vbs.bak-20261201-163711 size=223
+=== SUPERVISOR PROCESS ===
+supervisor_wscript_pid=63220
+=== NOW ===
+port_owner_now=21368/node
+ping_now={"ok":true,"pid":21368,"uptimeSec":111}
+=== RESTART TEST: stop node, expect auto-relaunch ===
+ping_before_kill={"ok":true,"pid":21368,"uptimeSec":111}
+killing_node_pid=21368
+port_2s_after_kill=none
+port_11s_after_kill=47648/node
+ping_after_kill={"ok":true,"pid":47648,"uptimeSec":34}
+=== HOMEPAGE ===
+home_len=10982
+home_head=<!DOCTYPE html> <html lang="zh-CN"> <head> <meta charset="utf-8"> <title>贾维斯 · 运行视图</title> <style>   :root{     --bg:#0b0f14; --panel:#1219
+=== OTHER COPIES CHECK ===
+other_dir_exists=False
+=== STATE SUMMARY ===
+parse=ok tasks=14 bots=3 updated=2026-12-01T16:35:00+08:00
+=== LOG TAIL ===
+[jarvis-view] http://127.0.0.1:19200  pid=21368 / [jarvis-view] http://127.0.0.1:19200  pid=47648
+DONE

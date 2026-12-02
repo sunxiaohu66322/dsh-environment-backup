@@ -1,0 +1,1948 @@
+{
+  "version": 1,
+  "botId": "9d78b0f8-89e1-4701-9094-2a5b310e8aae",
+  "cards": [],
+  "sources": [
+    {
+      "name": "probe_tasks",
+      "sqlName": "\"probe_tasks\"",
+      "kind": "url",
+      "source": "http://127.0.0.1:18190/api/tasks",
+      "options": {},
+      "rowCount": 1,
+      "columns": [
+        {
+          "name": "ok",
+          "type": "BOOLEAN",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "true",
+          "max": "true",
+          "sample": [
+            "true"
+          ]
+        },
+        {
+          "name": "count",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "433",
+          "max": "433",
+          "sample": [
+            "433"
+          ]
+        },
+        {
+          "name": "total",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "433",
+          "max": "433",
+          "sample": [
+            "433"
+          ]
+        },
+        {
+          "name": "offset",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "0",
+          "max": "0",
+          "sample": [
+            "0"
+          ]
+        },
+        {
+          "name": "tasks",
+          "type": "STRUCT(task_id VARCHAR, project_id VARCHAR, parent_task_id VARCHAR, subtask_ids VARCHAR[], title VARCHAR, description VARCHAR, status VARCHAR, status_raw VARCHAR, status_source VARCHAR, priority VARCHAR, category VARCHAR, area VARCHAR, progress_pct BIGINT, blocking_reason VARCHAR, pending BIGINT, actor VARCHAR, session_id VARCHAR, origin_turn VARCHAR, evidence VARCHAR, tags VARCHAR[], is_focus BIGINT, is_deleted BIGINT, archived BOOLEAN, run_count BIGINT, latest_run_id VARCHAR, latest_run STRUCT(run_id VARCHAR, task_id VARCHAR, project_id VARCHAR, attempt BIGINT, agent_id VARCHAR, session_id VARCHAR, corr_id VARCHAR, exec_state VARCHAR, result VARCHAR, acceptance VARCHAR, progress_pct BIGINT, started_at TIMESTAMP, ended_at TIMESTAMP, exit_code JSON, error_class VARCHAR, error_msg VARCHAR, log_ref JSON, idem_key VARCHAR, created_at TIMESTAMP, idem_base VARCHAR), external_id VARCHAR, created_at TIMESTAMP, updated_at TIMESTAMP, assignee VARCHAR)[]",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "[{'task_id': n-ff6f275007, 'project_id':"
+          ]
+        },
+        {
+          "name": "truth_source",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "http://127.0.0.1:9134",
+          "max": "http://127.0.0.1:9134",
+          "sample": [
+            "http://127.0.0.1:9134"
+          ]
+        },
+        {
+          "name": "derived",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "七态由 nodes.status + 最近 Run 派生",
+          "max": "七态由 nodes.status + 最近 Run 派生",
+          "sample": [
+            "七态由 nodes.status + 最近 Run 派生"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T12:00:17.725Z"
+    },
+    {
+      "name": "probe_health",
+      "sqlName": "\"probe_health\"",
+      "kind": "url",
+      "source": "http://127.0.0.1:18190/api/health",
+      "options": {},
+      "rowCount": 1,
+      "columns": [
+        {
+          "name": "ok",
+          "type": "BOOLEAN",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "true",
+          "max": "true",
+          "sample": [
+            "true"
+          ]
+        },
+        {
+          "name": "service",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "unified-task-service",
+          "max": "unified-task-service",
+          "sample": [
+            "unified-task-service"
+          ]
+        },
+        {
+          "name": "version",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "1.1",
+          "max": "1.1",
+          "sample": [
+            "1.1"
+          ]
+        },
+        {
+          "name": "port",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "18190",
+          "max": "18190",
+          "sample": [
+            "18190"
+          ]
+        },
+        {
+          "name": "truth_source",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "http://127.0.0.1:9134",
+          "max": "http://127.0.0.1:9134",
+          "sample": [
+            "http://127.0.0.1:9134"
+          ]
+        },
+        {
+          "name": "ledger",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+          "max": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+          "sample": [
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2"
+          ]
+        },
+        {
+          "name": "runs",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "101",
+          "max": "101",
+          "sample": [
+            "101"
+          ]
+        },
+        {
+          "name": "artifacts",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "127",
+          "max": "127",
+          "sample": [
+            "127"
+          ]
+        },
+        {
+          "name": "upstream",
+          "type": "STRUCT(status VARCHAR, db BOOLEAN, dist BOOLEAN, port BIGINT)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'status': ok, 'db': true, 'dist': true,"
+          ]
+        },
+        {
+          "name": "omb_plane_9137",
+          "type": "STRUCT(ok BOOLEAN, \"error\" VARCHAR)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'ok': false, 'error': '<urlopen error ["
+          ]
+        },
+        {
+          "name": "schema",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "ledger-v1+runs.idem_base+task_meta.assignee",
+          "max": "ledger-v1+runs.idem_base+task_meta.assignee",
+          "sample": [
+            "ledger-v1+runs.idem_base+task_meta.assig"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T12:00:59.769Z"
+    },
+    {
+      "name": "probe_stats",
+      "sqlName": "\"probe_stats\"",
+      "kind": "url",
+      "source": "http://127.0.0.1:18190/api/stats",
+      "options": {},
+      "rowCount": 1,
+      "columns": [
+        {
+          "name": "ok",
+          "type": "BOOLEAN",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "true",
+          "max": "true",
+          "sample": [
+            "true"
+          ]
+        },
+        {
+          "name": "tasks_alive",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "433",
+          "max": "433",
+          "sample": [
+            "433"
+          ]
+        },
+        {
+          "name": "pending_proposals",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "352",
+          "max": "352",
+          "sample": [
+            "352"
+          ]
+        },
+        {
+          "name": "by_status7",
+          "type": "STRUCT(\"待规划\" BIGINT, \"已完成\" BIGINT, \"执行中\" BIGINT, \"待审核\" BIGINT, \"待执行\" BIGINT, \"失败\" BIGINT)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'待规划': 368, '已完成': 23, '执行中': 4, '待审核':"
+          ]
+        },
+        {
+          "name": "by_project",
+          "type": "STRUCT(\"(未归属)\" BIGINT, \"p-b0e5dcc0\" BIGINT, \"p-9e11fb9d\" BIGINT, \"p-b256cfa6\" BIGINT, \"p-dad87be2\" BIGINT, \"p-84161f3f\" BIGINT, \"p-f772e6b1\" BIGINT, \"p-aa0f5ce3\" BIGINT, \"p-dea7e0b5\" BIGINT, \"p-727cb450\" BIGINT, \"p-e6dc2204\" BIGINT, \"p-dcdfc4f6\" BIGINT, \"p-e6237726\" BIGINT)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'(未归属)': 368, 'p-b0e5dcc0': 11, 'p-9e11"
+          ]
+        },
+        {
+          "name": "runs_by_state",
+          "type": "STRUCT(cancelled BIGINT, dispatched BIGINT, done BIGINT, failed BIGINT)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'cancelled': 14, 'dispatched': 1, 'done"
+          ]
+        },
+        {
+          "name": "runs_by_acceptance",
+          "type": "STRUCT(REJECTED BIGINT, UNVERIFIED BIGINT, VERIFIED BIGINT)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'REJECTED': 5, 'UNVERIFIED': 86, 'VERIF"
+          ]
+        },
+        {
+          "name": "artifacts",
+          "type": "STRUCT(total BIGINT, verified BIGINT)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'total': 127, 'verified': 10}"
+          ]
+        },
+        {
+          "name": "truth_source",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "http://127.0.0.1:9134",
+          "max": "http://127.0.0.1:9134",
+          "sample": [
+            "http://127.0.0.1:9134"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T12:01:07.613Z"
+    },
+    {
+      "name": "probe_projects",
+      "sqlName": "\"probe_projects\"",
+      "kind": "url",
+      "source": "http://127.0.0.1:18190/api/projects",
+      "options": {},
+      "rowCount": 1,
+      "columns": [
+        {
+          "name": "ok",
+          "type": "BOOLEAN",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "true",
+          "max": "true",
+          "sample": [
+            "true"
+          ]
+        },
+        {
+          "name": "projects",
+          "type": "STRUCT(id VARCHAR, \"name\" VARCHAR, goal VARCHAR, stage_plan STRUCT(\"name\" VARCHAR, cond VARCHAR, weight DOUBLE, pct DOUBLE, \"no\" BIGINT)[], current_stage BIGINT, overall DOUBLE, xmind_path VARCHAR, sync_state VARCHAR, sync_note VARCHAR, session_id VARCHAR, is_deleted BIGINT, created_at TIMESTAMP, updated_at TIMESTAMP, goal_version VARCHAR, goal_updated_at VARCHAR, roadmap_version VARCHAR, roadmap_updated_at VARCHAR, revision BIGINT, next_action VARCHAR, blockers VARCHAR, pending_decisions VARCHAR, evidence_summary VARCHAR, last_verified_at VARCHAR, success_criteria VARCHAR, forbidden_scope VARCHAR, architecture VARCHAR, is_public BIGINT, public_slug VARCHAR, last_synced_revision BIGINT, folder_path VARCHAR, files_path VARCHAR, task_count BIGINT)[]",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "[{'id': p-e6237726, 'name': '[OMB 总控] 执行"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T12:01:08.392Z"
+    },
+    {
+      "name": "artifacts",
+      "sqlName": "\"artifacts\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+      "options": {
+        "table": "main.artifacts"
+      },
+      "rowCount": 143,
+      "columns": [
+        {
+          "name": "artifact_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 131,
+          "min": "art-060b64f14e",
+          "max": "art-ff3149b870",
+          "sample": [
+            "art-8fabaaeb41",
+            "art-e6d52f969b",
+            "art-3827e17105"
+          ]
+        },
+        {
+          "name": "run_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 56,
+          "min": "run-03c60355b077",
+          "max": "run-ff8013031780",
+          "sample": [
+            "run-cb9958a1dcc6",
+            "run-8eb3fef429cf",
+            "run-9400ac666c17"
+          ]
+        },
+        {
+          "name": "task_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 50,
+          "min": "n-012f672898",
+          "max": "n-ff6f275007",
+          "sample": [
+            "n-40f39bf5be",
+            "n-9e70330cfc",
+            "n-d097b73ddf"
+          ]
+        },
+        {
+          "name": "path",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 74,
+          "min": "D:\\DSH_Cache\\cache\\tmp\\omb-a-isolated\\task-workspaces\\3c2c3a3d-5569-46e5-bc8f-85971219e523\\59121ef1-90e7-4b75-a4d4-06d11831468d\\README-项目说明.md",
+          "max": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\omb-acp-work\\采集器实测日志.md",
+          "sample": [
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2",
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2",
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2"
+          ]
+        },
+        {
+          "name": "type",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 9,
+          "min": "db",
+          "max": "txt",
+          "sample": [
+            "jsonl",
+            "db",
+            "json"
+          ]
+        },
+        {
+          "name": "sha256",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 108,
+          "min": "00f24a8f8f32388400f55370e2c6d0a4ffeff49ce6c3a157546b42d079935b02",
+          "max": "fd1c4bc7523f2a85d845697554ee9368c5927deaec32d12d6b7b1f6483de18ce",
+          "sample": [
+            "986f3f8dba4f560d0f9f8aa83bdde44a5ca5769d",
+            "15f5890d445cf018765862fca7771c6ed81e31b3",
+            "cd886fc0a0041f798df6eccc400f96f6fe232cc8"
+          ]
+        },
+        {
+          "name": "bytes",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 73,
+          "min": "8",
+          "max": "339968",
+          "sample": [
+            "32",
+            "100",
+            "8032"
+          ]
+        },
+        {
+          "name": "verified",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 2,
+          "min": "0",
+          "max": "1",
+          "sample": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "external_url",
+          "type": "VARCHAR",
+          "nullPct": 100,
+          "approxUnique": 0,
+          "min": null,
+          "max": null,
+          "sample": []
+        },
+        {
+          "name": "created_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 68,
+          "min": "2026-11-29T22:16:29",
+          "max": "2026-12-01T23:37:59",
+          "sample": [
+            "2026-11-29T22:16:29",
+            "2026-11-29T22:31:31",
+            "2026-11-29T22:34:28"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T15:38:01.414Z"
+    },
+    {
+      "name": "audit",
+      "sqlName": "\"audit\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+      "options": {
+        "table": "main.audit"
+      },
+      "rowCount": 823,
+      "columns": [
+        {
+          "name": "event_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 945,
+          "min": "accept:run-0cf43e814cdc",
+          "max": "task:n-ff6f275007:created",
+          "sample": [
+            "project:p-827a75d4:bad0ad",
+            "task:n-0a4a5ab937:created",
+            "task:n-64baff1aa5:patch:5dfd03e1"
+          ]
+        },
+        {
+          "name": "ts",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 333,
+          "min": "2026-11-29T22:14:39",
+          "max": "2026-12-01T23:38:00",
+          "sample": [
+            "2026-11-29T22:16:29",
+            "2026-11-29T22:16:32",
+            "2026-11-29T22:16:37"
+          ]
+        },
+        {
+          "name": "task_id",
+          "type": "VARCHAR",
+          "nullPct": 4,
+          "approxUnique": 130,
+          "min": "n-012f672898",
+          "max": "n-ff6f275007",
+          "sample": [
+            "n-40f39bf5be",
+            "n-e5ef925dea",
+            "n-3edfa829a7"
+          ]
+        },
+        {
+          "name": "run_id",
+          "type": "VARCHAR",
+          "nullPct": 36.6,
+          "approxUnique": 136,
+          "min": "run-03c60355b077",
+          "max": "run-ff8013031780",
+          "sample": [
+            "run-cb9958a1dcc6",
+            "run-8eb3fef429cf",
+            "run-bd6cbec05b64"
+          ]
+        },
+        {
+          "name": "actor",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 28,
+          "min": "agent",
+          "max": "命令行工程师",
+          "sample": [
+            "cli:verify",
+            "system:verify-cleanup",
+            "planner:e-planner"
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 23,
+          "min": "ACCEPT",
+          "max": "TASK_PATCHED",
+          "sample": [
+            "TASK_PATCHED",
+            "ASSIGNED",
+            "CONFIRMED"
+          ]
+        },
+        {
+          "name": "from_val",
+          "type": "VARCHAR",
+          "nullPct": 66.1,
+          "approxUnique": 38,
+          "min": "00f5dd11b7c4c3bb6fdf1f92d2e75159c865f8732612019d7ecc89cc56180075",
+          "max": "执行中",
+          "sample": [
+            "run-742972287731",
+            "INBOX",
+            "98ef54a65b20ba17c3698cf211635314d7a48941"
+          ]
+        },
+        {
+          "name": "to_val",
+          "type": "VARCHAR",
+          "nullPct": 3.4,
+          "approxUnique": 263,
+          "min": "",
+          "max": "阻塞",
+          "sample": [
+            "待执行",
+            "p-e78fbb3f",
+            "e3e4e83dd6dd32feba0c2ee2c33965afe6560537"
+          ]
+        },
+        {
+          "name": "payload",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 455,
+          "min": "{\"attempt\": 1, \"corr_id\": \"corr-001329f629c6\", \"session_id\": \"\"}",
+          "max": "{}",
+          "sample": [
+            "{\"path\": \"D:\\\\DSH_Cache\\\\cache\\\\tmp\\\\tea",
+            "{\"ok\": true, \"path\": \"D:\\\\DSH_Cache\\\\cac",
+            "{\"attempt\": 1, \"corr_id\": \"corr-e93e58cc"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T15:38:01.495Z"
+    },
+    {
+      "name": "delegations",
+      "sqlName": "\"delegations\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+      "options": {
+        "table": "main.delegations"
+      },
+      "rowCount": 9,
+      "columns": [
+        {
+          "name": "delegation_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 10,
+          "min": "dlg-08652091bb",
+          "max": "dlg-e8e0998fc2",
+          "sample": [
+            "dlg-46faeb1573",
+            "dlg-c345bc10db",
+            "dlg-2e101bce72"
+          ]
+        },
+        {
+          "name": "owner",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "human:yg",
+          "max": "human:yg",
+          "sample": [
+            "human:yg"
+          ]
+        },
+        {
+          "name": "project_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "p-e6237726",
+          "max": "p-e6237726",
+          "sample": [
+            "p-e6237726"
+          ]
+        },
+        {
+          "name": "workdir",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 3,
+          "min": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\omb-acp-work",
+          "max": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\omb-acp-work\\worker-cli-2",
+          "sample": [
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2",
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2",
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2"
+          ]
+        },
+        {
+          "name": "allow_ops",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "[\"read_files_in_scope\", \"write_files_in_scope\", \"run_tests\", \"create_tasks\", \"assign_bots\", \"retry_failures\", \"verify_artifacts\", \"create_next_task\"]",
+          "max": "[\"read_files_in_scope\", \"write_files_in_scope\", \"run_tests\", \"create_tasks\", \"assign_bots\", \"retry_failures\", \"verify_artifacts\", \"create_next_task\"]",
+          "sample": [
+            "[\"read_files_in_scope\", \"write_files_in_"
+          ]
+        },
+        {
+          "name": "deny_ops",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "[\"delete_outside_scope\", \"modify_production_config\", \"modify_permissions\", \"read_approval_secret\", \"send_external_messages\", \"upgrade_dsh\", \"expand_scope\", \"self_approve\"]",
+          "max": "[\"delete_outside_scope\", \"modify_production_config\", \"modify_permissions\", \"read_approval_secret\", \"send_external_messages\", \"upgrade_dsh\", \"expand_scope\", \"self_approve\"]",
+          "sample": [
+            "[\"delete_outside_scope\", \"modify_product"
+          ]
+        },
+        {
+          "name": "starts_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 7,
+          "min": "2026-11-30T17:02:25",
+          "max": "2026-12-01T23:27:13",
+          "sample": [
+            "2026-11-30T18:01:09",
+            "2026-12-01T21:09:04",
+            "2026-11-30T17:02:25"
+          ]
+        },
+        {
+          "name": "ends_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 10,
+          "min": "2026-11-30T18:02:25",
+          "max": "2026-12-02T00:07:13",
+          "sample": [
+            "2026-11-30T18:05:11",
+            "2026-12-01T20:12:44",
+            "2026-11-30T18:31:09"
+          ]
+        },
+        {
+          "name": "max_tasks",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 6,
+          "min": "2",
+          "max": "20",
+          "sample": [
+            "6",
+            "5",
+            "20"
+          ]
+        },
+        {
+          "name": "max_parallel",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 3,
+          "min": "1",
+          "max": "3",
+          "sample": [
+            "1",
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "max_retries",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "2",
+          "max": "2",
+          "sample": [
+            "2"
+          ]
+        },
+        {
+          "name": "task_timeout_sec",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "600",
+          "max": "600",
+          "sample": [
+            "600"
+          ]
+        },
+        {
+          "name": "total_minutes",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 5,
+          "min": "30",
+          "max": "90",
+          "sample": [
+            "40",
+            "90",
+            "60"
+          ]
+        },
+        {
+          "name": "revoked_at",
+          "type": "VARCHAR",
+          "nullPct": 88.9,
+          "approxUnique": 1,
+          "min": "2026-11-30T17:02:43",
+          "max": "2026-11-30T17:02:43",
+          "sample": [
+            "2026-11-30T17:02:43"
+          ]
+        },
+        {
+          "name": "revoked_by",
+          "type": "VARCHAR",
+          "nullPct": 88.9,
+          "approxUnique": 1,
+          "min": "human:yg",
+          "max": "human:yg",
+          "sample": [
+            "human:yg"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 7,
+          "min": "2026-11-30T17:02:25",
+          "max": "2026-12-01T23:27:13",
+          "sample": [
+            "2026-11-30T17:02:25",
+            "2026-11-30T18:52:58",
+            "2026-11-30T18:56:17"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T15:38:01.611Z"
+    },
+    {
+      "name": "events",
+      "sqlName": "\"events\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+      "options": {
+        "table": "main.events"
+      },
+      "rowCount": 70,
+      "columns": [
+        {
+          "name": "event_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 66,
+          "min": "evt-test-0001",
+          "max": "task.approved:n-ff6f275007",
+          "sample": [
+            "run:run-a374c3498fb0:SUCCEEDED",
+            "run:run-1a682d9b61ef:FAILED",
+            "task.approved:"
+          ]
+        },
+        {
+          "name": "kind",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 5,
+          "min": "run.completed",
+          "max": "x",
+          "sample": [
+            "run.succeeded",
+            "x",
+            "task.approved"
+          ]
+        },
+        {
+          "name": "task_id",
+          "type": "VARCHAR",
+          "nullPct": 1.4,
+          "approxUnique": 46,
+          "min": "n-06d88d8c6e",
+          "max": "n-ff6f275007",
+          "sample": [
+            "n-5717f842e0",
+            "n-fcd30f3f32",
+            "n-fc13a13e70"
+          ]
+        },
+        {
+          "name": "run_id",
+          "type": "VARCHAR",
+          "nullPct": 35.7,
+          "approxUnique": 52,
+          "min": "run-06f8cee3190b",
+          "max": "run-ff8013031780",
+          "sample": [
+            "run-demo",
+            "run-452df4856c9b",
+            "run-a374c3498fb0"
+          ]
+        },
+        {
+          "name": "payload",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 57,
+          "min": "{\"approved_by\": \"delegation:retry\", \"trace_id\": \"tr-full34b2f7c42e994\", \"kind\": \"task.approved\", \"event_id\": \"task.approved:\", \"task_id\": \"n-3df55f155e\"}",
+          "max": "{\"task_id\": \"n-aed92e04ec\", \"event_id\": \"evt-test-0001\", \"run_id\": \"run-demo\", \"kind\": \"run.completed\"}",
+          "sample": [
+            "{\"event_id\": \"run:run-452df4856c9b:SUCCE",
+            "{\"event_id\": \"run:run-a374c3498fb0:SUCCE",
+            "{\"event_id\": \"task.approved:n-fc13a13e70"
+          ]
+        },
+        {
+          "name": "result",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 43,
+          "min": "null",
+          "max": "{\"skipped\": true, \"reason\": \"已有进行中 Run run-8cef6242a080，不重复派工\"}",
+          "sample": [
+            "{\"action\": \"new_task\", \"reason\": \"该事件 ki",
+            "{\"action\": \"new_task\", \"reason\": \"账本数据模型",
+            "{\"note\": \"stage4 清理旧事件\"}"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 72,
+          "min": "2026-11-30T15:49:29",
+          "max": "2026-12-01T23:38:00",
+          "sample": [
+            "2026-11-30T16:08:20",
+            "2026-11-30T16:24:16",
+            "2026-11-30T17:05:26"
+          ]
+        },
+        {
+          "name": "state",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 3,
+          "min": "done",
+          "max": "pending",
+          "sample": [
+            "done",
+            "failed",
+            "pending"
+          ]
+        },
+        {
+          "name": "attempts",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 4,
+          "min": "0",
+          "max": "3",
+          "sample": [
+            "2",
+            "1",
+            "3"
+          ]
+        },
+        {
+          "name": "claimed_at",
+          "type": "VARCHAR",
+          "nullPct": 38.6,
+          "approxUnique": 36,
+          "min": "2026-11-30T16:09:06",
+          "max": "2026-11-30T20:28:56",
+          "sample": [
+            "2026-11-30T16:09:06",
+            "2026-11-30T18:55:37",
+            "2026-11-30T17:06:38"
+          ]
+        },
+        {
+          "name": "claimed_by",
+          "type": "VARCHAR",
+          "nullPct": 100,
+          "approxUnique": 0,
+          "min": null,
+          "max": null,
+          "sample": []
+        },
+        {
+          "name": "updated_at",
+          "type": "VARCHAR",
+          "nullPct": 38.6,
+          "approxUnique": 37,
+          "min": "2026-11-30T16:09:16",
+          "max": "2026-11-30T20:30:57",
+          "sample": [
+            "2026-11-30T16:23:43",
+            "2026-11-30T16:24:05",
+            "2026-11-30T18:05:08"
+          ]
+        },
+        {
+          "name": "last_error",
+          "type": "VARCHAR",
+          "nullPct": 38.6,
+          "approxUnique": 2,
+          "min": "",
+          "max": "OMB 决策超时（120 秒无有效 JSON）",
+          "sample": [
+            "",
+            "OMB 决策超时（120 秒无有效 JSON）"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T15:38:01.706Z"
+    },
+    {
+      "name": "runs",
+      "sqlName": "\"runs\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+      "options": {
+        "table": "main.runs"
+      },
+      "rowCount": 124,
+      "columns": [
+        {
+          "name": "run_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 136,
+          "min": "run-03c60355b077",
+          "max": "run-ff8013031780",
+          "sample": [
+            "run-ba00e3bda8a9",
+            "run-2dcfa3fd81c5",
+            "run-2340fb961f1c"
+          ]
+        },
+        {
+          "name": "task_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 75,
+          "min": "n-012f672898",
+          "max": "n-ff6f275007",
+          "sample": [
+            "n-40f39bf5be",
+            "n-e5ef925dea",
+            "n-3edfa829a7"
+          ]
+        },
+        {
+          "name": "project_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 15,
+          "min": "",
+          "max": "p-f772e6b1",
+          "sample": [
+            "p-36b9fed9",
+            "p-dad87be2",
+            "p-727cb450"
+          ]
+        },
+        {
+          "name": "attempt",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 10,
+          "min": "1",
+          "max": "9",
+          "sample": [
+            "1",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "name": "agent_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 20,
+          "min": "agent-cli-runner",
+          "max": "x",
+          "sample": [
+            "omb-bot-1",
+            "x",
+            "cli:demo"
+          ]
+        },
+        {
+          "name": "session_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 4,
+          "min": "",
+          "max": "sess-verify-1",
+          "sample": [
+            "dsh-sess-dboard-001",
+            "dsh-sess-shot-001",
+            ""
+          ]
+        },
+        {
+          "name": "corr_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 111,
+          "min": "corr-001329f629c6",
+          "max": "corr-fd906dee126d",
+          "sample": [
+            "corr-907506048edb",
+            "corr-6478ac67135f",
+            "corr-90fe94dd4ac4"
+          ]
+        },
+        {
+          "name": "exec_state",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 3,
+          "min": "cancelled",
+          "max": "failed",
+          "sample": [
+            "cancelled",
+            "done",
+            "failed"
+          ]
+        },
+        {
+          "name": "result",
+          "type": "VARCHAR",
+          "nullPct": 4.8,
+          "approxUnique": 4,
+          "min": "CANCELLED",
+          "max": "SUCCEEDED",
+          "sample": [
+            "SUCCEEDED",
+            "NOT_RUN",
+            "CANCELLED"
+          ]
+        },
+        {
+          "name": "acceptance",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 3,
+          "min": "REJECTED",
+          "max": "VERIFIED",
+          "sample": [
+            "UNVERIFIED",
+            "REJECTED",
+            "VERIFIED"
+          ]
+        },
+        {
+          "name": "progress_pct",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 2,
+          "min": "0",
+          "max": "100",
+          "sample": [
+            "100",
+            "0",
+            "55"
+          ]
+        },
+        {
+          "name": "started_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 105,
+          "min": "2026-11-29T22:16:28",
+          "max": "2026-12-01T23:37:35",
+          "sample": [
+            "2026-11-29T22:16:31",
+            "2026-11-29T22:16:33",
+            "2026-11-29T22:23:41"
+          ]
+        },
+        {
+          "name": "ended_at",
+          "type": "VARCHAR",
+          "nullPct": 4.8,
+          "approxUnique": 101,
+          "min": "2026-11-29T22:16:30",
+          "max": "2026-12-01T23:37:59",
+          "sample": [
+            "2026-11-29T22:16:31",
+            "2026-11-29T22:25:42",
+            "2026-11-29T22:48:02"
+          ]
+        },
+        {
+          "name": "exit_code",
+          "type": "BIGINT",
+          "nullPct": 81.5,
+          "approxUnique": 2,
+          "min": "0",
+          "max": "1",
+          "sample": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "name": "error_class",
+          "type": "VARCHAR",
+          "nullPct": 54,
+          "approxUnique": 13,
+          "min": "CANCELLED",
+          "max": "WORKDIR_OUT_OF_ALLOWED_ROOTS",
+          "sample": [
+            "TEST_FAIL",
+            "CANCELLED",
+            "SMOKE"
+          ]
+        },
+        {
+          "name": "error_msg",
+          "type": "VARCHAR",
+          "nullPct": 62.9,
+          "approxUnique": 16,
+          "min": "P0 取消测试",
+          "max": "模拟超时",
+          "sample": [
+            "服务重启/异常中断遗留，未结算",
+            "模拟执行失败",
+            "P0 取消测试"
+          ]
+        },
+        {
+          "name": "log_ref",
+          "type": "VARCHAR",
+          "nullPct": 100,
+          "approxUnique": 0,
+          "min": null,
+          "max": null,
+          "sample": []
+        },
+        {
+          "name": "idem_key",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 143,
+          "min": "004a3b523a23b2d53fdf2459c996488a537f3268a46bf68cd29eb9c764a7cc5a",
+          "max": "ff69b86d7dc1624115672b2b428e87c5d3fa3a12f5c131b835d61f34004086c7",
+          "sample": [
+            "7c39101c0ac0c44888197af81d2d690b2d539da3",
+            "4bb09f52616075a8e4bf8ff128efd0cbeb3f7935",
+            "7e606454a25cea0b234273851f89a1af4d6d3efa"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 105,
+          "min": "2026-11-29T22:16:28",
+          "max": "2026-12-01T23:37:35",
+          "sample": [
+            "2026-11-29T22:48:11",
+            "2026-11-29T22:48:12",
+            "2026-11-30T00:31:30"
+          ]
+        },
+        {
+          "name": "idem_base",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 85,
+          "min": "01893b2e25e90dd4685fad5284043b00fd7a6e84c767799c7977e998492088de",
+          "max": "fb152876e26b195239a42e28eff7d9564948bbefb5521394cc4e106a9c53dc53",
+          "sample": [
+            "c42b240c8f3f0871e062b025744d0b16fb0b89fd",
+            "849a838d820ddd4ca2177f484cb9e2f182c8cb29",
+            "21351aff6084646d2ae3cfa3727b75c2a6da0d8d"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T15:38:01.857Z"
+    },
+    {
+      "name": "task_meta",
+      "sqlName": "\"task_meta\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+      "options": {
+        "table": "main.task_meta"
+      },
+      "rowCount": 127,
+      "columns": [
+        {
+          "name": "task_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 130,
+          "min": "n-012f672898",
+          "max": "n-ff6f275007",
+          "sample": [
+            "n-49d9f3cc3f",
+            "n-d90b2e952c",
+            "n-b283ec71c0"
+          ]
+        },
+        {
+          "name": "external_id",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 143,
+          "min": "ombtask:n-012f672898",
+          "max": "ombtask:n-ff6f275007",
+          "sample": [
+            "ombtask:n-0a4a5ab937",
+            "ombtask:n-e5ef925dea",
+            "ombtask:n-9b648503fa"
+          ]
+        },
+        {
+          "name": "plane_issue_id",
+          "type": "VARCHAR",
+          "nullPct": 100,
+          "approxUnique": 0,
+          "min": null,
+          "max": null,
+          "sample": []
+        },
+        {
+          "name": "created_by_service",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 12,
+          "min": "agent",
+          "max": "planner:e-planner",
+          "sample": [
+            "agent",
+            "cli:demo",
+            "human:yg"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 130,
+          "min": "2026-11-29T22:14:41",
+          "max": "2026-12-01T23:27:36",
+          "sample": [
+            "2026-11-29T22:16:32",
+            "2026-11-29T22:23:39",
+            "2026-11-29T22:25:35"
+          ]
+        },
+        {
+          "name": "updated_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 89,
+          "min": "2026-11-29T22:16:36",
+          "max": "2026-12-01T23:38:00",
+          "sample": [
+            "2026-11-29T22:38:03",
+            "2026-11-29T22:31:39",
+            "2026-11-29T22:31:38"
+          ]
+        },
+        {
+          "name": "assignee",
+          "type": "VARCHAR",
+          "nullPct": 28.3,
+          "approxUnique": 21,
+          "min": "agent-cli-runner",
+          "max": "x",
+          "sample": [
+            "cli:verify",
+            "dsh-agent-1",
+            "agent-cli-runner"
+          ]
+        },
+        {
+          "name": "assignee_at",
+          "type": "VARCHAR",
+          "nullPct": 28.3,
+          "approxUnique": 82,
+          "min": "2026-11-29T22:14:41",
+          "max": "2026-12-01T23:37:35",
+          "sample": [
+            "2026-11-29T22:25:35",
+            "2026-11-29T22:31:27",
+            "2026-11-29T22:48:12"
+          ]
+        },
+        {
+          "name": "last_run_id",
+          "type": "VARCHAR",
+          "nullPct": 36.2,
+          "approxUnique": 85,
+          "min": "run-03c60355b077",
+          "max": "run-fe1a9ff006d9",
+          "sample": [
+            "run-92fa2690eb82",
+            "run-9c559bc52cdf",
+            "run-c8a534d899ac"
+          ]
+        },
+        {
+          "name": "deleted",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 2,
+          "min": "0",
+          "max": "1",
+          "sample": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "stage_no",
+          "type": "BIGINT",
+          "nullPct": 90.6,
+          "approxUnique": 2,
+          "min": "-1",
+          "max": "1",
+          "sample": [
+            "-1",
+            "1"
+          ]
+        },
+        {
+          "name": "task_type",
+          "type": "VARCHAR",
+          "nullPct": 96.1,
+          "approxUnique": 1,
+          "min": "sub",
+          "max": "sub",
+          "sample": [
+            "sub"
+          ]
+        },
+        {
+          "name": "delegation_id",
+          "type": "VARCHAR",
+          "nullPct": 83.5,
+          "approxUnique": 10,
+          "min": "dlg-08652091bb",
+          "max": "dlg-e8e0998fc2",
+          "sample": [
+            "dlg-9836cd8754",
+            "dlg-d7b35df534",
+            "dlg-08652091bb"
+          ]
+        },
+        {
+          "name": "trace_id",
+          "type": "VARCHAR",
+          "nullPct": 66.1,
+          "approxUnique": 41,
+          "min": "tr-058b03703d024571b00d",
+          "max": "tr-ui-b5aa2f5e1c27",
+          "sample": [
+            "tr-6bf92a00fb1549fc8c0e",
+            "tr-6991d3a67d8d4a6597e5",
+            "tr-par26d481b3ff63"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T15:38:01.959Z"
+    },
+    {
+      "name": "probe_caps",
+      "sqlName": "\"probe_caps\"",
+      "kind": "url",
+      "source": "http://127.0.0.1:18190/api/capabilities",
+      "options": {},
+      "rowCount": 1,
+      "columns": [
+        {
+          "name": "ok",
+          "type": "BOOLEAN",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "true",
+          "max": "true",
+          "sample": [
+            "true"
+          ]
+        },
+        {
+          "name": "service",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "unified-task-service",
+          "max": "unified-task-service",
+          "sample": [
+            "unified-task-service"
+          ]
+        },
+        {
+          "name": "version",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "1.1",
+          "max": "1.1",
+          "sample": [
+            "1.1"
+          ]
+        },
+        {
+          "name": "truth_source",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "http://127.0.0.1:9134",
+          "max": "http://127.0.0.1:9134",
+          "sample": [
+            "http://127.0.0.1:9134"
+          ]
+        },
+        {
+          "name": "ledger",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+          "max": "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2\\C-task\\ledger.db",
+          "sample": [
+            "D:\\DSH_Cache\\cache\\tmp\\team-workspace-v2"
+          ]
+        },
+        {
+          "name": "contract",
+          "type": "STRUCT(execution_completed_neq_accepted VARCHAR, append_only_runs VARCHAR, no_second_task_db VARCHAR)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'execution_completed_neq_accepted': 'Ru"
+          ]
+        },
+        {
+          "name": "endpoints",
+          "type": "STRUCT(\"GET /api/health\" VARCHAR, \"GET /api/capabilities\" VARCHAR, \"GET /api/statuses\" VARCHAR, \"GET /api/stats\" VARCHAR, \"GET|POST /api/projects\" VARCHAR, \"GET /api/projects/{pid}\" VARCHAR, \"GET /api/projects/{pid}/tasks\" VARCHAR, \"POST /api/projects/{pid}/attach\" VARCHAR, \"POST /api/projects/{pid}/settle\" VARCHAR, \"POST /api/projects/{pid}/confirm\" VARCHAR, \"GET|POST /api/tasks\" VARCHAR, \"GET|PATCH /api/tasks/{id}\" VARCHAR, \"GET /api/tasks/{id}/tree\" VARCHAR, \"POST /api/tasks/{id}/assign\" VARCHAR, \"POST /api/tasks/{id}/progress\" VARCHAR, \"POST /api/tasks/{id}/runs\" VARCHAR, \"POST /api/tasks/{id}/retry\" VARCHAR, \"POST /api/tasks/{id}/accept\" VARCHAR, \"POST /api/tasks/{id}/reject\" VARCHAR, \"POST /api/tasks/{id}/confirm\" VARCHAR, \"DELETE /api/tasks/{id}\" VARCHAR, \"POST /api/dispatch/next\" VARCHAR, \"GET|PATCH /api/runs/{id}\" VARCHAR, \"POST /api/tasks/{id}/artifacts\" VARCHAR, \"GET /api/artifacts/{id}/verify\" VARCHAR)",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "sample": [
+            "{'GET /api/health': 服务+双上游探活, 'GET /api/"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T12:05:48.389Z"
+    },
+    {
+      "name": "ingest_state",
+      "sqlName": "\"ingest_state\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\logs-center\\index.db",
+      "options": {
+        "table": "main.ingest_state"
+      },
+      "rowCount": 7,
+      "columns": [
+        {
+          "name": "raw_file",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 6,
+          "min": "D:\\DSH_Cache\\logs-center\\raw\\20261130\\dsh-cli.jsonl",
+          "max": "D:\\DSH_Cache\\logs-center\\raw\\20261201\\task-service.jsonl",
+          "sample": [
+            "D:\\DSH_Cache\\logs-center\\raw\\20261130\\om",
+            "D:\\DSH_Cache\\logs-center\\raw\\20261201\\cl",
+            "D:\\DSH_Cache\\logs-center\\raw\\20261130\\re"
+          ]
+        },
+        {
+          "name": "offset",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 7,
+          "min": "6",
+          "max": "523",
+          "sample": [
+            "82",
+            "15",
+            "523"
+          ]
+        },
+        {
+          "name": "mtime",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 6,
+          "min": "1796145100169",
+          "max": "1796145100299",
+          "sample": [
+            "1796145100265",
+            "1796145100178",
+            "1796145100188"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T17:23:43.377Z"
+    },
+    {
+      "name": "logs",
+      "sqlName": "\"logs\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\logs-center\\index.db",
+      "options": {
+        "table": "main.logs"
+      },
+      "rowCount": 935,
+      "columns": [
+        {
+          "name": "id",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 1136,
+          "min": "1",
+          "max": "935",
+          "sample": [
+            "3",
+            "4",
+            "10"
+          ]
+        },
+        {
+          "name": "ts",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 883,
+          "min": "2026-11-30T10:01:09.913Z",
+          "max": "2026-12-01T17:11:39.965Z",
+          "sample": [
+            "2026-11-30T10:12:06.911Z",
+            "2026-11-30T10:14:18.814Z",
+            "2026-11-30T10:14:31.001Z"
+          ]
+        },
+        {
+          "name": "level",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 2,
+          "min": "error",
+          "max": "info",
+          "sample": [
+            "info",
+            "error"
+          ]
+        },
+        {
+          "name": "service",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 5,
+          "min": "cli-worker",
+          "max": "task-service",
+          "sample": [
+            "task-service",
+            "cli-worker",
+            "dsh-cli"
+          ]
+        },
+        {
+          "name": "component",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 9,
+          "min": "acp",
+          "max": "task",
+          "sample": [
+            "acp",
+            "consumer",
+            "dispatch"
+          ]
+        },
+        {
+          "name": "operation",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 21,
+          "min": "acp.initialized",
+          "max": "worker.run.start",
+          "sample": [
+            "acp.initialized",
+            "event.claimed",
+            "omb.decision"
+          ]
+        },
+        {
+          "name": "trace_id",
+          "type": "VARCHAR",
+          "nullPct": 16.7,
+          "approxUnique": 56,
+          "min": "tr-058b03703d024571b00d",
+          "max": "tr-ui-b5aa2f5e1c27",
+          "sample": [
+            "tr-6bf92a00fb1549fc8c0e",
+            "tr-6991d3a67d8d4a6597e5",
+            "tr-par26d481b3ff63"
+          ]
+        },
+        {
+          "name": "span_id",
+          "type": "VARCHAR",
+          "nullPct": 99.3,
+          "approxUnique": 3,
+          "min": "call_c2e7c764b67c4a25bf284cca",
+          "max": "rq-3",
+          "sample": [
+            "call_c2e7c764b67c4a25bf284cca",
+            "chatcmpl-tool-b1e701194a13590b",
+            "rq-3"
+          ]
+        },
+        {
+          "name": "task_id",
+          "type": "VARCHAR",
+          "nullPct": 55.6,
+          "approxUnique": 68,
+          "min": "T-DEMO-1",
+          "max": "p01-probe-a",
+          "sample": [
+            "T-DEMO-2",
+            "n-e900fc943d",
+            "n-537bafc7fd"
+          ]
+        },
+        {
+          "name": "run_id",
+          "type": "VARCHAR",
+          "nullPct": 66.3,
+          "approxUnique": 62,
+          "min": "--workdir",
+          "max": "run-ff8013031780",
+          "sample": [
+            "R-DEMO-1",
+            "R-DEMO-2",
+            "run-0d9346fd116f"
+          ]
+        },
+        {
+          "name": "artifact_id",
+          "type": "VARCHAR",
+          "nullPct": 88.8,
+          "approxUnique": 84,
+          "min": "art-09b696990d",
+          "max": "art-ff3149b870",
+          "sample": [
+            "art-5c925bf108",
+            "art-9e5665f497",
+            "art-09b696990d"
+          ]
+        },
+        {
+          "name": "event_id",
+          "type": "VARCHAR",
+          "nullPct": 92.1,
+          "approxUnique": 27,
+          "min": "run:run-0d9346fd116f:SUCCEEDED",
+          "max": "task.approved:n-fc13a13e70",
+          "sample": [
+            "task.approved:n-ac15bf2693",
+            "run:run-89fc9226ec4d:SUCCEEDED",
+            "run:run-9545bc4a4b07:SUCCEEDED"
+          ]
+        },
+        {
+          "name": "bot_id",
+          "type": "VARCHAR",
+          "nullPct": 88.3,
+          "approxUnique": 14,
+          "min": "dsh-cli-worker",
+          "max": "w2",
+          "sample": [
+            "omb-ledger-exec",
+            "omb-ledger-exec2",
+            "p2-w2"
+          ]
+        },
+        {
+          "name": "session_id",
+          "type": "VARCHAR",
+          "nullPct": 44.1,
+          "approxUnique": 4,
+          "min": "11e5f305-4b3b-4ce2-8b05-e3f767137bfb",
+          "max": "72b73b2b-dc39-401f-89a8-6cbfcf0a7795",
+          "sample": [
+            "11e5f305-4b3b-4ce2-8b05-e3f767137bfb",
+            "72b73b2b-dc39-401f-89a8-6cbfcf0a7795",
+            "3c5a04c4-b804-4dce-8674-74e6fdc3366d"
+          ]
+        },
+        {
+          "name": "actor",
+          "type": "VARCHAR",
+          "nullPct": 18.6,
+          "approxUnique": 32,
+          "min": "agent",
+          "max": "命令行工程师2号",
+          "sample": [
+            "omb:relay",
+            "relay-15528",
+            "relay-31976"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 10,
+          "min": "FAILED",
+          "max": "started",
+          "sample": [
+            "SUCCEEDED",
+            "FAILED",
+            "failed"
+          ]
+        },
+        {
+          "name": "error_code",
+          "type": "VARCHAR",
+          "nullPct": 95.4,
+          "approxUnique": 10,
+          "min": "EXEC_TIMEOUT",
+          "max": "WORKER_CRASH",
+          "sample": [
+            "WORKDIR_NOT_FOUND",
+            "EXIT_1",
+            "WORKER_CRASH"
+          ]
+        },
+        {
+          "name": "error_message",
+          "type": "VARCHAR",
+          "nullPct": 97.3,
+          "approxUnique": 13,
+          "min": "ReferenceError: Cannot access 'three' before initialization\n    at file:///G:/Users/Administrator/Documents/deepseek-harness/default-workspace/%E7%9C%9F%E8%B4%BE%E7%BB%B4%E6%96%AF/cli-worker.mjs:475:74\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)",
+          "max": "{\"real\":\"C:\\\\Windows\\\\Temp\",\"roots\":[\"D:\\\\DSH_Cache\",\"G:\\\\Users\\\\Administrator\\\\Documents\\\\deepseek-harness\"]}",
+          "sample": [
+            "[CodeGraph MCP] No .codegraph/ at or abo",
+            "[CodeGraph MCP] No .codegraph/ at or abo",
+            "settle smoke"
+          ]
+        },
+        {
+          "name": "duration_ms",
+          "type": "BIGINT",
+          "nullPct": 92.9,
+          "approxUnique": 35,
+          "min": "18",
+          "max": "37543",
+          "sample": [
+            "22633",
+            "23076",
+            "317"
+          ]
+        },
+        {
+          "name": "profile",
+          "type": "VARCHAR",
+          "nullPct": 98.1,
+          "approxUnique": 1,
+          "min": "acp",
+          "max": "acp",
+          "sample": [
+            "acp"
+          ]
+        },
+        {
+          "name": "model",
+          "type": "VARCHAR",
+          "nullPct": 100,
+          "approxUnique": 0,
+          "min": null,
+          "max": null,
+          "sample": []
+        },
+        {
+          "name": "raw_file",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 6,
+          "min": "D:\\DSH_Cache\\logs-center\\raw\\20261130\\dsh-cli.jsonl",
+          "max": "D:\\DSH_Cache\\logs-center\\raw\\20261201\\task-service.jsonl",
+          "sample": [
+            "D:\\DSH_Cache\\logs-center\\raw\\20261130\\ds",
+            "D:\\DSH_Cache\\logs-center\\raw\\20261130\\ta",
+            "D:\\DSH_Cache\\logs-center\\raw\\20261201\\ds"
+          ]
+        },
+        {
+          "name": "raw_line",
+          "type": "BIGINT",
+          "nullPct": 0,
+          "approxUnique": 579,
+          "min": "1",
+          "max": "522",
+          "sample": [
+            "3",
+            "4",
+            "10"
+          ]
+        },
+        {
+          "name": "ingested_at",
+          "type": "VARCHAR",
+          "nullPct": 0,
+          "approxUnique": 1060,
+          "min": "2026-11-30T10:15:49.240Z",
+          "max": "2026-12-01T17:11:40.289Z",
+          "sample": [
+            "2026-11-30T10:15:49.240Z",
+            "2026-11-30T10:15:49.270Z",
+            "2026-11-30T10:15:49.277Z"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T17:23:43.578Z"
+    },
+    {
+      "name": "sqlite_sequence",
+      "sqlName": "\"sqlite_sequence\"",
+      "kind": "sqlite",
+      "source": "D:\\DSH_Cache\\logs-center\\index.db",
+      "options": {
+        "table": "main.sqlite_sequence"
+      },
+      "rowCount": 1,
+      "columns": [
+        {
+          "name": "name",
+          "type": "BLOB",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "logs",
+          "max": "logs",
+          "sample": [
+            "logs"
+          ]
+        },
+        {
+          "name": "seq",
+          "type": "BLOB",
+          "nullPct": 0,
+          "approxUnique": 1,
+          "min": "935",
+          "max": "935",
+          "sample": [
+            "935"
+          ]
+        }
+      ],
+      "loadedAt": "2026-12-01T17:23:43.634Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T17:23:43.634Z",
+  "seq": 15
+}

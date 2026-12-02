@@ -1,0 +1,56 @@
+{
+  "signed_at": "2026-11-03T00:10:18+08:00",
+  "last_write": "2026-11-03T00:09:13+08:00",
+  "note": "自测快照（覆盖被污染的测试快照）",
+  "frozen": false,
+  "files": [
+    {
+      "path": "I:\\DSHHome\\AGENTS.md",
+      "mtime": "2026-11-03T00:09:13+08:00",
+      "mtime_epoch": 1793635753.979094,
+      "size": 63910,
+      "sha256_16": "d234d51770218776",
+      "syntax": "md 可按 utf-8 读取",
+      "syntax_ok": true
+    },
+    {
+      "path": "I:\\DSHHome\\MASTER.md",
+      "mtime": "2026-10-11T20:59:04+08:00",
+      "mtime_epoch": 1791723544.7729125,
+      "size": 38958,
+      "sha256_16": "670b226b53257e8c",
+      "syntax": "md 可按 utf-8 读取",
+      "syntax_ok": true
+    },
+    {
+      "path": "I:\\DSHHome\\profiles\\desktop\\package.json",
+      "mtime": "2026-11-01T23:00:25+08:00",
+      "mtime_epoch": 1793545225.7252295,
+      "size": 5357,
+      "sha256_16": "0420baf36a5fb891",
+      "syntax": "json 合法",
+      "syntax_ok": true
+    },
+    {
+      "path": "I:\\DSHHome\\profiles\\desktop\\cordis.patch.yml",
+      "mtime": "2026-11-02T23:57:36+08:00",
+      "mtime_epoch": 1793635056.580295,
+      "size": 22683,
+      "sha256_16": "a7f99f7ed4323819",
+      "syntax": "yaml 合法（自定义标签已按原文保留）",
+      "syntax_ok": true
+    },
+    {
+      "path": "I:\\DSHHome\\profiles\\desktop\\pnpm-lock.yaml",
+      "mtime": "2026-10-20T16:45:20+08:00",
+      "mtime_epoch": 1792485920.826608,
+      "size": 30055,
+      "sha256_16": "4b7b9d3c9b638aa7",
+      "syntax": "yaml 合法（自定义标签已按原文保留）",
+      "syntax_ok": true
+    }
+  ],
+  "dsh_pid_at_sign": 7488,
+  "voided_at": "2026-11-03T00:10:19+08:00",
+  "void_reason": "自测结束：本轮只改 AGENTS.md，热读即生效，不构成重启批次"
+}

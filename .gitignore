@@ -64,3 +64,46 @@ dsh-checkpoint-rewind/
 # 注意：插件自带的 dist/ 是发布产物，必须入库（入口常指向 dist/index.js）
 # 仓库里没有需要排除的构建目录，故不写全局 dist/ 规则
 
+
+# ---- 2026-12-02 四块个性化备份追加 ----
+# 家目录运行时数据（体积大、可重建、含隐私）
+dsh-home-f/profiles/
+dsh-home-i/profiles/
+dsh-home-*/plugins-imported/
+dsh-home-*/graph-memory/
+dsh-home-*/sessions/
+dsh-home-*/dsh-session-archive/
+dsh-home-*/cache/
+dsh-home-*/logs/
+dsh-home-*/state/
+dsh-home-*/storages/
+dsh-home-*/attachments/
+dsh-home-*/diagnostics/
+dsh-home-*/dsh-checkpoint-rewind/
+dsh-home-*/dsh-usage/
+dsh-home-*/dsh-runtimes/
+dsh-home-*/od-runtime/
+dsh-home-*/openai-gateway/
+dsh-home-*/our-free-model/
+dsh-home-*/douyin_browser/
+dsh-home-*/douyin_kb/
+dsh-home-*/redteam/
+dsh-home-*/legacy-config-reference/
+dsh-home-*/.env
+dsh-home-*/.credentials*
+dsh-home-*/session-search.db*
+dsh-home-*/taskcenter-load.log
+dsh-home-*/gpu-lease.json*
+# jarvis-view 运行凭据与状态
+projects/jarvis-view/access-token.txt
+projects/jarvis-view/ai-feed-key.txt
+projects/jarvis-view/state.json
+projects/jarvis-view/guard-*.lock
+# OMB 运行时数据库
+omb/*.db
+omb/*.db-shm
+omb/*.db-wal
+omb/*.log
+# 杂项
+*.pyc
+*.lock

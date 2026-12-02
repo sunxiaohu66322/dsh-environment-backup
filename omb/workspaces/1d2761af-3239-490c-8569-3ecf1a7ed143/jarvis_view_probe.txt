@@ -1,0 +1,27 @@
+=== ENV ===
+time=2026-12-01T16:29:46
+node_exe_exists=True
+node_in_path=C:\Program Files\nodejs\node.exe
+vbs_exists=True
+bat_exists=True
+mjs_exists=True
+=== PORT 19200 BEFORE ===
+port19200=free
+=== NODE PROCESSES (server.mjs) ===
+no_server_mjs_process
+=== START ===
+wscript_started_pid=51972
+=== PING ===
+PING_BEGIN
+ERROR: 使用“0”个参数调用“GetResponse”时发生异常:“无法连接到远程服务器”
+PING_END
+=== STATE ===
+STATE_BEGIN
+ERROR: 使用“0”个参数调用“GetResponse”时发生异常:“无法连接到远程服务器”
+STATE_END
+state_len=48
+state_parse=FAILED 无效的 JSON 基元: ERROR。
+=== PORT 19200 AFTER ===
+no_listener_after
+=== LOG TAIL ===
+no_log_file

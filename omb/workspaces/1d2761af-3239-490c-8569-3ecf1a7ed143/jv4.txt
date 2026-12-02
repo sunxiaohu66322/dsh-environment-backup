@@ -1,0 +1,18 @@
+﻿BEGIN 2026-12-01T16:40:21
+=== run-loop.bat ENCODING EVIDENCE ===
+bat_size=409 utf8_cjk_sequence_at_byte=85
+as_cmd_ansi_codepage=936 the same bytes decode to: 鐪熻淳缁存柉
+console_codepage_of_hidden_cmd_defaults_to_system_oem=gb2312
+vbs_path_is_ascii_only_and_uses_ChrW=yes
+=== SERVICE NOW ===
+listen pid=47648
+ping={"ok":true,"pid":47648,"uptimeSec":98}
+state parse=ok tasks=14 bots=3
+=== SUPERVISOR ALIVE ===
+wscript_pid=63220 alive=yes
+node_pid=47648 ppid=54464
+=== OTHER PORTS (should be untouched) ===
+port 18190 not listening
+port 18195 listen pid=55536
+port 9150 listen pid=14088
+DONE

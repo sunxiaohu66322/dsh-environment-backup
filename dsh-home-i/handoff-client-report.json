@@ -1,0 +1,34 @@
+{
+  "reports": [
+    {
+      "at": "2026-11-28T17:15:11.179Z",
+      "build": "client-2026-10-02e",
+      "event": "client-loaded",
+      "method": "",
+      "sessionId": "",
+      "error": "",
+      "api": [],
+      "raw": "{\"build\":\"client-2026-10-02e\",\"event\":\"client-loaded\",\"method\":\"\"}"
+    },
+    {
+      "at": "2026-11-28T17:15:11.183Z",
+      "build": "client-2026-10-02e",
+      "event": "client-probe",
+      "method": "",
+      "sessionId": "",
+      "error": "",
+      "api": [],
+      "raw": "{\"build\":\"client-2026-10-02e\",\"event\":\"client-probe\",\"method\":\"\",\"detail\":{\"url\":\"dsh-app://app/\",\"services\":[\"sessions(get): -\",\"slots(get): -\",\"remote(get): invokeSelected openRemoteStream\",\"connection(get): openWebSocket\"],\"full\":[\"sessions => binding,closed,create,drainScopeDrops,dropScope,fork,handleConnected,handleControlFrame,handleSessionActivity,handleSessionAdded,handleSessionError,handleSessionRemoved,handleSessionStatus,list,manager,materializeScope,projectList,publishRetention,refresh,refreshProjections,retain,retainAgentScope,retainInfo,retainObservers,retainScope,retentionSnapshot,retireScope,rootCtx,scope,scopeDrops,scopeOf,scopes,search,searchResultLimit,sessionOf,startScopeDrop,subagentAddress,using\",\"slots => _acquire,_core,_factoryStores,_host,_locale,_register,_registerFactory,_release,_renderer,_rootBinding,_rootContributions,_rootListeners,_rootSource,_scopeListeners,_scopeRevision,_scopeRevisionSource,_scopes,_storeScopeOwners,_stores,bindStoreScope,ctx,entries,entriesOfSlot,getVersion,hostFace,inject,install,installLocale,installScope,name,onEntryError,provideRoot,publishScopeRevision,rebuildRootBinding,register,registerFactory,releaseStoreScope,renderSlot,resolveFactoryStore,resolveStore,retainFactoryOccurrence,snapshot,spec,subscribe\",\"remote => $host,$mount,$on,$stream,connection,createNamespace,ctx,disposeNamespace,enqueue,events,hostFacts,installNamespace,invoke,invokeMethod,invokeSelected,invokeStream,mountContribution,mutations,name,namespaces,openRemoteStream,ownerCtx,prepareInvocation,streams,validateContribution\",\"connection => generation,interactions,isLoopback,openWebSocket,reconnect,registerGenerationSource,rpc,start,state\"]}}"
+    },
+    {
+      "at": "2026-11-28T17:15:11.583Z",
+      "build": "client-2026-10-02e",
+      "event": "open-api-ready",
+      "method": "uiWorkspace.openSession",
+      "sessionId": "",
+      "error": "",
+      "api": [],
+      "raw": "{\"build\":\"client-2026-10-02e\",\"event\":\"open-api-ready\",\"method\":\"uiWorkspace.openSession\"}"
+    }
+  ]
+}

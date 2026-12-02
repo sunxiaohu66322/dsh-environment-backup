@@ -1,0 +1,39 @@
+=== 启动文件夹 ===
+-- G:\Users\Administrator\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+   JarvisView19200.vbs  [412B]
+   _disabled  [DIR]
+-- F:\Users\Administrator\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+   desktop.ini  [174B]
+   EverythingBridge.lnk  [741B]
+   JarvisView19200.vbs  [8621B]
+   TickTick.lnk  [895B]
+   _backups  [DIR]
+   分析包.lnk  [1255B]
+   发布助手.lnk  [1351B]
+   小浣熊积水面板.lnk  [1020B]
+-- C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup
+   desktop.ini  [174B]
+   OpenClaw  [DIR]
+
+=== 注册表 Run ===
+-- HKCU\Software\Microsoft\Windows\CurrentVersion\Run
+   Quicker    REG_SZ    "C:\Program Files\Quicker\Quicker.exe"
+   shandianshuo    REG_SZ    D:\Users\Administrator\AppData\Roaming\Shandianshuo\shandianshuo.exe
+   ÉÁµçËµ    REG_SZ    D:\Users\Administrator\AppData\Roaming\Shandianshuo\shandianshuo.exe --autostart
+   WorkBuddy.WorkBuddy    REG_SZ    J:\HRSoftstore\Install\WorkBuddy\WorkBuddy.exe
+   Fences    REG_SZ    "c:\program files (x86)\stardock\fences\Fences.exe" /startup
+   Ditto    REG_SZ    C:\Program Files\Ditto\Ditto.exe
+   BaiduYunGuanjia    REG_SZ    "E:\Program Files (x86)\BaiduNetdisk\BaiduNetdisk.exe" AutoRun
+   MicLink_Base    REG_SZ    D:\C_Moved\MicLink\AiMouse.exe -auto
+   MicrosoftEdgeAutoLaunch_3125E71DA6C3F1C3D0993045CEEB59D5    REG_SZ    "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --win-session-start
+-- HKLM\Software\Microsoft\Windows\CurrentVersion\Run
+   AweSun    REG_SZ    "F:\Program Files (x86)\xrk\AweSun\AweSun.exe" --cmd=autorun
+   Everything    REG_SZ    "E:\Program Files\Everything\Everything.exe" -startup
+   sysdiag    REG_SZ    "F:\Program Files (x86)\huorong\Sysdiag\bin\hipstray.exe"
+   RTHDVCPL    REG_SZ    "C:\Program Files\Realtek\Audio\HDA\RAVCpl64.exe" -s
+-- HKLM\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Run
+   EsCcbUsbKeyTools    REG_SZ    "C:\Program Files (x86)\CCBComponents\ES\EsCcbTool.exe" /RunMode AutoRun
+
+=== 计划任务里提到 dashboard / 19487 的 ===
+   "HERMES3","\Ð¡ä½ÐÜ»ýË®Ãæ°å","2026/12/1 22:11:00","¾ÍÐ÷","Ö»Ê¹ÓÃ½»»¥·½Ê½","2026/12/1 22:06:00","0","N/A","F:\pyenvs\douyin\Scripts\pythonw.exe "D:\DSH_Cache\cache\tmp\raccoon_dash_guard.py"","D:\DSH_Cache\cache\tmp","Ð¡ä½ÐÜ»ýË®Ãæ°å 127.0.0.1:19487 ³£×¤+Ã¿5·ÖÖÓ×ÔÓú","ÒÑÆôÓÃ","ÒÑ½ûÓÃ","","Administrator","ÒÑ½ûÓÃ","00:05:00","¼Æ»®Êý¾ÝÔÚ´Ë¸ñÊ½ÖÐ²»¿ÉÓÃ¡£","ÏµÍ³Æô¶¯Ê±","N/A","N/A","N/A","N/A","N/A","N/A","N/A","N/A","N/A"
+   "HERMES3","\Ð¡ä½ÐÜ»ýË®Ãæ°å","2026/12/1 22:11:00","¾ÍÐ÷","Ö»Ê¹ÓÃ½»»¥·½Ê½","2026/12/1 22:06:00","0","N/A","F:\pyenvs\douyin\Scripts\pythonw.exe "D:\DSH_Cache\cache\tmp\raccoon_dash_guard.py"","D:\DSH_Cache\cache\tmp","Ð¡ä½ÐÜ»ýË®Ãæ°å 127.0.0.1:19487 ³£×¤+Ã¿5·ÖÖÓ×ÔÓú","ÒÑÆôÓÃ","ÒÑ½ûÓÃ","","Administrator","ÒÑ½ûÓÃ","00:05:00","¼Æ»®Êý¾ÝÔÚ´Ë¸ñÊ½ÖÐ²»¿ÉÓÃ¡£","Ò»´ÎÐÔ, ·ÖÖÓ ","0:01:00","2026/11/30","N/A","N/A","N/A","0 Ð¡Ê±£¬ 5 ·ÖÖÓ","ÎÞ","87600 Ð¡Ê±£¬ 0 ·ÖÖÓ","ÒÑ½ûÓÃ"

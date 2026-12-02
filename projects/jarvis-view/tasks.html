@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>全部任务 · 贾维斯</title>
+<style>
+  :root{--bg:#0b0f14;--panel:#121922;--panel2:#161f2a;--line:#233040;--txt:#e6edf5;--dim:#8497ab;--dim2:#5d6f83;
+    --run:#3ba7ff;--done:#2fd18a;--todo:#6b7f95;--wait:#f2b13c;--err:#ff5d5d;--block:#c98bff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Microsoft YaHei","Segoe UI",system-ui,sans-serif;font-size:14px}
+  a{color:var(--run);text-decoration:none}
+  header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#101821,#0e151d);flex-wrap:wrap}
+  header h1{font-size:17px;margin:0}
+  header .meta{color:var(--dim);font-size:12.5px}
+  header .sp{margin-left:auto;font-size:12.5px;color:var(--dim2)}
+  main{padding:16px 22px 60px;max-width:1500px}
+  .cnt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .cnt .st{font-size:11.5px;padding:3px 9px}
+  input{background:#0f151d;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:6px 10px;font-size:13px;width:260px}
+  .grp{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;overflow:hidden}
+  .grp>summary{cursor:pointer;list-style:none;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--panel2)}
+  .grp[open]>summary{border-bottom:1px solid var(--line)}
+  .grp>summary::-webkit-details-marker{display:none}
+  .grp>summary::before{content:"▸";color:var(--dim2);font-size:12px}
+  .grp[open]>summary::before{content:"▾"}
+  .gname{font-weight:700;font-size:14px}
+  .gid{color:var(--dim2);font-size:11.5px}
+  .gcount{color:var(--dim);font-size:12px}
+  .gdist{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+  .gdist .st{font-size:10.5px;padding:0 6px}
+  .trow{display:grid;grid-template-columns:86px minmax(0,1fr) 70px 110px 150px;gap:10px;align-items:center;
+    padding:7px 12px;border-bottom:1px dashed #1c2735;font-size:13px;cursor:pointer}
+  .trow:hover{background:#182231}
+  .trow:last-child{border-bottom:0}
+  .tid{color:var(--dim2);font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tname{line-height:1.35;word-break:break-word}
+  .town{color:var(--dim);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .trun{color:var(--dim2);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .st{font-size:11px;padding:1px 7px;border-radius:20px;font-weight:600;white-space:nowrap;text-align:center}
+  .st.running{background:rgba(59,167,255,.15);color:var(--run);border:1px solid rgba(59,167,255,.4)}
+  .st.done{background:rgba(47,209,138,.14);color:var(--done);border:1px solid rgba(47,209,138,.4)}
+  .st.waiting{background:rgba(242,177,60,.14);color:var(--wait);border:1px solid rgba(242,177,60,.4)}
+  .st.failed{background:rgba(255,93,93,.14);color:var(--err);border:1px solid rgba(255,93,93,.4)}
+  .st.blocked{background:rgba(201,139,255,.14);color:var(--block);border:1px solid rgba(201,139,255,.4)}
+  .st.todo,.st.plan,.st.other{background:rgba(107,127,149,.12);color:#94a8bd;border:1px solid #2a3644}
+  .empty{color:var(--dim2);padding:24px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <a href="/">← 首页</a>
+  <h1>全部任务</h1>
+  <span class="meta" id="meta">—</span>
+  <input id="q" placeholder="筛选：标题 / 编号 / 负责人">
+  <span class="sp" id="src"></span>
+</header>
+<main>
+  <div class="cnt" id="dist"></div>
+  <div id="groups"></div>
+</main>
+<script>
+(function(){
+  const _f = window.fetch;
+  window.fetch = async function(...a){
+    const r = await _f.apply(this, a);
+    if (r.status === 401) { location.href = '/login?next=' + encodeURIComponent(location.pathname + location.search); throw new Error('unauthorized'); }
+    return r;
+  };
+})();
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function el(t,c,h){ const d=document.createElement(t); if(c)d.className=c; if(h!=null)d.innerHTML=h; return d; }
+let DATA = null; const openNow = new Set();
+
+function match(t, q){
+  if(!q) return true;
+  q = q.toLowerCase();
+  return (t.title||'').toLowerCase().includes(q) || (t.id||'').toLowerCase().includes(q) || (t.owner||'').toLowerCase().includes(q);
+}
+function render(){
+  const q = document.getElementById('q').value.trim();
+  const box = document.getElementById('groups'); box.innerHTML='';
+  if(!DATA){ box.appendChild(el('div','empty','加载中…')); return; }
+  const groups = (DATA.groups||[]).map(g => ({...g, tasks:(g.tasks||[]).filter(t=>match(t,q))})).filter(g=>g.tasks.length);
+  if(!groups.length){ box.appendChild(el('div','empty', (DATA.degraded||[]).length ? ('上游降级：' + DATA.degraded.join('；')) : '没有匹配的任务')); return; }
+  groups.forEach(g=>{
+    const d = document.createElement('details'); d.className='grp';
+    if(openNow.has(g.projectId||'')) d.open = true;
+    const s = document.createElement('summary');
+    s.appendChild(el('span','gname', esc(g.name||'未归属')));
+    if(g.projectId) s.appendChild(el('span','gid', esc(g.projectId)));
+    s.appendChild(el('span','gcount','共 ' + g.tasks.length + ' 条'));
+    const dd = el('span','gdist');
+    (g.dist||[]).forEach(x=>{ if(x.count) dd.appendChild(el('span','st '+(x.cls||'other'), esc(x.label)+' '+x.count)); });
+    s.appendChild(dd); d.appendChild(s);
+    d.addEventListener('toggle', ()=>{ const k=g.projectId||''; if(d.open) openNow.add(k); else openNow.delete(k); });
+    g.tasks.forEach(t=>{
+      const r = el('div','trow');
+      r.onclick = ()=> location.href = '/task?id=' + encodeURIComponent(t.id);
+      r.appendChild(el('div','tid', esc(t.id)));
+      const nm = el('div','tname', esc(t.title));
+      if(t.note) nm.appendChild(el('span','tid',' · '+esc(t.note)));
+      r.appendChild(nm);
+      r.appendChild(el('div',null,'<span class="st '+(t.cls||'other')+'">'+esc(t.status)+'</span>'));
+      r.appendChild(el('div','town', esc(t.owner||'—')));
+      r.appendChild(el('div','trun', esc(t.runText||'无 Run')));
+      d.appendChild(r);
+    });
+    box.appendChild(d);
+  });
+}
+function load(){
+  fetch('/api/tasks-all').then(r=>r.json()).then(d=>{
+    DATA = d;
+    const m = document.getElementById('meta');
+    m.textContent = d.warming ? '首次载入中…' : ('更新于 ' + new Date(d.updated).toLocaleTimeString('zh-CN',{hour12:false}) + ' · 共 ' + (d.totals?d.totals.tasks:0) + ' 条（上游 total=' + (d.totals?d.totals.upstreamTotal:'—') + '）');
+    document.getElementById('src').textContent = '源：18190 /api/tasks 全量';
+    const dd = document.getElementById('dist'); dd.innerHTML='';
+    (d.statusDist||[]).forEach(x=>{ if(!x.count) return; dd.appendChild(el('span','st '+(x.cls||'other'), esc(x.label)+' '+x.count)); });
+    render();
+    if(d.warming) setTimeout(load, 2500);
+  }).catch(e=>{ document.getElementById('groups').innerHTML = '<div class="empty">读取失败：'+esc(e.message)+'</div>'; });
+}
+document.getElementById('q').addEventListener('input', render);
+load();
+setInterval(load, 15000);
+</script>
+</body>
+</html>

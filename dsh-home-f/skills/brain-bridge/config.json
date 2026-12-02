@@ -1,0 +1,57 @@
+{
+  "_comment": "brain-bridge 外部知识源登记表。DSH 智能体通过 scripts/brain.py 读取这里指向的数据源；改路径只改本文件。",
+  "version": 1,
+  "sources": {
+    "memory": {
+      "label": "统一记忆库（Hermes 记忆胶囊 + 铁律）",
+      "path": "I:/.hermes/memories",
+      "kind": "capsule-tree",
+      "indexFile": "INDEX.md",
+      "primaryIndex": "MEMORY.md",
+      "globs": ["**/*.md"],
+      "alsoGlobs": ["phoenix/facts.json", "daily/*.md"],
+      "skipDirs": ["archive", "trash", "pending", "__pycache__"],
+      "validator": "I:/.hermes/scripts/memory/validate_capsule.py",
+      "atomicWriteLib": "I:/.hermes/scripts/memory/mem_lock.py",
+      "distiller": "I:/.hermes/scripts/memory/distill_capsule.py",
+      "notes": "主人维护的 L1 经验胶囊层，铁律见 shared-memory-system-rule.md。默认只读；write 子命令才写入。"
+    },
+    "vault": {
+      "label": "Obsidian 主知识库",
+      "path": "G:/Users/Administrator/Documents/BaiduSyncdisk/obsidian",
+      "kind": "obsidian-vault",
+      "glob": "**/*.md",
+      "skipDirs": [".obsidian", ".smart-env", ".trash", ".kiro", "templates", "_附件", "过期资产"],
+      "maxFileBytes": 2097152,
+      "hotDirs": ["10-AI互动库", "03----------------技术笔记", "08-----网页剪藏", "07-------每日摘录", "00--------------------------------收集箱"],
+      "notes": "主人主数据库，单向展示层；02 电商知识库含大量媒体，默认不遍历。"
+    },
+    "vaultAiHub": {
+      "label": "Obsidian AI 互动库（沉淀/索引/每日复盘）",
+      "path": "G:/Users/Administrator/Documents/BaiduSyncdisk/obsidian/10-AI互动库",
+      "kind": "obsidian-vault",
+      "glob": "**/*.md",
+      "skipDirs": [],
+      "maxFileBytes": 2097152
+    },
+    "vicky": {
+      "label": "Vicky Wiki（LLM Wiki 概念词条——AI 的备忘录）",
+      "path": "G:/Users/Administrator/Documents/BaiduSyncdisk/obsidian/10-AI互动库/00-Wiki",
+      "kind": "obsidian-vault",
+      "glob": "**/*.md",
+      "skipDirs": [".full", ".obsidian", "__pycache__"],
+      "maxFileBytes": 2097152,
+      "notes": "Vicky（LLM Wiki 维护角色，不是向量模型）持续提炼的词条层。vicky/concepts/ 是主战场（765 篇）；_index.md 是总目录；_log.md 是运行日志。归档通道说明见记忆库 wiki-vicky-知识库体系-通道说明.md。"
+    }
+  },
+  "defaults": {
+    "limit": 10,
+    "snippetChars": 200,
+    "context": 40,
+    "maxScanFiles": 20000
+  },
+  "writeTarget": {
+    "dir": "I:/.hermes/memories",
+    "bridgeIndex": "I:/.hermes/memories/L1-bridge-index.md"
+  }
+}

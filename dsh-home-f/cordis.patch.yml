@@ -1,0 +1,48 @@
+- insert:
+    - id: mcp-codegraph
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: codegraph
+        transport: stdio
+        command: codegraph
+        args:
+          - serve
+          - --mcp
+
+# Craft Anything 0.5.0（纯 Rust 逆向工程引擎，321 工具）。
+# 默认 --deep：可读目标代码（软件改装需要）；不给 --all-tools（321 个 schema 常驻会烧 token），
+# 需要更多组时让 AI 调 MCP 元工具 enable_toolset（实测 38 → 93）。
+# 只有 stdio；Ghidra 已登记但缺 Java，Deep 的第二引擎暂未生效（内置引擎自足）。
+- insert:
+    - id: mcp-craft-anything
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: craft
+        transport: stdio
+        command: 'J:\AI\craft-anything\craft-anything-cli.exe'
+        args:
+          - mcp
+          - --deep
+          - --project
+          - 'J:\AI\craft-anything\CraftAnythingData\projects\dsh.cany'
+        cwd: 'J:\AI\craft-anything'
+        env:
+          CRAFT_ANYTHING_CONFIG_DIR: 'J:\AI\craft-anything\CraftAnythingData'
+        toolCallTimeoutMs: 180000
+
+# Vercel Labs agent-desktop 1.2.0（Windows UIA 无障碍树，原生 Rust CLI）。
+# 装法：npm i -g agent-desktop（全局在 E:\NodePackages）。
+# 直接用原生 x64 exe 起 stdio MCP：不依赖 PATH / npm launcher，输出最干净。
+# 工具名带 serverName 前缀 agent-desktop_*，与旧 @local/dsh-desktop 的 desktop_* 六件套不撞名。
+# 三层分工见 skill `computer-use-router`：网页走 ego lite / 桌面软件走本服务 / 自绘界面走截图+8899视觉。
+# 交互会话必需（Session 0 / 锁屏 / 提权窗口读不到）；ref 动作默认 headless 不抢焦点。
+- insert:
+    - id: mcp-agent-desktop
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: agent-desktop
+        transport: stdio
+        command: 'E:\NodePackages\node_modules\agent-desktop\bin\agent-desktop-win32-x64.exe'
+        args:
+          - mcp
+        toolCallTimeoutMs: 60000
